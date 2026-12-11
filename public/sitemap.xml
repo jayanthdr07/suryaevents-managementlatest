@@ -2,9 +2,27 @@
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url>
     <loc>https://suryaevent.com/</loc>
-    <lastmod>2026-12-03</lastmod>
+    <lastmod>2026-12-09</lastmod>
     <changefreq>weekly</changefreq>
     <priority>1.0</priority>
+  </url>
+  <url>
+    <loc>https://suryaevent.com/blog/how-can-you-plan-a-smooth-wedding-stage-programme-for-every-special-moment</loc>
+    <lastmod>2026-12-09</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suryaevent.com/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings</loc>
+    <lastmod>2026-12-08</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://suryaevent.com/blog/how-can-you-plan-smooth-airport-and-railway-transfers-for-wedding-guests</loc>
+    <lastmod>2026-12-07</lastmod>
+    <changefreq>monthly</changefreq>
+    <priority>0.8</priority>
   </url>
   <url>
     <loc>https://suryaevent.com/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration</loc>
