@@ -32,6 +32,792 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "what-should-be-prepared-for-traditional-wedding-rituals-a-complete-planning-guide",
+    title: "What Should Be Prepared for Traditional Wedding Rituals? A Complete Planning Guide",
+    excerpt: "Explore how to organise wedding ritual materials, priest coordination, mandapam arrangements and family responsibilities for a traditional South Indian wedding.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>Traditional South Indian weddings involve several rituals that bring families together and celebrate the beginning of a new journey. From preparing the Muhurtha mandapam to arranging flowers, pooja materials and other ceremony essentials, every detail has its own importance.</p>
+        <p>While families usually focus on selecting the venue, outfits and decoration, the preparation of ritual materials also deserves attention. If an important item is missing or an arrangement is incomplete, family members may have to make last-minute arrangements during the ceremony.</p>
+        <p>A <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Traditional wedding planner</a> can help organise these practical requirements by coordinating with the family, priest and event team before the wedding day.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Understanding the Requirements Before Making Arrangements</h2>
+        <p>The first step is to understand which rituals will take place and what arrangements they require. Different families may follow different customs, so a single checklist should not be treated as suitable for every wedding. Before preparing the list, discuss these details with the family and the priest:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Which rituals are included in the ceremony?</li>
+          <li>What materials need to be arranged?</li>
+          <li>Which items will be provided by the family?</li>
+          <li>Which arrangements need to be made at the venue?</li>
+          <li>When should each item be available?</li>
+          <li>Who will check the materials before the ceremony?</li>
+        </ul>
+        <p>These discussions help prevent confusion and make responsibilities clear.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Practical Checklist for Wedding Preparations</h2>
+        <p>The following table provides a general planning reference. The actual requirements should always be confirmed with the priest and family:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Preparation Area</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Items or Arrangements to Discuss</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Pooja materials</td>
+                <td className="p-3 border border-[#D4AF37]/20">Items specified by the priest</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Floral requirements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Jasmine, marigolds and other selected flowers</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mandapam</td>
+                <td className="p-3 border border-[#D4AF37]/20">Ceremony structure and seating</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Traditional elements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Banana saplings and other approved arrangements</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ritual space</td>
+                <td className="p-3 border border-[#D4AF37]/20">Suitable space for the priest and family</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Clear visibility around the ceremony area</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Seating and access to the ceremony</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20">Coordination for important ritual moments</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Some items may be supplied by the family, while others may need to be arranged separately. Confirming this in advance avoids duplicate purchases and missing materials. Explore mandapam design options in our guide on <a href="/blog/top-south-indian-wedding-trends-muhurtha-stage-structures" className="text-[#D4AF37] no-underline hover:text-white transition-colors">top South Indian wedding trends for Muhurtha stage structures</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Organising the Mandapam for the Ceremony</h2>
+        <p>The Muhurtha mandapam is the central space for many traditional wedding ceremonies. Its arrangement should support the rituals while creating a beautiful setting for the celebration.</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-white">Keep the Ritual Area Practical:</strong> The mandapam should have enough space for the bride, groom, priest and participating family members. Decorative structures should not obstruct movement or access to the ritual area. Learn more in our guide on <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a>.</p>
+          <p><strong className="text-white">Select Suitable Floral Arrangements:</strong> Jasmine and marigolds are commonly used in traditional wedding styling. The selection, quantity and placement should be discussed according to the design and ceremony requirements. Explore garland and floral ideas in <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a>.</p>
+          <p><strong className="text-white">Plan Traditional Entrance Elements:</strong> Banana saplings, floral arrangements and traditional decorative elements can create a welcoming entrance. Their placement should leave enough space for guests to enter comfortably—see our <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration guide</a>.</p>
+          <p><strong className="text-white">Check Lighting and Visibility:</strong> The ceremony area should have suitable lighting so that the priest and family members can perform the rituals comfortably. Lighting should also allow photographers to capture important moments clearly.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Coordinating With the Priest and Family</h2>
+        <p>Priest coordination is an important part of traditional wedding preparation. The event team should not independently decide ritual requirements or change the ceremony sequence. A simple responsibility plan can make communication easier:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Person</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Responsibility</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Priest</td>
+                <td className="p-3 border border-[#D4AF37]/20">Confirm ritual sequence and required materials</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family representative</td>
+                <td className="p-3 border border-[#D4AF37]/20">Share family customs and approve arrangements</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Event coordinator</td>
+                <td className="p-3 border border-[#D4AF37]/20">Follow up on preparation and venue readiness</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decoration team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Complete mandapam and floral arrangements</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Assigned family member</td>
+                <td className="p-3 border border-[#D4AF37]/20">Check family-provided ritual materials</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Understand important ceremony moments</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A <strong className="text-white">Traditional wedding planner</strong> can help keep these discussions organised while ensuring that the family and priest remain involved in decisions related to the ceremony. Read our guides on <a href="/blog/how-to-coordinate-a-traditional-south-indian-wedding-from-muhurtha-to-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating a traditional South Indian wedding from Muhurtha to reception</a> and <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Planning the Preparations Around the Wedding Day</h2>
+        <p>Instead of arranging everything at the last moment, divide the work into stages:</p>
+        <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6 space-y-3">
+          <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">Wedding Preparation Timeline</h3>
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-[#F5F5F0]/80">
+            <li><strong className="text-white">During initial planning:</strong> Discuss the rituals, ceremony requirements and family customs with the priest.</li>
+            <li><strong className="text-white">After venue finalisation:</strong> Check the mandapam location, space, seating and decoration requirements.</li>
+            <li><strong className="text-white">A few days before:</strong> Confirm the materials, flowers, suppliers and assigned responsibilities.</li>
+            <li><strong className="text-white">One day before:</strong> Complete the mandapam setup and check the arrangements that can be prepared in advance.</li>
+            <li><strong className="text-white">Before the ceremony:</strong> Verify the ritual materials with the priest or assigned family member and check the venue readiness.</li>
+          </ol>
+        </div>
+        <p>This staged approach gives everyone enough time to complete their responsibilities. Pair this with our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a>, <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding venue walkthrough checklist</a>, and <a href="/blog/how-can-wedding-decoration-be-completed-before-guests-arrive" className="text-[#D4AF37] no-underline hover:text-white transition-colors">decoration setup timeline guide</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Common Preparation Mistakes to Avoid</h2>
+        <p>Even well-planned weddings can face avoidable problems when small details are overlooked:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Common Mistake</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Better Approach</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Assuming all families follow the same rituals</td>
+                <td className="p-3 border border-[#D4AF37]/20">Confirm requirements with the priest</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Preparing the materials list too late</td>
+                <td className="p-3 border border-[#D4AF37]/20">Discuss it during initial planning</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Leaving all arrangements to one family member</td>
+                <td className="p-3 border border-[#D4AF37]/20">Assign clear responsibilities</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Completing mandapam setup at the last moment</td>
+                <td className="p-3 border border-[#D4AF37]/20">Set an earlier completion deadline</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring the movement around the ritual area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Check access and seating in advance</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not checking materials before the ceremony</td>
+                <td className="p-3 border border-[#D4AF37]/20">Complete a final verification</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Giving Traditional Details Their Own Importance</h2>
+        <p>Traditional wedding arrangements do not need to look complicated to feel meaningful. Sometimes a carefully arranged floral entrance, a well-prepared mandapam and a comfortable ceremony space can create a beautiful setting. Families can discuss their preferred traditional elements while planning the overall wedding design, for example:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Fresh floral arrangements around the mandapam.</li>
+          <li>Traditional banana sapling entrance styling.</li>
+          <li>Silk draping and suitable colour combinations.</li>
+          <li>Brass elements where they match the family's preferences.</li>
+          <li>Warm lighting around the ceremony area.</li>
+          <li>Comfortable seating for family members and guests.</li>
+        </ul>
+        <p>The design should complement the ceremony rather than interfere with its requirements. Discover more styling ideas in our <a href="/blog/wedding-decor-ideas-to-transform-your-venue-into-a-dream-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding décor ideas guide</a> and <a href="/blog/what-should-families-discuss-before-finalizing-their-wedding-decor-design" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding decor design discussion checklist</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Professional Coordination Supports Traditional Weddings</h2>
+        <p>A traditional wedding involves more than decoration. It requires coordination between the priest, family members, venue team, decoration team and other service providers. An experienced <strong className="text-white">Traditional wedding planner</strong> can help organise these responsibilities, follow up on preparation and make sure the venue arrangements are ready according to the agreed schedule. Read about our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> offers <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding-related arrangements</a> such as traditional floral styling, Muhurtha mandapam setups, banana sapling entrance decoration and stage arrangements. Families can discuss their ceremony requirements and preferred traditional elements while planning the celebration.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. Who should prepare the wedding ritual materials list?</h3>
+            <p className="text-[#F5F5F0]/80">The priest should confirm the ritual requirements, while the family and event team can coordinate how those items will be arranged.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. Should all ritual materials be arranged by the event team?</h3>
+            <p className="text-[#F5F5F0]/80">Not necessarily. Some items may be provided by the family. Responsibilities should be confirmed before the wedding.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. When should the mandapam setup be completed?</h3>
+            <p className="text-[#F5F5F0]/80">It should be completed and inspected before the ceremony preparations begin, allowing sufficient time for corrections.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. Can traditional floral decoration be customised?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Flower selection, placement and colour combinations can be discussed according to the family's preferences and the overall ceremony design.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. Why is priest coordination important?</h3>
+            <p className="text-[#F5F5F0]/80">The priest confirms the ritual sequence and required materials, helping the family prepare according to its customs.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. Should photography arrangements be discussed in advance?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Sharing the ceremony sequence helps photographers prepare for important moments without disturbing the rituals.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. Can the ceremony space be decorated without affecting rituals?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. The design should be planned around the available space, ritual requirements and movement of participants.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. How can families avoid missing important items?</h3>
+            <p className="text-[#F5F5F0]/80">Maintain a checklist based on the priest's instructions and complete a final verification before the ceremony.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Traditional wedding preparation requires attention to both cultural details and practical arrangements. Ritual materials, priest coordination, mandapam decoration, flowers and family responsibilities should be discussed well before the wedding day. When these details are organised in advance, the family can focus on the ceremony instead of managing last-minute requirements. A <strong className="text-white">Traditional wedding planner</strong> can help bring the different arrangements together while keeping the family's customs and preferences at the centre of the celebration.</p>
+        <p>Planning a traditional South Indian wedding? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or reach out via our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore traditional wedding arrangements and discuss your ceremony requirements.</p>
+      </article>
+    ),
+    category: "Behind The Scenes",
+    date: "December 16, 2026",
+    readTime: "8 min read",
+    author: "Surya Event Team",
+    image: "https://images.pexels.com/photos/34056612/pexels-photo-34056612.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    likes: 39
+  },
+  {
+    id: "wedding-gift-management-tips",
+    title: "Wedding Gift Management Tips",
+    excerpt: "Learn how to organise wedding gift collection, guest details, gift storage and family handover with a simple wedding-day management plan.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>During a wedding, guests bring blessings and gifts for the couple and their families. From wrapped presents and gift bags to envelopes and personalised items, these gifts become meaningful memories of the celebration.</p>
+        <p>However, when many guests arrive together, managing gifts can become confusing. Some gifts may be placed on different tables, envelopes may get mixed up, and family members may not know who has collected or stored them.</p>
+        <p>A simple gift management arrangement can prevent these problems. With a designated collection area, assigned responsibilities and a clear handover process, families can manage gifts more comfortably while enjoying the celebration.</p>
+        <p>Professional <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Wedding organizers in Bangalore</a> can help families consider these small but important arrangements as part of the overall event preparation.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Setting Up a Dedicated Gift Collection Area</h2>
+        <p>The first step is to decide where guests should place their gifts. A dedicated area near the entrance or reception welcome space can make the process easier. The collection area should be:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Easy for guests to identify.</li>
+          <li>Conveniently accessible without blocking the entrance.</li>
+          <li>Away from crowded guest movement areas.</li>
+          <li>Supervised by an assigned family representative.</li>
+          <li>Close to a suitable secure storage location.</li>
+        </ul>
+        <p>A simple sign such as &ldquo;Wedding Gifts&rdquo; can help guests identify the correct place without needing to ask repeatedly. Learn how to plan welcome zones without crowding entryways in our guides on <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a> and <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Should Different Gifts Be Managed?</h2>
+        <p>Not all gifts require the same handling. Some may be small envelopes, while others may be large packages that need additional storage space:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Gift Type</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Suggested Arrangement</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Envelopes</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keep in a designated secure collection box</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Wrapped gifts</td>
+                <td className="p-3 border border-[#D4AF37]/20">Place on an organised gift table</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Large packages</td>
+                <td className="p-3 border border-[#D4AF37]/20">Arrange separate storage space</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Personalised gifts</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keep labels visible</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Fragile items</td>
+                <td className="p-3 border border-[#D4AF37]/20">Handle carefully and store separately</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The collection area should remain organised throughout the event rather than allowing gifts to accumulate without supervision.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Simple Process for Receiving Gifts</h2>
+        <p>A clear process helps the assigned team handle gifts consistently:</p>
+        <ol className="list-decimal pl-5 space-y-2 text-[#F5F5F0]/80">
+          <li><strong className="text-white">Welcome the guest:</strong> Guide guests towards the designated collection area when they arrive.</li>
+          <li><strong className="text-white">Receive the gift:</strong> Accept the gift carefully and check whether it has a name or greeting card attached.</li>
+          <li><strong className="text-white">Record details where required:</strong> Maintain a simple record for gifts that the family wants to track.</li>
+          <li><strong className="text-white">Organise the collection:</strong> Keep envelopes, wrapped presents and larger packages in separate places.</li>
+          <li><strong className="text-white">Transfer to secure storage:</strong> Move collected gifts to the agreed storage area when necessary.</li>
+        </ol>
+        <p>This process can be adjusted according to the number of guests and the family's preferences. For broader guest welcome coordination, explore our guide on <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">welcoming outstation guests to a South Indian wedding</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Should a Gift Collection Record Include?</h2>
+        <p>For families who want to maintain a record, a simple spreadsheet or register can be useful:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Detail</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Purpose</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest name</td>
+                <td className="p-3 border border-[#D4AF37]/20">Identify who presented the gift</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Gift category</td>
+                <td className="p-3 border border-[#D4AF37]/20">Envelope, package or personalised item</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Collection time</td>
+                <td className="p-3 border border-[#D4AF37]/20">Maintain a basic record</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Received by</td>
+                <td className="p-3 border border-[#D4AF37]/20">Identify the responsible person</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Storage status</td>
+                <td className="p-3 border border-[#D4AF37]/20">Track whether it has been moved</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Handover status</td>
+                <td className="p-3 border border-[#D4AF37]/20">Confirm transfer to the family</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Not every gift needs detailed documentation. The family can decide which information is useful and appropriate to maintain.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Assigning Responsibilities to the Right People</h2>
+        <p>Gift management should not become the responsibility of every family member. Assigning a small team makes the process easier:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Assigned Person</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Responsibility</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Welcome representative</td>
+                <td className="p-3 border border-[#D4AF37]/20">Direct guests to the collection area</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Gift collection person</td>
+                <td className="p-3 border border-[#D4AF37]/20">Receive and organise gifts</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Record keeper</td>
+                <td className="p-3 border border-[#D4AF37]/20">Maintain the agreed gift register</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Storage coordinator</td>
+                <td className="p-3 border border-[#D4AF37]/20">Ensure collected items are stored safely</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family representative</td>
+                <td className="p-3 border border-[#D4AF37]/20">Receive the final handover</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <div className="border-l-2 border-[#D4AF37] bg-[#D4AF37]/10 px-4 py-3 rounded-r-lg my-4 text-sm text-[#F5F5F0]/90">
+          <strong className="text-[#D4AF37]">Important:</strong> Expensive gifts, cash and envelopes should be handled only by trusted, authorised family members. Avoid leaving valuable items unattended.
+        </div>
+        <p>See how dividing family roles keeps ceremonies stress-free in our guides on <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a South Indian wedding around Muhurtha timings</a> and <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors for a smooth celebration</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Before the Event: A Quick Preparation Checklist</h2>
+        <p>A little preparation before guests arrive can prevent confusion later:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Select a suitable gift collection location.</li>
+          <li>Arrange a table and clear signage.</li>
+          <li>Keep separate boxes for different gift categories.</li>
+          <li>Identify the responsible family members.</li>
+          <li>Prepare a register if required.</li>
+          <li>Confirm the storage location.</li>
+          <li>Decide how and to whom gifts will be handed over.</li>
+          <li>Keep valuable items under authorised supervision.</li>
+        </ul>
+        <p>Confirm the gift table placement during your <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding venue walkthrough before setup</a> alongside your <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangement</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">After the Celebration: Completing the Handover</h2>
+        <p>Gift management should not end when the last guest leaves. The final handover is equally important. The assigned team should check the collection area, confirm that all stored items have been transferred and share any maintained records with the family representative.</p>
+        <p>For a smooth handover:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Collect all gifts from the designated areas.</li>
+          <li>Check the stored packages against the record, if one is maintained.</li>
+          <li>Separate valuable items for direct handover.</li>
+          <li>Confirm that no gifts remain in the venue.</li>
+          <li>Transfer the items to the authorised family member.</li>
+          <li>Keep the handover confirmation for reference if required.</li>
+        </ul>
+        <p>This final check reduces the possibility of items being left behind during venue clearance. Pair this with our <a href="/blog/what-happens-when-wedding-plans-change-at-the-last-minute-a-practical-guide-to-managing-unexpected-situations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">24-hour wedding readiness and backup planning guide</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can Event Coordination Support Gift Management?</h2>
+        <p>Gift collection may appear to be a small part of a wedding, but it involves guest movement, staff responsibilities, storage and communication. When these details are ignored, family members may need to leave their celebrations to manage the arrangements themselves.</p>
+        <p>Experienced <strong className="text-white">Wedding organizers in Bangalore</strong> can help families include gift collection and handover responsibilities in the event-day coordination plan. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planning</a> involves bringing together different event arrangements such as venue coordination, decoration, catering, photography and guest-related requirements. Families can discuss additional coordination needs while preparing their celebration.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. Where should wedding gifts be collected?</h3>
+            <p className="text-[#F5F5F0]/80">A designated area near the entrance or reception space is generally convenient, provided it does not obstruct guest movement.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. Should gifts be recorded during the wedding?</h3>
+            <p className="text-[#F5F5F0]/80">It depends on the family's preference. A simple register can help track gifts when detailed records are required.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. How should cash envelopes be handled?</h3>
+            <p className="text-[#F5F5F0]/80">They should be collected and stored securely by an authorised family member rather than left unattended.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. Who should manage the gift collection area?</h3>
+            <p className="text-[#F5F5F0]/80">A designated family representative or trusted team member should be responsible for receiving and organising gifts.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. What happens to gifts after the wedding?</h3>
+            <p className="text-[#F5F5F0]/80">They should be checked, collected from the venue and handed over to the authorised family member before the event team completes the venue clearance.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. Can gift management be included in the wedding-day plan?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. The collection location, responsible people and handover process can be discussed during event preparation.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding gifts represent the love and blessings of family members and friends. Managing them properly helps ensure that these meaningful items remain organised throughout the celebration.</p>
+        <p>A dedicated collection area, clear responsibilities, suitable storage and a final handover process can make gift management easier for everyone involved. With proper planning and coordination, families can focus on their guests and special moments instead of worrying about small operational details. Professional <strong className="text-white">Wedding organizers in Bangalore</strong> can help families include these arrangements within a well-organised wedding celebration.</p>
+        <p>Planning your wedding celebration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or reach out via our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore wedding planning and event management arrangements for your special day.</p>
+      </article>
+    ),
+    category: "Behind The Scenes",
+    date: "December 15, 2026",
+    readTime: "7 min read",
+    author: "Surya Event Team",
+    image: "https://images.pexels.com/photos/32096881/pexels-photo-32096881.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    likes: 34
+  },
+  {
+    id: "what-happens-when-wedding-plans-change-at-the-last-minute-a-practical-guide-to-managing-unexpected-situations",
+    title: "What Happens When Wedding Plans Change at the Last Minute? A Practical Guide to Managing Unexpected Situations",
+    excerpt: "Discover how to prepare for unexpected wedding-day changes, including weather problems, vendor delays, technical issues and last-minute schedule adjustments.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A wedding is planned around several important arrangements, from venue preparation and decoration to catering, photography and guest coordination. Every team has a responsibility, and all these activities need to come together within a limited time.</p>
+        <p>However, wedding-day situations do not always go according to the original plan. Rain may affect an outdoor function, a vendor may arrive late, a technical issue may interrupt a performance, or the family may request a last-minute change.</p>
+        <p>These situations can create pressure when there is no alternative arrangement. Instead of waiting for a problem to happen, families should discuss possible challenges during the planning stage itself.</p>
+        <p>An experienced <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Event management company in Bangalore</a> can help prepare alternative arrangements, assign responsibilities and coordinate different teams when changes become necessary.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Before the Wedding: Identify What Could Go Wrong</h2>
+        <p>The first step is to understand which arrangements are most important and what could affect them. Not every possible problem requires a complicated solution. Some situations can be handled with a simple alternative, while others need advance coordination with the venue or service team:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Wedding Arrangement</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Possible Challenge</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Preparation Required</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Outdoor venue</td>
+                <td className="p-3 border border-[#D4AF37]/20">Rain or strong wind</td>
+                <td className="p-3 border border-[#D4AF37]/20">Covered alternative space</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Floral decoration</td>
+                <td className="p-3 border border-[#D4AF37]/20">Selected flowers unavailable</td>
+                <td className="p-3 border border-[#D4AF37]/20">Approved substitute flowers</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage setup</td>
+                <td className="p-3 border border-[#D4AF37]/20">Installation delay</td>
+                <td className="p-3 border border-[#D4AF37]/20">Early setup and inspection</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sound system</td>
+                <td className="p-3 border border-[#D4AF37]/20">Microphone or speaker issue</td>
+                <td className="p-3 border border-[#D4AF37]/20">Equipment testing and backup</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering</td>
+                <td className="p-3 border border-[#D4AF37]/20">Meal service delay</td>
+                <td className="p-3 border border-[#D4AF37]/20">Confirmed serving schedule</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest transportation</td>
+                <td className="p-3 border border-[#D4AF37]/20">Vehicle arrives late</td>
+                <td className="p-3 border border-[#D4AF37]/20">Alternate vehicle contact</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20">Schedule changes</td>
+                <td className="p-3 border border-[#D4AF37]/20">Updated event sequence</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>This initial review helps families understand where extra preparation may be useful. Conducting a thorough <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding venue walkthrough before decoration and event setup</a> helps identify these backup points early.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Four Situations That Need Special Attention</h2>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">1. When Weather Changes Affect the Venue</h3>
+        <p>Outdoor weddings and open-air functions require additional preparation because weather conditions can affect both decoration and guest comfort. For example, an outdoor Muhurtha setup may need to be shifted if rain begins before the ceremony. Without an alternative location, the team may have very little time to rearrange the venue.</p>
+        <p>What should be prepared?</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Discuss a covered area with the venue.</li>
+          <li>Check whether guest seating can be moved.</li>
+          <li>Protect electrical connections and technical equipment.</li>
+          <li>Confirm whether the stage or mandapam can be accommodated in another space.</li>
+          <li>Decide who will approve a change in the venue arrangement.</li>
+        </ul>
+        <div className="border-l-2 border-[#D4AF37] bg-[#D4AF37]/10 px-4 py-3 rounded-r-lg my-4 text-sm text-[#F5F5F0]/90">
+          <strong className="text-[#D4AF37]">Practical suggestion:</strong> Finalise the alternative space during the venue discussion itself. Do not wait until the wedding day to find out whether another area is available. Explore more open-air planning tips in our guide on <a href="/blog/destination-and-outdoor-weddings-how-to-create-a-beautiful-celebration-in-the-right-setting" className="text-[#D4AF37] no-underline hover:text-white transition-colors">destination and outdoor weddings</a>.
+        </div>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">2. When Decoration Materials Are Delayed or Unavailable</h3>
+        <p>Floral arrangements and stage decoration often depend on specific materials, colours and designs. Sometimes a selected flower may not be available in the expected quantity, or a delivery may be delayed. Rather than changing the entire design at the last moment, discuss acceptable alternatives before confirming the decoration:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Original Requirement</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Possible Alternative</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Specific seasonal flowers</td>
+                <td className="p-3 border border-[#D4AF37]/20">Similar flowers in a matching colour</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Particular floral backdrop</td>
+                <td className="p-3 border border-[#D4AF37]/20">Alternative arrangement with a similar visual style</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Delayed decorative material</td>
+                <td className="p-3 border border-[#D4AF37]/20">Approved substitute element</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Limited setup time</td>
+                <td className="p-3 border border-[#D4AF37]/20">Prioritise essential decoration areas</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The family should approve the overall design direction and suitable alternatives in advance. This gives the decoration team flexibility without moving too far away from the planned appearance. Learn more in our guides on <a href="/blog/what-should-families-discuss-before-finalizing-their-wedding-decor-design" className="text-[#D4AF37] no-underline hover:text-white transition-colors">what families should discuss before finalizing their wedding decor design</a> and <a href="/blog/how-can-wedding-decoration-be-completed-before-guests-arrive" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how wedding decoration can be completed before guests arrive</a>.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">3. When Sound, Lighting or Equipment Stops Working</h3>
+        <p>Technical problems can affect important moments such as the couple's entry, speeches, family performances and stage announcements. A sound check should be completed before the programme begins, and the team should also know what to do if the primary equipment develops a problem.</p>
+        <p>Technical readiness checklist:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Test all microphones.</li>
+          <li>Check speakers and audio connections.</li>
+          <li>Keep approved music files on an additional device.</li>
+          <li>Test stage lighting and required cues.</li>
+          <li>Check LED screen content, if included.</li>
+          <li>Confirm power availability with the venue.</li>
+          <li>Identify the technical person responsible for resolving issues.</li>
+        </ul>
+        <p>These checks are especially useful when the reception includes multiple performances or audio-visual arrangements. See our complete guide on <a href="/blog/how-can-you-plan-a-smooth-wedding-stage-programme-for-every-special-moment" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a smooth wedding stage programme for every special moment</a> and <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating stage moments, lighting and event teams</a>.</p>
+
+        <h3 className="text-xl font-serif text-[#F5F5F0] mt-6 mb-2">4. When Vendors or Guests Arrive Late</h3>
+        <p>A wedding schedule depends on the arrival of several people and service teams. A delay in one arrangement can affect the next activity. For example, if a decoration team finishes late, the photography team may not get enough time for the planned stage photographs. Similarly, delayed guest transportation can affect the timing of a reception programme.</p>
+        <p>A simple coordination system can help:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Confirm arrival and setup timings with each team.</li>
+          <li>Keep important contact numbers accessible.</li>
+          <li>Assign one person to monitor updates.</li>
+          <li>Inform affected teams whenever the schedule changes.</li>
+          <li>Keep some flexibility between major activities.</li>
+        </ul>
+        <p>An <strong className="text-white">Event management company in Bangalore</strong> can help coordinate these updates so that the family does not need to communicate separately with every service provider. Read our guides on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors for a smooth celebration</a> and <a href="/blog/how-can-you-plan-smooth-airport-and-railway-transfers-for-wedding-guests" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning smooth airport and railway transfers for wedding guests</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Different Approach: Prepare a Priority Plan</h2>
+        <p>When several things happen at once, the team should know which issues need immediate attention. A useful way to organise this is to divide problems into three priority levels:</p>
+        <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6 space-y-4">
+          <div className="space-y-2">
+            <div className="flex items-center justify-between gap-3">
+              <strong className="text-white font-serif text-lg">Priority 1 — Immediate attention</strong>
+              <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-500/40">High</span>
+            </div>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Guest safety and weather-related concerns.</li>
+              <li>Electrical or equipment safety issues.</li>
+              <li>Major venue-related problems.</li>
+            </ul>
+          </div>
+          <hr className="border-white/10" />
+          <div className="space-y-2">
+            <div className="flex items-center justify-between gap-3">
+              <strong className="text-white font-serif text-lg">Priority 2 — Event continuity</strong>
+              <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/40">Medium</span>
+            </div>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Sound or lighting interruptions.</li>
+              <li>Delayed decoration or catering arrangements.</li>
+              <li>Transportation changes affecting guests.</li>
+            </ul>
+          </div>
+          <hr className="border-white/10" />
+          <div className="space-y-2">
+            <div className="flex items-center justify-between gap-3">
+              <strong className="text-white font-serif text-lg">Priority 3 — Minor adjustments</strong>
+              <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white/10 text-[#F5F5F0]/80 border border-white/20">Routine</span>
+            </div>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Small decoration changes.</li>
+              <li>Seating adjustments.</li>
+              <li>Non-essential programme modifications.</li>
+            </ul>
+          </div>
+        </div>
+        <p>This is a practical planning method, not a fixed rule. The actual priority should depend on the situation and the safety of guests and staff.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Who Should Handle Last-Minute Changes?</h2>
+        <p>One common reason for confusion during weddings is that several people try to solve the same problem without knowing who is responsible. A responsibility chart makes communication clearer:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Team or Person</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Main Responsibility</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family representative</td>
+                <td className="p-3 border border-[#D4AF37]/20">Approving important changes</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Event coordinator</td>
+                <td className="p-3 border border-[#D4AF37]/20">Overall communication and follow-up</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Venue-related arrangements</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decoration team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Stage and decoration adjustments</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Technical team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Sound, lighting and equipment</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Food preparation and serving</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Transportation coordinator</td>
+                <td className="p-3 border border-[#D4AF37]/20">Vehicle and guest movement</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20">Updated photography schedule</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The family should also identify one person who can approve major changes. This avoids conflicting instructions during the event. For traditional ceremony scheduling, see our guide on <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a South Indian wedding around Muhurtha timings</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">The Final 24-Hour Wedding Readiness Review</h2>
+        <p>The last day before the wedding is a good time to check pending arrangements. Instead of reviewing every detail through separate conversations, the family and event team can follow one common checklist:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Checkpoint</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">What to Confirm</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue</td>
+                <td className="p-3 border border-[#D4AF37]/20">Main and alternative arrangements</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decoration</td>
+                <td className="p-3 border border-[#D4AF37]/20">Materials, design and setup status</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage</td>
+                <td className="p-3 border border-[#D4AF37]/20">Structure and final inspection</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering</td>
+                <td className="p-3 border border-[#D4AF37]/20">Menu and serving schedule</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Technical</td>
+                <td className="p-3 border border-[#D4AF37]/20">Audio, lighting and power</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Seating and transportation</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20">Schedule and important moments</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Programme</td>
+                <td className="p-3 border border-[#D4AF37]/20">Final sequence and contact person</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The purpose is to identify unfinished work early enough to address it before guests arrive. Pair this with our <a href="/blog/how-can-wedding-catering-be-coordinated-with-the-complete-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding catering coordination guide</a> and <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangement guide</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Does Backup Planning Improve the Wedding Experience?</h2>
+        <p>A backup plan is useful only when the people involved understand it. Keeping an alternative arrangement on paper is not enough if the venue team, family and service providers have different information.</p>
+        <p>A professional <strong className="text-white">Event management company in Bangalore</strong> can help connect the planning details with actual execution. This includes confirming responsibilities, following up on pending work and communicating changes to the relevant teams. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding arrangements</a> may involve venue coordination, decoration, catering, photography, guest accommodation and airport or railway transfers. Discussing these requirements together helps families prepare a more organised celebration.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. Why should a wedding have a backup plan?</h3>
+            <p className="text-[#F5F5F0]/80">A backup plan helps families and event teams handle unexpected situations without creating unnecessary confusion or disrupting important arrangements.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. What is the most important backup arrangement for an outdoor wedding?</h3>
+            <p className="text-[#F5F5F0]/80">An alternative covered space should be discussed with the venue in advance, especially when weather may affect the event.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. How can decoration delays be handled?</h3>
+            <p className="text-[#F5F5F0]/80">Approve suitable substitute materials, confirm delivery schedules and give the decoration team enough setup time.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. What should be done if the sound system stops working?</h3>
+            <p className="text-[#F5F5F0]/80">The technical team should check the issue immediately and use tested backup equipment or an alternative playback arrangement where available.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. Who should make decisions during a wedding emergency?</h3>
+            <p className="text-[#F5F5F0]/80">The family should identify a decision-maker in advance and assign an event coordinator to communicate approved changes.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. Should catering also have a backup arrangement?</h3>
+            <p className="text-[#F5F5F0]/80">Families should discuss serving schedules, expected guest numbers and how the catering team will handle reasonable changes in the event timeline.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. When should the final wedding arrangements be checked?</h3>
+            <p className="text-[#F5F5F0]/80">A final review should be completed before the wedding day, followed by a venue and technical inspection before guests arrive.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. Can last-minute changes be avoided completely?</h3>
+            <p className="text-[#F5F5F0]/80">Not always. However, advance planning, clear communication and suitable alternatives can make unexpected changes easier to manage.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding planning is not only about preparing everything according to the original schedule. It is also about being ready when circumstances change. Weather conditions, technical problems, vendor delays and programme adjustments should all be considered before the celebration begins.</p>
+        <p>A clear backup plan gives every team a better understanding of its responsibilities and helps the family avoid unnecessary pressure. With proper preparation and coordination, even unexpected situations can be managed in a more organised way.</p>
+        <p>An experienced <strong className="text-white">Event management company in Bangalore</strong> can help families prepare these arrangements alongside the main wedding plan, keeping the celebration organised from venue preparation to the final function.</p>
+        <p>Planning your upcoming wedding? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore wedding and event arrangements and discuss the requirements for your celebration.</p>
+      </article>
+    ),
+    category: "Behind The Scenes",
+    date: "December 14, 2026",
+    readTime: "10 min read",
+    author: "Surya Event Team",
+    image: "https://images.pexels.com/photos/38380926/pexels-photo-38380926.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    likes: 46
+  },
+  {
     id: "how-can-you-plan-a-smooth-wedding-stage-programme-for-every-special-moment",
     title: "How Can You Plan a Smooth Wedding Stage Programme for Every Special Moment?",
     excerpt: "Learn how to organise couple entries, family performances, speeches, stage lighting and audio arrangements for a well-coordinated wedding programme.",
@@ -479,7 +1265,7 @@ export const BLOG_POSTS: BlogPost[] = [
             </tbody>
           </table>
         </div>
-        <p>A <strong className="text-white">South Indian wedding planner</strong> should use the family's confirmed ritual schedule rather than assuming that every wedding follows the same sequence. Explore our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a> and <a href="/blog/top-south-indian-wedding-trends-muhurtha-stage-structures" className="text-[#D4AF37] no-underline hover:text-white transition-colors">top South Indian wedding trends for Muhurtha stage structures</a>.</p>
+        <p>A <strong className="text-white">South Indian wedding planner</strong> should use the family's confirmed ritual schedule rather than assuming that every wedding follows the same sequence. For a full breakdown of pooja materials, mandapam readiness, and priest coordination, read our guide on <a href="/blog/what-should-be-prepared-for-traditional-wedding-rituals-a-complete-planning-guide" className="text-[#D4AF37] no-underline hover:text-white transition-colors">what should be prepared for traditional wedding rituals</a>, and explore our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a> and <a href="/blog/top-south-indian-wedding-trends-muhurtha-stage-structures" className="text-[#D4AF37] no-underline hover:text-white transition-colors">top South Indian wedding trends for Muhurtha stage structures</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can the Wedding Day Schedule Be Prepared?</h2>
         <p>A wedding-day schedule should work backwards from the Muhurtha. This makes it easier to identify which arrangements must be completed first. The following is an illustrative schedule. Actual timings should be adjusted according to the priest's instructions and the family's requirements:</p>
@@ -1242,7 +2028,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>The purpose is to make sure that every team understands what is different about each function. If the same venue is being used for multiple celebrations, the team should also confirm when the previous setup needs to be cleared and when the next installation can begin. Read our guides on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a> and <a href="/blog/how-to-coordinate-a-traditional-south-indian-wedding-from-muhurtha-to-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating a traditional South Indian wedding from Muhurtha to reception</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Happens When a Vendor Is Delayed?</h2>
-        <p>Even with advance planning, unexpected delays can happen. A material delivery may take longer than expected, a technical issue may occur or a venue access time may change. The important thing is to have a communication and response process:</p>
+        <p>Even with advance planning, unexpected delays can happen. A material delivery may take longer than expected, a technical issue may occur or a venue access time may change. For a complete priority framework and weather/equipment contingencies, read our guide on <a href="/blog/what-happens-when-wedding-plans-change-at-the-last-minute-a-practical-guide-to-managing-unexpected-situations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">managing unexpected wedding-day situations and last-minute changes</a>. The important thing is to have a communication and response process:</p>
         <ul className="list-disc pl-5 space-y-2 text-[#F5F5F0]/80">
           <li><strong className="text-white">1. Identify the Issue Early:</strong> The responsible coordinator should inform the event team as soon as a delay becomes known. Waiting until the event is about to begin can make the problem harder to manage.</li>
           <li><strong className="text-white">2. Understand Which Activities Are Affected:</strong> Not every delay affects the entire event. For example, a delay in an additional photo backdrop may not affect the ceremony, but a delay in the main stage installation could affect several other activities. Identify the tasks that depend on the delayed work.</li>
@@ -2247,7 +3033,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">6. Why Is Guest Management Also Important?</h2>
         <p>A wedding is not only about the couple and their immediate family. Guests travelling from different cities may need accommodation, transportation and clear information about event locations.</p>
-        <p>Planning these requirements in advance helps make the celebration more comfortable for everyone. For practical tips on hotel blocks, airport transfers, and warm welcomes, read our guide on <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">welcoming outstation guests to a South Indian wedding</a>.</p>
+        <p>Planning these requirements in advance helps make the celebration more comfortable for everyone. For practical tips on hotel blocks, airport transfers, and warm welcomes, read our guide on <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">welcoming outstation guests to a South Indian wedding</a>, and organise arrival gift tables smoothly with our <a href="/blog/wedding-gift-management-tips" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding gift management tips</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>How can the right wedding planner in Bangalore make your wedding easier? By coordinating venues, decoration, catering, photography and guest arrangements, a professional team can help families manage different responsibilities more effectively.</p>
