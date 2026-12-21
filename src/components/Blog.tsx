@@ -32,6 +32,266 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "destination-wedding-welcome-kits-small-details-that-make-guests-feel-special",
+    title: "Destination Wedding Welcome Kits: Small Details That Make Guests Feel Special",
+    excerpt: "Discover thoughtful destination wedding welcome kit ideas, useful guest essentials and simple ways to organise a comfortable arrival experience in Karnataka.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A destination wedding is not just about the wedding ceremony. It is also about giving friends and family a memorable experience from the moment they reach the celebration location.</p>
+        <p>Guests may travel from different cities, arrive at different times and have questions about their accommodation, wedding functions and local arrangements. A thoughtfully prepared welcome kit can make their arrival easier while giving them a warm introduction to the celebrations.</p>
+        <p>For families planning a wedding in Karnataka, welcome kits can also reflect the destination, local culture and overall theme of the event. A <a href="/blog/destination-and-outdoor-weddings-how-to-create-a-beautiful-celebration-in-the-right-setting" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Destination wedding planner Karnataka</a> can help coordinate these small but meaningful details along with the wider guest arrangements.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Are Wedding Welcome Kits Worth Planning?</h2>
+        <p>After travelling, guests usually need a few basic things to settle comfortably. Instead of searching for information or asking family members repeatedly, they can find useful details in one place. A well-planned welcome kit can help with:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Sharing the wedding schedule.</li>
+          <li>Providing important contact details.</li>
+          <li>Explaining venue and accommodation information.</li>
+          <li>Offering small travel essentials.</li>
+          <li>Introducing guests to the wedding theme.</li>
+          <li>Making the arrival experience more organised.</li>
+        </ul>
+        <p>It is not necessary to make every welcome kit expensive. Practicality, presentation and thoughtful selection matter more than the number of items. Learn more about arrival care in our guide on <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">welcoming outstation guests to a South Indian wedding</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Should You Include in a Wedding Welcome Kit?</h2>
+        <p>The contents should depend on the destination, season, guest profile and wedding budget. The following ideas can help families prepare a useful kit:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Item</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Why It Is Useful</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Printed wedding itinerary</td>
+                <td className="p-3 border border-[#D4AF37]/20">Helps guests understand the function schedule</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Welcome note</td>
+                <td className="p-3 border border-[#D4AF37]/20">Gives guests a personal greeting</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Bottled water</td>
+                <td className="p-3 border border-[#D4AF37]/20">Useful after travelling</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Local snacks</td>
+                <td className="p-3 border border-[#D4AF37]/20">Introduces guests to regional flavours</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Basic toiletries</td>
+                <td className="p-3 border border-[#D4AF37]/20">Helpful for guests staying away from home</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Tissues and wet wipes</td>
+                <td className="p-3 border border-[#D4AF37]/20">Convenient during travel and functions</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Small stationery kit</td>
+                <td className="p-3 border border-[#D4AF37]/20">Useful for writing notes or checking details</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Emergency contact card</td>
+                <td className="p-3 border border-[#D4AF37]/20">Helps guests reach the right person</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Local information card</td>
+                <td className="p-3 border border-[#D4AF37]/20">Shares useful destination information</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Families can select only the items that suit their requirements. The kit should remain easy to carry and store in the guest rooms.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Make the Welcome Kit Reflect the Wedding Destination</h2>
+        <p>One way to make a welcome kit memorable is to include elements inspired by the wedding location. For a celebration in Karnataka, families can consider:</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-white">Local Food and Snacks:</strong> Include a few packaged regional snacks that are easy to store and distribute. Check dietary preferences and allergies before finalising the selection.</p>
+          <p><strong className="text-white">Regional Design Elements:</strong> The packaging can use colours, patterns or illustrations inspired by the destination. These details can connect the welcome kit with the wedding's visual theme.</p>
+          <p><strong className="text-white">A Personal Welcome Message:</strong> A short note from the couple or their families can make the kit feel more personal. It can welcome guests, thank them for travelling and share a few details about the upcoming celebrations.</p>
+          <p><strong className="text-white">A Small Local Souvenir:</strong> A lightweight keepsake can help guests remember the destination. Select something practical and easy to carry rather than an item that may create luggage difficulties.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How to Prepare the Wedding Itinerary Card</h2>
+        <p>The itinerary card is one of the most useful parts of the welcome kit. It should provide clear information without overwhelming guests. A simple format can look like this:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Information</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Details to Include</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple's names</td>
+                <td className="p-3 border border-[#D4AF37]/20">Names of the bride and groom</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Welcome message</td>
+                <td className="p-3 border border-[#D4AF37]/20">A short greeting</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Function schedule</td>
+                <td className="p-3 border border-[#D4AF37]/20">Date, time and function name</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue details</td>
+                <td className="p-3 border border-[#D4AF37]/20">Location of each event</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Dress suggestions</td>
+                <td className="p-3 border border-[#D4AF37]/20">Only if communicated by the family</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Contact information</td>
+                <td className="p-3 border border-[#D4AF37]/20">Designated event contact</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Transportation</td>
+                <td className="p-3 border border-[#D4AF37]/20">Pickup or shuttle details, if arranged</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>Use readable fonts and simple language. If guests are travelling from different regions, a bilingual or multilingual card may be useful. Keep pickup and shuttle details aligned with our guide on <a href="/blog/how-can-you-plan-smooth-airport-and-railway-transfers-for-wedding-guests" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan smooth airport and railway transfers for wedding guests</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Organising Welcome Kit Distribution</h2>
+        <p>Preparing the kits is only one part of the process. They must also reach the correct guests at the right time. A distribution plan can prevent confusion, particularly when several families and groups are arriving at different times:</p>
+        <ol className="list-decimal pl-5 space-y-2 text-[#F5F5F0]/80">
+          <li><strong className="text-white">Prepare an Updated Guest List:</strong> Collect the names, room numbers and arrival details of guests. Confirm the information with the accommodation team before distributing the kits.</li>
+          <li><strong className="text-white">Group Kits According to Guest Requirements:</strong> Some guests may need different arrangements based on their stay, dietary preferences or family group. Keep these requirements clearly recorded.</li>
+          <li><strong className="text-white">Coordinate With the Hotel Team:</strong> If kits are being placed in guest rooms, confirm the delivery process and room allocation with the hotel staff.</li>
+          <li><strong className="text-white">Assign a Distribution Coordinator:</strong> One person should monitor the distribution and maintain a record of completed deliveries.</li>
+          <li><strong className="text-white">Keep Extra Kits Ready:</strong> A few additional kits can help manage late additions or unexpected guest arrivals. The quantity should be decided according to the final guest list and budget.</li>
+        </ol>
+        <p>Similarly, organising gift collection and handover smoothly keeps guest desks clutter-free—see our <a href="/blog/wedding-gift-management-tips" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding gift management tips</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Simple Welcome Kit Preparation Timeline</h2>
+        <p>Preparing everything at the last moment can create unnecessary pressure. A basic timeline makes the process easier to manage:</p>
+        <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6 space-y-3">
+          <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">Preparation Schedule</h3>
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-[#F5F5F0]/80">
+            <li><strong className="text-white">3–4 weeks before the wedding:</strong> Decide the welcome kit concept, approximate quantity and budget.</li>
+            <li><strong className="text-white">2–3 weeks before the wedding:</strong> Finalise the items, packaging design and printed materials.</li>
+            <li><strong className="text-white">1 week before the wedding:</strong> Confirm the guest list, accommodation details and arrival information.</li>
+            <li><strong className="text-white">2–3 days before the wedding:</strong> Assemble the kits and check that the contents are complete.</li>
+            <li><strong className="text-white">During guest arrivals:</strong> Distribute the kits and update the delivery record.</li>
+          </ol>
+        </div>
+        <p>The schedule can be adjusted depending on the number of guests, availability of materials and destination logistics. Keep all milestones synchronized using our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Common Mistakes to Avoid</h2>
+        <p>Even a beautiful welcome kit can become inconvenient if important details are overlooked:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Mistake</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">How to Avoid It</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Adding too many items</td>
+                <td className="p-3 border border-[#D4AF37]/20">Choose useful and lightweight products</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Printing incorrect function details</td>
+                <td className="p-3 border border-[#D4AF37]/20">Verify the itinerary before printing</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring dietary preferences</td>
+                <td className="p-3 border border-[#D4AF37]/20">Check food-related requirements</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Using difficult packaging</td>
+                <td className="p-3 border border-[#D4AF37]/20">Select packaging that is easy to carry</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not checking room allocation</td>
+                <td className="p-3 border border-[#D4AF37]/20">Coordinate with the accommodation team</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Preparing too few kits</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keep a reasonable extra quantity</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Missing contact details</td>
+                <td className="p-3 border border-[#D4AF37]/20">Include a designated contact person</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Keeping the Welcome Experience Within Budget</h2>
+        <p>Welcome kits should complement the wedding budget rather than create unnecessary expenses. Consider these practical approaches:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Set a per-kit budget before selecting products.</li>
+          <li>Prioritise useful essentials over decorative extras.</li>
+          <li>Use simple packaging with a personalised card.</li>
+          <li>Purchase items in suitable quantities.</li>
+          <li>Avoid including products that guests are unlikely to use.</li>
+          <li>Compare packaging and printing options before confirming an order.</li>
+        </ul>
+        <p>A small kit with carefully selected items can feel more thoughtful than an expensive collection of unnecessary products. For more cost-effective planning strategies, read our guide on <a href="/blog/how-to-plan-a-beautiful-wedding-within-your-budget" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a beautiful wedding within your budget</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Event Coordination Helps Manage Guest Welcome Kits</h2>
+        <p>Welcome kits involve several small activities, including guest-list updates, packaging, printing, room allocation and distribution. When these tasks are handled separately without proper communication, mistakes can occur.</p>
+        <p>A <strong className="text-white">Destination wedding planner Karnataka</strong> can help coordinate the welcome kit process with the accommodation and event teams, based on the family's approved requirements. The planning team can also help align the welcome kit design with the wedding theme, function schedule and guest hospitality arrangements. For destination celebrations, this coordination becomes particularly useful when guests arrive at different times or stay across multiple accommodation locations. Learn more in our guides on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a> and <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. What is a wedding welcome kit?</h3>
+            <p className="text-[#F5F5F0]/80">It is a collection of useful items and information provided to wedding guests to make their stay and participation in the celebrations more comfortable.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. When should wedding welcome kits be distributed?</h3>
+            <p className="text-[#F5F5F0]/80">They are generally distributed during guest check-in or placed in rooms before guests arrive, depending on the accommodation arrangements.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. What is the most important item in a welcome kit?</h3>
+            <p className="text-[#F5F5F0]/80">A clear wedding itinerary and important contact information are especially useful because they help guests understand the event schedule and know whom to contact.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. Should welcome kits be different for every guest?</h3>
+            <p className="text-[#F5F5F0]/80">Not necessarily. Standard kits can be prepared for most guests, with additional items for specific requirements where needed.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. Can local products be included in welcome kits?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Packaged local snacks or small destination-inspired souvenirs can make the experience more memorable.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. How many extra welcome kits should be prepared?</h3>
+            <p className="text-[#F5F5F0]/80">The number depends on the guest list and likelihood of last-minute additions. Keeping a small reserve is a practical approach.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. Who should distribute the welcome kits?</h3>
+            <p className="text-[#F5F5F0]/80">A designated event coordinator or accommodation team member can manage distribution using an updated guest and room list.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. Can welcome kits match the wedding theme?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Packaging, colours, welcome cards and selected items can be designed to complement the overall celebration theme.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>A wedding welcome kit may seem like a small arrangement, but it can make a meaningful difference to the guest experience. From a useful itinerary and local snacks to a personal welcome message, every selected item can help guests feel comfortable and included. The key is to plan the contents carefully, confirm guest details and coordinate distribution before arrivals begin.</p>
+        <p>A <strong className="text-white">Destination wedding planner Karnataka</strong> can help bring these arrangements together as part of a well-coordinated destination celebration.</p>
+        <p>Planning a destination wedding in Karnataka? Connect with <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding services</a>, browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or reach out via our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your wedding arrangements, guest hospitality requirements and celebration planning.</p>
+      </article>
+    ),
+    category: "Behind The Scenes",
+    date: "December 21, 2026",
+    readTime: "8 min read",
+    author: "Surya Event Team",
+    image: "https://images.pexels.com/photos/12303272/pexels-photo-12303272.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    likes: 35
+  },
+  {
     id: "what-should-be-prepared-for-traditional-wedding-rituals-a-complete-planning-guide",
     title: "What Should Be Prepared for Traditional Wedding Rituals? A Complete Planning Guide",
     excerpt: "Explore how to organise wedding ritual materials, priest coordination, mandapam arrangements and family responsibilities for a traditional South Indian wedding.",
@@ -4175,7 +4435,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <li>Rest areas</li>
           <li>Other functions</li>
         </ul>
-        <p>A well-organized layout allows guests to enjoy the venue instead of spending time figuring out where everything is. To map out every phase smoothly without last-minute stress, follow our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Complete Wedding Planning Timeline: What to Plan Before Your Big Day</a>.</p>
+        <p>A well-organized layout allows guests to enjoy the venue instead of spending time figuring out where everything is. Pairing clear signage with <a href="/blog/destination-wedding-welcome-kits-small-details-that-make-guests-feel-special" className="text-[#D4AF37] no-underline hover:text-white transition-colors">thoughtful destination wedding welcome kits and printed itineraries</a> makes arrivals effortless, while our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Complete Wedding Planning Timeline: What to Plan Before Your Big Day</a> helps you map out every phase smoothly.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Plan for Both Day and Night</h2>
         <p>An outdoor celebration can look completely different during the day and after sunset.</p>
