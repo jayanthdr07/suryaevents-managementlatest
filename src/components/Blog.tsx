@@ -297,7 +297,7 @@ export const BLOG_POSTS: BlogPost[] = [
     date: "December 23, 2026",
     readTime: "9 min read",
     author: "Surya Event Team",
-    image: "https://images.pexels.com/photos/30215307/pexels-photo-30215307.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    image: "https://images.pexels.com/photos/36782322/pexels-photo-36782322.jpeg?auto=compress&cs=tinysrgb&w=1200",
     likes: 40
   },
   {
