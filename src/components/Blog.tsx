@@ -32,6 +32,572 @@ export interface BlogPost {
 
 export const BLOG_POSTS: BlogPost[] = [
   {
+    id: "how-to-organise-wedding-family-photos-without-missing-important-moments",
+    title: "How to Organise Wedding Family Photos Without Missing Important Moments?",
+    excerpt: "Learn how to organise family portraits, group photographs, guest photo sessions and important wedding moments with a practical photography coordination plan.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>Wedding photographs help families preserve the memories of one of their most important celebrations. From traditional family portraits to candid guest moments, every photograph tells a part of the wedding story.</p>
+        <p>However, when several functions and hundreds of guests are involved, organising photography can become challenging. Important family members may not be available together, group photographs may take longer than expected, and the couple may miss time with their guests.</p>
+        <p>A simple photography coordination plan can make these moments easier to manage. With proper communication between the family, photographer and event team, important photographs can be planned without interrupting the flow of the celebration. Explore more candid styles in our guide on <a href="/blog/wedding-photography-trends-creating-beautiful-moments-beyond-the-main-stage" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding photography trends beyond the main stage</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Does Wedding Photography Coordination Matter?</h2>
+        <p>Photography is not only about capturing beautiful images. It also involves understanding the event schedule, identifying important people and selecting suitable locations. A well-organised plan helps to:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Make sure important family members are included.</li>
+          <li>Reduce unnecessary waiting during group photographs.</li>
+          <li>Keep photography sessions within the event schedule.</li>
+          <li>Identify suitable locations for portraits.</li>
+          <li>Capture important rituals without disturbing them.</li>
+          <li>Give the couple more time to enjoy the celebration.</li>
+        </ul>
+        <p>Experienced <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Wedding organizers in Bangalore</a> can help coordinate the photography schedule with the family's function timeline and other event arrangements.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Create a Family Photography List Before the Wedding</h2>
+        <p>One of the easiest ways to avoid missing important photographs is to prepare a list in advance. The family can discuss which combinations and moments are important to them:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Photography Group</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Suggested Photographs</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple portraits</td>
+                <td className="p-3 border border-[#D4AF37]/20">Bride and groom together</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Immediate family</td>
+                <td className="p-3 border border-[#D4AF37]/20">Couple with parents</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Siblings</td>
+                <td className="p-3 border border-[#D4AF37]/20">Bride and groom with their siblings</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Grandparents</td>
+                <td className="p-3 border border-[#D4AF37]/20">Couple with grandparents</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Extended family</td>
+                <td className="p-3 border border-[#D4AF37]/20">Family group portraits</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Friends</td>
+                <td className="p-3 border border-[#D4AF37]/20">Couple with close friends</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Relatives</td>
+                <td className="p-3 border border-[#D4AF37]/20">Separate groups from both families</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Special guests</td>
+                <td className="p-3 border border-[#D4AF37]/20">Photographs with important guests</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The list should be customised according to the family's preferences. Not every wedding needs the same number of group photographs.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Plan Photography Around Different Wedding Functions</h2>
+        <p>Each wedding function creates different photography opportunities. Instead of trying to capture everything during one session, divide the requirements across the event schedule (read our guide on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>):</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-white">Engagement Ceremony:</strong> The engagement function can include ring exchange photographs, couple portraits, family pictures and candid guest moments.</p>
+          <p><strong className="text-white">Mehendi Function:</strong> Focus on close-up details, henna designs, family interactions and informal group photographs.</p>
+          <p><strong className="text-white">Sangeet Celebration:</strong> Capture performances, stage moments, family participation and candid reactions from guests.</p>
+          <p><strong className="text-white">Muhurtha Ceremony:</strong> Important photographs may include traditional rituals, family blessings, the couple and significant ceremony moments. The photographer should understand the ceremony sequence in advance—see <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a South Indian wedding around Muhurtha timings</a>.</p>
+          <p><strong className="text-white">Reception:</strong> Reception photography can include couple portraits, stage photographs, family groups and guest interactions—learn more in <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">behind a smooth wedding reception</a>.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Choose the Right Locations for Family Portraits</h2>
+        <p>The location of group photographs affects both the quality of images and the movement of guests. A suitable location should have enough space, comfortable lighting and easy access. Consider these options:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>A decorated wedding stage for formal family portraits.</li>
+          <li>A floral entrance for welcoming photographs.</li>
+          <li>A quieter area for couple portraits.</li>
+          <li>An outdoor space for larger family groups, if available.</li>
+          <li>A simple background for photographs with elderly relatives.</li>
+        </ul>
+        <p>The selected location should not block the entrance, dining area or main guest pathways. Explore layout tips in <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a> and <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Prepare a Photography Schedule</h2>
+        <p>A photography schedule helps the photographer and family understand when different pictures should be captured. The following is a sample plan that can be adjusted according to the wedding programme:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Photography Activity</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Suggested Schedule</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue and decoration photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20">Before guest arrival</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple portraits</td>
+                <td className="p-3 border border-[#D4AF37]/20">During the agreed photography session</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Immediate family photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20">Around the planned portrait session</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ritual photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20">During the ceremony</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Extended family groups</td>
+                <td className="p-3 border border-[#D4AF37]/20">At the designated group-photo session</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest candid photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20">Throughout the celebration</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception stage photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20">During the reception</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The schedule should remain flexible because wedding ceremonies and guest arrivals may take different amounts of time. Make sure venue and stage decor is ready early with our <a href="/blog/how-to-manage-wedding-event-setup-and-dismantling-without-last-minute-stress" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding event setup and dismantling guide</a> and <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Assign a Family Photography Coordinator</h2>
+        <p>The photographer may not know every relative personally. This is why assigning a family representative can be helpful. The coordinator can:</p>
+        <ol className="list-decimal pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Maintain the family photography list.</li>
+          <li>Inform relatives when their group is needed.</li>
+          <li>Help locate elderly family members.</li>
+          <li>Coordinate with the photographer.</li>
+          <li>Avoid repeated announcements.</li>
+          <li>Confirm that important groups have been photographed.</li>
+        </ol>
+        <p>For larger weddings, one representative from each side of the family can help manage their respective groups.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How to Make Group Photographs More Comfortable</h2>
+        <p>Large group photographs can take time, especially when guests are unfamiliar with the process. A few simple arrangements can make them easier:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Inform family members about the photography schedule.</li>
+          <li>Keep the selected location ready.</li>
+          <li>Photograph smaller groups before combining everyone.</li>
+          <li>Give elderly guests comfortable seating while waiting.</li>
+          <li>Keep unnecessary movement away from the photography area.</li>
+          <li>Avoid scheduling every group photograph during the busiest part of the event.</li>
+        </ul>
+        <p>A <strong className="text-white">Wedding organizers in Bangalore</strong> team can help coordinate the people, venue space and event timing so that photography does not interrupt other activities. See our tips on <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangements</a> and <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">thoughtful guest hospitality</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Common Photography Coordination Mistakes</h2>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Common Mistake</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Better Approach</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not preparing a family list</td>
+                <td className="p-3 border border-[#D4AF37]/20">Create and share a list in advance</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Forgetting distant relatives</td>
+                <td className="p-3 border border-[#D4AF37]/20">Ask both families to review the list</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Calling everyone at once</td>
+                <td className="p-3 border border-[#D4AF37]/20">Arrange photographs group by group</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Choosing a crowded location</td>
+                <td className="p-3 border border-[#D4AF37]/20">Select a suitable photography area</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring elderly guests</td>
+                <td className="p-3 border border-[#D4AF37]/20">Arrange comfortable seating and assistance</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not sharing the event schedule</td>
+                <td className="p-3 border border-[#D4AF37]/20">Coordinate with the photographer beforehand</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Spending too long on portraits</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keep the group list organised</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Wedding Photography Preparation Checklist</h2>
+        <p>Use this checklist before the celebration:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Discuss photography expectations with the family.</li>
+          <li>Prepare the important family group list.</li>
+          <li>Share the function schedule with the photographer.</li>
+          <li>Select suitable portrait locations.</li>
+          <li>Assign family photography coordinators.</li>
+          <li>Identify important rituals and special moments.</li>
+          <li>Plan a separate session for larger family groups.</li>
+          <li>Make comfortable arrangements for elderly guests.</li>
+          <li>Check that all important groups have been photographed.</li>
+        </ul>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Coordinating Photography With the Overall Wedding Setup</h2>
+        <p>Photography arrangements work best when they are considered alongside the venue and event design. For example, stage decoration should leave sufficient space for family portraits. Lighting should support clear photographs, and guest seating should not obstruct important camera positions. Explore how lighting shapes visual quality in <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand South Indian wedding reception</a>.</p>
+        <p>The photography team should also be informed about stage changes, performance schedules and ceremony timings—see <a href="/blog/how-can-you-plan-a-smooth-wedding-stage-programme-for-every-special-moment" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a smooth wedding stage programme</a>. <strong className="text-white">Wedding organizers in Bangalore</strong> can help connect these different arrangements by coordinating with the decoration team, venue staff, family representatives and photographers, as outlined in our guide on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a>.</p>
+        <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, families can discuss their <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding stage arrangements, floral styling and overall celebration setup</a> so that the event spaces are planned with the guest experience in mind.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. When should the wedding photography list be prepared?</h3>
+            <p className="text-[#F5F5F0]/80">It is better to prepare the list during the planning stage so that family members and photographers have enough time to discuss the requirements.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. Who should coordinate family group photographs?</h3>
+            <p className="text-[#F5F5F0]/80">A family representative can help gather relatives and communicate with the photographer during the planned session.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. How can elderly family members be included comfortably?</h3>
+            <p className="text-[#F5F5F0]/80">Choose accessible photography locations, provide seating and avoid making them wait for long periods.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. Should photography be planned separately for each function?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Different functions have different important moments, so a separate photography plan helps cover them more effectively.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. How can large family photographs be organised?</h3>
+            <p className="text-[#F5F5F0]/80">Start with smaller groups and gradually combine them into larger photographs. This makes it easier to identify who is still needed.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. Should the photographer receive the wedding itinerary?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Sharing the event schedule helps the photographer prepare for important moments and understand when each function will take place.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. How can the stage be made suitable for photography?</h3>
+            <p className="text-[#F5F5F0]/80">Consider the available space, seating arrangement, lighting and camera access while finalising the stage design.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. Can candid photographs be included in the photography plan?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. The photographer can capture natural guest interactions, family moments and celebrations throughout the event alongside planned portraits.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding photography becomes easier when important moments, family groups and suitable locations are identified in advance. A simple list, a realistic schedule and clear communication can prevent unnecessary delays and help families enjoy their celebration. The aim is not to turn every photograph into a scheduled activity, but to make sure meaningful family moments are not missed.</p>
+        <p>With thoughtful coordination, <strong className="text-white">Wedding organizers in Bangalore</strong> can help families align photography arrangements with the overall wedding programme and create a comfortable experience for everyone.</p>
+        <p>Planning your wedding celebration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your wedding arrangements, stage styling and event coordination requirements.</p>
+      </article>
+    ),
+    category: "Behind The Scenes",
+    date: "December 23, 2026",
+    readTime: "9 min read",
+    author: "Surya Event Team",
+    image: "https://images.pexels.com/photos/36782322/pexels-photo-36782322.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    likes: 40
+  },
+  {
+    id: "how-to-manage-wedding-event-setup-and-dismantling-without-last-minute-stress",
+    title: "How to Manage Wedding Event Setup and Dismantling Without Last-Minute Stress?",
+    excerpt: "Learn how to organise wedding venue setup, decoration installation, event team coordination and post-event dismantling with a practical checklist.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A wedding celebration involves much more than preparing the venue for guests. Before the event begins, different teams need to install decorations, arrange furniture, prepare the stage, check lighting and complete several other activities. Once the celebration is over, the same venue needs to be cleared and handed back according to the agreed schedule.</p>
+        <p>Without proper coordination, these activities can become difficult to manage. Decoration materials may arrive late, teams may overlap while working, or important items may be left behind during dismantling.</p>
+        <p>A well-organised setup and dismantling plan helps families manage these responsibilities without unnecessary confusion. A <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Wedding management company</a> can coordinate the preparation, installation and post-event activities according to the venue requirements and event schedule.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Is Wedding Setup Planning Important?</h2>
+        <p>The setup process creates the foundation for the entire celebration. Every team needs to understand its responsibilities, working area and completion time. Proper planning helps with:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Completing decoration before guest arrival.</li>
+          <li>Coordinating different vendors and service providers.</li>
+          <li>Avoiding unnecessary delays during installation.</li>
+          <li>Keeping the venue organised and accessible.</li>
+          <li>Checking stage, lighting and seating arrangements.</li>
+          <li>Managing the removal of materials after the event.</li>
+        </ul>
+        <p>When these activities are planned in advance, the event team can focus on the celebration instead of solving avoidable problems. See our step-by-step installation timing guide in <a href="/blog/how-can-wedding-decoration-be-completed-before-guests-arrive" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how wedding decoration can be completed before guests arrive</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Needs to Be Prepared Before the Wedding Setup?</h2>
+        <p>Before installation begins, prepare a clear list of all required arrangements:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Preparation Area</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Important Details</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue access</td>
+                <td className="p-3 border border-[#D4AF37]/20">Setup permissions and entry timings</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decoration</td>
+                <td className="p-3 border border-[#D4AF37]/20">Flowers, backdrops, draping and structures</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage</td>
+                <td className="p-3 border border-[#D4AF37]/20">Platform, seating and stage elements</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Decorative and functional lighting</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Furniture</td>
+                <td className="p-3 border border-[#D4AF37]/20">Guest seating, tables and counters</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Electrical arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Power points and equipment requirements</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Food counters and service setup</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Signage</td>
+                <td className="p-3 border border-[#D4AF37]/20">Welcome boards and direction signs</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Team coordination</td>
+                <td className="p-3 border border-[#D4AF37]/20">Vendor contacts and assigned responsibilities</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The list should be reviewed with the venue team and relevant vendors so that everyone follows the same plan. Keep broader preparation milestones aligned using our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Creating a Setup Timeline for Different Teams</h2>
+        <p>A wedding venue may require several teams to work in the same space. If their activities are not scheduled properly, one team's work may interrupt another team's installation. For example, stage decoration may need to be completed before final lighting adjustments and photography checks. A sample sequence can be organised as follows:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Stage</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Activity</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Coordination Required</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">First</td>
+                <td className="p-3 border border-[#D4AF37]/20">Venue access and area inspection</td>
+                <td className="p-3 border border-[#D4AF37]/20">Venue team</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Second</td>
+                <td className="p-3 border border-[#D4AF37]/20">Stage and major structure installation</td>
+                <td className="p-3 border border-[#D4AF37]/20">Decoration team</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Third</td>
+                <td className="p-3 border border-[#D4AF37]/20">Electrical and lighting setup</td>
+                <td className="p-3 border border-[#D4AF37]/20">Technical team</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Fourth</td>
+                <td className="p-3 border border-[#D4AF37]/20">Floral styling and finishing</td>
+                <td className="p-3 border border-[#D4AF37]/20">Floral team</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Fifth</td>
+                <td className="p-3 border border-[#D4AF37]/20">Furniture and seating arrangement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Venue and furniture teams</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sixth</td>
+                <td className="p-3 border border-[#D4AF37]/20">Final cleaning and inspection</td>
+                <td className="p-3 border border-[#D4AF37]/20">Venue and event team</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Seventh</td>
+                <td className="p-3 border border-[#D4AF37]/20">Guest readiness check</td>
+                <td className="p-3 border border-[#D4AF37]/20">Event coordinator</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The actual order may change depending on the venue, decoration design and permissions. Learn how vendor roles stay synchronized in <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to coordinate different wedding vendors for a smooth celebration</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Coordinating Decoration Installation</h2>
+        <p>Decoration installation should follow the approved design and venue layout. The team should know which elements need to be installed first and which areas must remain accessible. Review our <a href="/blog/what-should-families-discuss-before-finalizing-their-wedding-decor-design" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding decor design discussion checklist</a> before setup begins:</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-white">Stage and Backdrop Setup:</strong> The stage is often one of the main visual areas of a wedding. Its structure, backdrop, seating and decorative elements should be checked before final styling.</p>
+          <p><strong className="text-white">Floral Arrangements:</strong> Fresh flowers should be arranged according to the approved design and installation schedule. Their placement should not block pathways or important event facilities. Explore garland and botanical techniques in <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a>.</p>
+          <p><strong className="text-white">Lighting and Electrical Checks:</strong> Decorative lighting should be tested before the event. Electrical connections and equipment placement should also be checked by the responsible technical team.</p>
+          <p><strong className="text-white">Entrance and Guest Areas:</strong> Entrance decoration, welcome boards and guest seating should be completed before guests start arriving—see our <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration guide</a>.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Managing Multiple Wedding Functions at One Venue</h2>
+        <p>Some weddings use the same venue for engagement ceremonies, Mehendi, Sangeet, Muhurtha and reception functions. In such cases, the setup plan should identify which elements can remain in place and which need to be changed:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Seating arrangements may need to change between functions.</li>
+          <li>Stage backdrops may require updates.</li>
+          <li>Lighting settings may differ for each celebration.</li>
+          <li>Welcome boards and function signage should be updated.</li>
+          <li>Dining arrangements may need to be adjusted according to the schedule.</li>
+        </ul>
+        <p>A <strong className="text-white">Wedding management company</strong> can help coordinate these changes with the venue and decoration teams so that the transition between functions remains organised. Read our guide on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why a Final Venue Inspection Is Necessary</h2>
+        <p>Before opening the venue to guests, the event team should conduct a complete inspection. This is the time to identify incomplete arrangements and correct them before the celebration begins. The inspection should cover:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Stage structure and seating.</li>
+          <li>Floral decoration and finishing.</li>
+          <li>Lighting and electrical equipment.</li>
+          <li>Guest seating and movement pathways.</li>
+          <li>Entrance and directional signage.</li>
+          <li>Dining and service areas.</li>
+          <li>Restrooms and essential facilities.</li>
+          <li>Photography and activity spaces.</li>
+        </ul>
+        <p>The inspection should also confirm that the venue is clean and ready for guests. Pair this with our <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding venue walkthrough checklist</a> and <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangement guide</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Planning the Dismantling Process After the Event</h2>
+        <p>Once the wedding celebration ends, the work is not finished. Decoration materials, furniture, lighting equipment and other items may need to be removed. A dismantling plan should be prepared before the event rather than decided at the last moment:</p>
+        <ol className="list-decimal pl-5 space-y-2 text-[#F5F5F0]/80">
+          <li><strong className="text-white">Confirm the Venue Handover Time:</strong> Check the agreed time by which the venue must be cleared. This helps the team plan the removal schedule.</li>
+          <li><strong className="text-white">Assign Responsibilities:</strong> Every vendor should know which materials they are responsible for removing.</li>
+          <li><strong className="text-white">Separate Reusable Materials:</strong> Reusable decoration items, rented furniture and equipment should be identified and handled carefully.</li>
+          <li><strong className="text-white">Check Family-Owned Items:</strong> Personal belongings, gifts, signage and other family-owned materials should be collected separately—see our <a href="/blog/wedding-gift-management-tips" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding gift management tips</a> for smooth handover tracking.</li>
+          <li><strong className="text-white">Inspect the Venue:</strong> After removal, check the venue for forgotten items, leftover materials or any issues that need to be reported.</li>
+          <li><strong className="text-white">Complete the Handover:</strong> The venue should be handed back according to the agreed conditions and schedule.</li>
+        </ol>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Setup and Dismantling Checklist</h2>
+        <p>A checklist helps the coordinator track important tasks throughout the event:</p>
+        <div className="grid grid-cols-1 md:grid-cols-2 gap-6 my-6">
+          <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 space-y-2">
+            <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">Before the Event</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Venue access timings confirmed.</li>
+              <li>Decoration design approved.</li>
+              <li>Vendor responsibilities assigned.</li>
+              <li>Stage and backdrop materials checked.</li>
+              <li>Lighting and electrical arrangements confirmed.</li>
+              <li>Furniture and seating requirements verified.</li>
+              <li>Guest areas prepared.</li>
+              <li>Final venue inspection completed.</li>
+            </ul>
+          </div>
+          <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 space-y-2">
+            <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">After the Event</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Dismantling schedule communicated.</li>
+              <li>Vendor teams informed.</li>
+              <li>Reusable materials separated.</li>
+              <li>Family belongings collected.</li>
+              <li>Rented equipment accounted for.</li>
+              <li>Venue inspected after removal.</li>
+              <li>Final handover completed.</li>
+            </ul>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Common Mistakes to Avoid During Setup and Dismantling</h2>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Mistake</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Better Approach</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Starting setup without a venue inspection</td>
+                <td className="p-3 border border-[#D4AF37]/20">Check the space and permissions first</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Allowing teams to work without coordination</td>
+                <td className="p-3 border border-[#D4AF37]/20">Assign working areas and time slots</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Making last-minute design changes</td>
+                <td className="p-3 border border-[#D4AF37]/20">Finalise the approved layout in advance</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Skipping equipment checks</td>
+                <td className="p-3 border border-[#D4AF37]/20">Test lighting and technical arrangements</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring dismantling deadlines</td>
+                <td className="p-3 border border-[#D4AF37]/20">Prepare the removal plan beforehand</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mixing rented and family-owned items</td>
+                <td className="p-3 border border-[#D4AF37]/20">Label and separate materials</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Leaving the final inspection to one vendor</td>
+                <td className="p-3 border border-[#D4AF37]/20">Coordinate a joint venue check</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>For handling unexpected setup delays or last-minute changes, see our <a href="/blog/what-happens-when-wedding-plans-change-at-the-last-minute-a-practical-guide-to-managing-unexpected-situations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding backup planning guide</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Professional Coordination Supports the Entire Process</h2>
+        <p>Wedding setup and dismantling involve multiple teams, deadlines and venue requirements. Even a small delay in one activity can affect the work scheduled after it. A <strong className="text-white">Wedding management company</strong> can help coordinate these activities through an organised timeline, clear vendor communication and final inspection process. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> provides <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding-related planning and event arrangements</a>, including stage styling, floral decoration and coordination of celebration spaces. Families can discuss their venue requirements and event schedule to plan the setup accordingly.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-white">1. When should wedding venue setup begin?</h3>
+            <p className="text-[#F5F5F0]/80">It depends on venue access, decoration complexity and the number of teams involved. The setup schedule should be confirmed with the venue in advance.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">2. Who coordinates the different setup teams?</h3>
+            <p className="text-[#F5F5F0]/80">An assigned event coordinator can communicate with the venue, decoration, lighting and other vendors to monitor progress.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">3. Should dismantling be planned before the wedding?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Planning it in advance helps vendors understand their responsibilities and meet the venue handover deadline.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">4. How can decoration setup delays be avoided?</h3>
+            <p className="text-[#F5F5F0]/80">Confirm the design, materials, vendor arrival times and working areas before installation begins.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">5. What should be checked before guests arrive?</h3>
+            <p className="text-[#F5F5F0]/80">Stage arrangements, lighting, seating, entrance decoration, signage, dining areas and overall venue readiness should be inspected.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">6. How should rented decoration materials be managed?</h3>
+            <p className="text-[#F5F5F0]/80">Maintain a list of rented items and assign responsibility for their collection and return.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">7. Can the same venue be prepared for multiple wedding functions?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. A planned transition schedule can help teams update the stage, seating, lighting and other arrangements between functions.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-white">8. Why is the final venue handover important?</h3>
+            <p className="text-[#F5F5F0]/80">It confirms that the removal work is complete and that the venue has been returned according to the agreed conditions.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding setup and dismantling are important parts of event coordination that require proper planning, communication and supervision. From installing the stage and arranging flowers to checking equipment and clearing the venue, every activity should have a clear timeline and assigned responsibility. With an organised approach, families can avoid unnecessary last-minute pressure and make the celebration easier for everyone involved.</p>
+        <p>A <strong className="text-white">Wedding management company</strong> can help coordinate these activities from initial venue preparation to final handover, allowing families to focus on enjoying their special occasions.</p>
+        <p>Planning a wedding celebration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your wedding setup, decoration and event coordination requirements.</p>
+      </article>
+    ),
+    category: "Behind The Scenes",
+    date: "December 22, 2026",
+    readTime: "9 min read",
+    author: "Surya Event Team",
+    image: "https://images.pexels.com/photos/14646749/pexels-photo-14646749.jpeg?auto=compress&cs=tinysrgb&w=1200",
+    likes: 36
+  },
+  {
     id: "destination-wedding-welcome-kits-small-details-that-make-guests-feel-special",
     title: "Destination Wedding Welcome Kits: Small Details That Make Guests Feel Special",
     excerpt: "Discover thoughtful destination wedding welcome kit ideas, useful guest essentials and simple ways to organise a comfortable arrival experience in Karnataka.",
@@ -3372,7 +3938,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>How can wedding decoration be completed smoothly and on time? Preparing materials in advance, installing large structures first, completing floral details and checking lighting can make the setup process more organized.</p>
-        <p>For families planning weddings in Bengaluru, coordinating the decoration timeline with the venue and other event arrangements can help reduce last-minute confusion.</p>
+        <p>For families planning weddings in Bengaluru, coordinating the decoration timeline with the venue and other event arrangements can help reduce last-minute confusion. Once the celebration concludes, keep the clearance process smooth with our <a href="/blog/how-to-manage-wedding-event-setup-and-dismantling-without-last-minute-stress" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding event setup and dismantling guide</a>.</p>
         <p>Visit the <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event gallery</a> for wedding decoration ideas, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact the team</a> to discuss your upcoming celebration.</p>
       </article>
     ),
@@ -4249,7 +4815,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Plan Family Photographs Without Rushing</h2>
         <p>Family portraits often involve many combinations of relatives, which can make the process longer than expected.</p>
         <p>Create a short list of essential group photographs beforehand. Start with the most important combinations and keep someone familiar with both families available to help gather people.</p>
-        <p>This approach can save time while making sure important memories are not missed.</p>
+        <p>This approach can save time while making sure important memories are not missed. For a complete family group checklist, coordinator tips, and function-wise photography schedules, read our guide on <a href="/blog/how-to-organise-wedding-family-photos-without-missing-important-moments" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to organise wedding family photos without missing important moments</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Let Each Function Have Its Own Visual Story</h2>
         <p>Different wedding functions naturally create different photographic opportunities.</p>
