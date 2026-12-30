@@ -127,6 +127,7 @@ export default function BlogPostPage() {
         publishedDate={post.date}
         author={post.author}
         category={post.category}
+        keywords={post.keywords}
       />
 
       <ReadingProgressBar />

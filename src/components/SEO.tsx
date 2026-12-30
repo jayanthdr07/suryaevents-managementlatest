@@ -9,6 +9,7 @@ interface SEOProps {
   publishedDate?: string;
   author?: string;
   category?: string;
+  keywords?: string | string[];
 }
 
 export default function SEO({
@@ -19,7 +20,8 @@ export default function SEO({
   type = "article",
   publishedDate,
   author = "Surya Event Management Team",
-  category
+  category,
+  keywords
 }: SEOProps) {
   useEffect(() => {
     // 1. Update Title
@@ -41,6 +43,10 @@ export default function SEO({
 
     // 2. Standard Meta Tags
     setMeta("name", "description", description);
+    const keywordsStr = Array.isArray(keywords) ? keywords.join(", ") : keywords;
+    if (keywordsStr) {
+      setMeta("name", "keywords", keywordsStr);
+    }
 
     // 3. OpenGraph Meta Tags
     const canonicalUrl = url || window.location.href;
@@ -92,7 +98,8 @@ export default function SEO({
           "@type": "WebPage",
           "@id": canonicalUrl
         },
-        ...(category ? { "articleSection": category } : {})
+        ...(category ? { "articleSection": category } : {}),
+        ...(keywordsStr ? { "keywords": keywordsStr } : {})
       };
 
       if (!schemaScript) {
@@ -115,7 +122,7 @@ export default function SEO({
         existingSchema.remove();
       }
     };
-  }, [title, description, image, url, type, publishedDate, author, category]);
+  }, [title, description, image, url, type, publishedDate, author, category, keywords]);
 
   return null;
 }

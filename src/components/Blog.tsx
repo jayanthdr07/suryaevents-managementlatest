@@ -28,9 +28,631 @@ export interface BlogPost {
   likes: number;
   instagramTag?: string;
   imageAlt?: string;
+  keywords?: string;
 }
 
 export const BLOG_POSTS: BlogPost[] = [
+  {
+    id: "why-are-traditional-preparations-important-before-a-south-indian-wedding",
+    title: "Why Are Traditional Preparations Important Before a South Indian Wedding?",
+    excerpt: "Explore the traditional preparations before a South Indian wedding, including family customs, Muhurtham arrangements, flowers and important ceremony details.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A traditional South Indian wedding is a beautiful combination of family customs, religious rituals and meaningful celebrations. From the blessings of elders to the fragrance of fresh jasmine flowers, every detail has a special place in the wedding journey. Preparations often begin well before the main Muhurtham ceremony, with families coming together to arrange the essential details and follow their respective traditions.</p>
+        <p>Unlike celebrations that focus only on the wedding-day arrangements, South Indian weddings give importance to the customs followed before, during and after the ceremony. Understanding these preparations helps families organise the occasion while keeping its traditional character intact. With the support of an experienced <strong className="text-[#D4AF37] font-semibold">South Indian wedding planner</strong>, families can coordinate the arrangements without losing sight of the rituals and values that make the celebration meaningful.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Happens Before a Traditional South Indian Wedding?</h2>
+        <p>Preparations differ between Tamil, Telugu, Kannada and Malayali communities, as well as between individual families. However, several customs and arrangements are commonly seen across South Indian weddings. Working with a dedicated <strong className="text-[#D4AF37] font-semibold">South Indian wedding planner</strong> ensures every community-specific custom is respected from the earliest family gathering.</p>
+
+        <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3 mt-6">1. Nischayathartha – The Engagement Ceremony</h3>
+        <p>Nischayathartha is an important occasion where the families formally celebrate the wedding agreement. In many communities, this ceremony includes the exchange of gifts, blessings from elders and the announcement of the wedding details. Common arrangements include:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Traditional seating for both families.</li>
+          <li>Exchange of fruits, sweets and gifts.</li>
+          <li>Floral arrangements and traditional backdrops.</li>
+          <li>Comfortable seating for elders.</li>
+          <li>Photography of important family moments.</li>
+        </ul>
+        <p>The ceremony is generally kept elegant, with arrangements that reflect the family's customs. Read more in <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>.</p>
+
+        <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3 mt-6">2. Inviting Elders and Seeking Family Blessings</h3>
+        <p>Elders play an important role in traditional South Indian weddings. Their blessings and participation are valued throughout the wedding process.</p>
+        <p>Families may visit relatives personally, distribute invitations and seek blessings before the celebrations. These interactions are not simply formalities; they help bring family members together and make everyone feel included.</p>
+
+        <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3 mt-6">3. Shopping for Traditional Wedding Essentials</h3>
+        <p>Wedding shopping is another important part of the preparation. Families arrange clothing, jewellery and other essentials according to the customs of their community. Some commonly arranged items include:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Silk sarees and traditional wedding attire.</li>
+          <li>Veshti or dhoti for the groom.</li>
+          <li>Traditional jewellery and accessories.</li>
+          <li>Wedding garlands.</li>
+          <li>Gifts for family members.</li>
+          <li>Ritual-related materials as advised by the priest.</li>
+        </ul>
+        <p>The selection of wedding attire and accessories is often a family activity involving several generations.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Which Traditional Details Give a South Indian Wedding Its Identity?</h2>
+        <p>The beauty of a traditional wedding comes from the details that reflect local customs and family preferences. An experienced <strong className="text-[#D4AF37] font-semibold">South Indian wedding planner</strong> helps weave these authentic elements seamlessly into the venue design:</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-[#D4AF37] font-semibold">Fresh Flowers and Jasmine Decorations:</strong> Fresh flowers are an important part of many South Indian celebrations. Jasmine, marigolds and other seasonal flowers may be used for entrances, stage arrangements, garlands and traditional decorative elements. Jasmine is particularly associated with South Indian wedding styling—its fragrance and delicate appearance complement silk sarees, traditional jewellery and festive settings.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Banana Saplings and Traditional Entrances:</strong> Banana saplings are commonly used in traditional wedding entrances and ceremonial spaces in many South Indian communities. They represent auspiciousness and are often combined with mango leaves, flowers and other natural elements. Explore <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration with flowers and banana saplings</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Kolam and Rangoli:</strong> Kolam is a traditional decorative art commonly seen at entrances and in homes, especially in Tamil traditions. Rangoli and related floor decorations are also used in several South Indian communities. These designs create a welcoming atmosphere and add a personal traditional touch to the celebration.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Silk Drapes and Traditional Stage Styling:</strong> Wedding stages can be styled using silk fabrics, fresh flowers, traditional colours and culturally appropriate decorative elements. The arrangement should complement the ceremony rather than distract from its important rituals. See how lighting enhances these traditional setups in <a href="/blog/why-does-wedding-lighting-matter-more-than-just-decoration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why wedding lighting matters more than just decoration</a>.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Should Families Prepare for the Muhurtham Ceremony?</h2>
+        <p>The Muhurtham is one of the most important moments of a traditional South Indian wedding. Its arrangements should be coordinated according to the guidance of the priest and the customs followed by the family. Some important preparations include:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Preparation</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Important Details</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Muhurtham timing</td>
+                <td className="p-3 border border-[#D4AF37]/20">Confirm the timing with the priest</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ritual materials</td>
+                <td className="p-3 border border-[#D4AF37]/20">Arrange items as advised by the priest</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Wedding garlands</td>
+                <td className="p-3 border border-[#D4AF37]/20">Confirm the required garlands and their availability</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Seating</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keep suitable arrangements for the couple and elders</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ceremony area</td>
+                <td className="p-3 border border-[#D4AF37]/20">Ensure clear access and sufficient space</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20">Coordinate discreetly around important rituals</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Keep the ceremony area comfortable and organised</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>A knowledgeable <strong className="text-[#D4AF37] font-semibold">South Indian wedding planner</strong> can help coordinate the venue, floral arrangements, family requirements and event teams while allowing the priest and family to guide the religious proceedings. For deeper scheduling and ritual checklists, read our guides on <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a South Indian wedding around Muhurtha timings</a> and <a href="/blog/what-should-be-prepared-for-traditional-wedding-rituals-a-complete-planning-guide" className="text-[#D4AF37] no-underline hover:text-white transition-colors">what should be prepared for traditional wedding rituals</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Traditional Food and Hospitality for Wedding Guests</h2>
+        <p>Food is another meaningful part of South Indian wedding celebrations. Depending on the community and family customs, guests may be served traditional meals on banana leaves.</p>
+        <p>A typical wedding feast may include rice, sambar, rasam, vegetable preparations, poriyal, kootu, pickles, papad and traditional sweets. The exact menu varies across regions and families. Families should discuss the menu, guest count, serving arrangements and meal timings with the catering team in advance.</p>
+        <p>For more ideas, read our guide on <a href="/blog/south-indian-wedding-feast-planning-the-art-of-traditional-banana-leaf-dining" className="text-[#D4AF37] no-underline hover:text-white transition-colors">South Indian Wedding Feast Planning: The Art of Traditional Banana Leaf Dining</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Should Families Keep in Mind While Planning Traditional Arrangements?</h2>
+        <p>A beautiful traditional wedding does not require every possible decorative element. The most important thing is to maintain the family's customs while making the celebration comfortable for everyone. Here are some useful points to consider:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Discuss important customs with elders before finalising arrangements.</li>
+          <li>Confirm ritual-related requirements with the priest.</li>
+          <li>Choose flowers and decorations suitable for the ceremony.</li>
+          <li>Keep enough space for family members and ritual activities.</li>
+          <li>Plan guest seating and food arrangements according to the expected attendance.</li>
+          <li>Coordinate photography without disturbing important rituals.</li>
+          <li>Share responsibilities among family members and the event team.</li>
+        </ul>
+        <p>A <strong className="text-[#D4AF37] font-semibold">South Indian wedding planner</strong> can help bring these different arrangements together while respecting the family's preferences and traditions. You can also explore <a href="/blog/how-to-coordinate-a-traditional-south-indian-wedding-from-muhurtha-to-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to coordinate a traditional South Indian wedding from Muhurtha to reception</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. What are the main preparations before a South Indian wedding?</h3>
+            <p className="text-[#F5F5F0]/80">Preparations may include engagement ceremonies, family invitations, traditional shopping, floral arrangements, venue planning, catering and organising materials required for the wedding rituals.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Why are jasmine flowers commonly used in South Indian weddings?</h3>
+            <p className="text-[#F5F5F0]/80">Jasmine is valued for its fragrance and traditional appearance. It is commonly used in hair adornments, wedding garlands and floral decorations.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. What is the importance of banana saplings at wedding entrances?</h3>
+            <p className="text-[#F5F5F0]/80">Banana saplings are traditionally associated with auspiciousness and prosperity in many South Indian communities. They are often placed near entrances and ceremonial areas.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Who decides the ritual arrangements for the Muhurtham?</h3>
+            <p className="text-[#F5F5F0]/80">The priest and family elders generally guide the ritual requirements according to their community traditions. Event arrangements should support those requirements.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Celebrate Your Traditions with Thoughtful Wedding Planning</h2>
+        <p>A South Indian wedding is more than a collection of functions. It is a celebration of family relationships, cultural values, blessings and traditions passed from one generation to another.</p>
+        <p>From fresh jasmine flowers and traditional entrances to Muhurtham arrangements and family hospitality, every detail deserves careful attention. The aim should always be to create a celebration that feels authentic to the family.</p>
+        <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, we understand the importance of traditional wedding celebrations and the coordination required to bring different arrangements together. As a trusted <strong className="text-[#D4AF37] font-semibold">South Indian wedding planner</strong>, our team works with families to plan meaningful occasions while respecting their preferences and cultural customs. Explore our <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding services</a>, browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to learn more about wedding planning and event management services.</p>
+      </article>
+    ),
+    category: "Behind The Scenes",
+    date: "December 30, 2026",
+    readTime: "8 min read",
+    author: "Surya Event Team",
+    image: "/images/blog/south-indian-wedding-traditional-preparations.jpg",
+    imageAlt: "Traditional South Indian Muhurtham wedding ceremony with brass lamps, banana leaf ritual preparations, jasmine garlands, and family blessings",
+    keywords: "South Indian wedding planner, traditional South Indian wedding preparations, Nischayathartha customs, Muhurtham arrangements, jasmine wedding flowers, banana leaf dining, Surya Event Management",
+    likes: 41
+  },
+  {
+    id: "why-does-wedding-lighting-matter-more-than-just-decoration",
+    title: "Why Does Wedding Lighting Matter More Than Just Decoration?",
+    excerpt: "Discover how wedding lighting influences stage design, floral decoration, guest comfort and the overall atmosphere of South Indian wedding celebrations.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A wedding venue can have beautiful flowers, elegant furniture and an impressive stage, but the overall atmosphere can still feel incomplete without suitable lighting.</p>
+        <p>Lighting does much more than brighten a venue. It highlights important decorative elements, creates different moods for different functions and helps guests enjoy the celebration comfortably. It also influences how the stage, entrance and other event spaces appear in photographs.</p>
+        <p>For South Indian weddings, lighting needs to complement both traditional elements and contemporary designs. Working with experienced <strong className="text-[#D4AF37] font-semibold">Wedding decorators in Bangalore</strong> helps families balance warm illumination, decorative lights and functional lighting so every celebration space feels inviting.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Lighting Is More Than Brightness</h2>
+        <p>Different areas of a wedding venue have different lighting requirements. A Muhurtha mandapam may need soft and balanced illumination, while a reception stage may benefit from a more dramatic lighting arrangement. Skilled <strong className="text-[#D4AF37] font-semibold">Wedding decorators in Bangalore</strong> design each zone—from the ceremony mandap to guest walkways—with its own dedicated lighting plan.</p>
+        <p>Here are some important areas where lighting makes a difference:</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-[#D4AF37] font-semibold">Stage Lighting:</strong> The wedding stage is one of the main visual attractions. Proper lighting highlights floral arrangements, backdrops, seating and other decorative details. Explore how structure and illumination work together in <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand South Indian wedding reception</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Entrance Lighting:</strong> The entrance creates the first impression for arriving guests. Warm lights combined with floral arrangements or traditional decorative elements can create a welcoming atmosphere—see our <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration ideas</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Dining Area Lighting:</strong> Dining spaces should have sufficient visibility so that guests can enjoy their meals comfortably. Lighting should be practical rather than unnecessarily decorative.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Pathway Lighting:</strong> Walkways, steps and outdoor pathways should remain clearly visible, especially during evening functions.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Which Lighting Styles Suit Different Wedding Functions?</h2>
+        <p>Every wedding function has its own atmosphere. Instead of using the same lighting arrangement everywhere, families can select styles that complement each celebration:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Wedding Function</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Suitable Lighting Style</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Overall Look</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Engagement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Warm decorative lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Elegant and welcoming</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Mehendi</td>
+                <td className="p-3 border border-[#D4AF37]/20">Colourful accent lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Bright and cheerful</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Sangeet</td>
+                <td className="p-3 border border-[#D4AF37]/20">Dynamic stage and performance lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Energetic</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Muhurtha</td>
+                <td className="p-3 border border-[#D4AF37]/20">Soft warm illumination</td>
+                <td className="p-3 border border-[#D4AF37]/20">Traditional and peaceful</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Reception</td>
+                <td className="p-3 border border-[#D4AF37]/20">Layered stage and ambient lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Grand and contemporary</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The final selection should depend on the venue, decoration concept and family's preferences. Read our guide on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Traditional South Indian Lighting Elements</h2>
+        <p>Traditional wedding decoration often includes elements that look beautiful when highlighted with suitable lighting. Some arrangements worth considering include:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Brass lamps placed around the ceremony area.</li>
+          <li>Warm illumination around floral mandapam structures.</li>
+          <li>Soft lighting on silk drapes and traditional backdrops.</li>
+          <li>Highlighting jasmine and marigold arrangements.</li>
+          <li>Decorative lighting around the entrance.</li>
+          <li>Balanced illumination around traditional seating arrangements.</li>
+        </ul>
+        <p>Lighting should enhance these elements without taking attention away from the ceremony itself. Discover more floral and mandap styling ideas in <a href="/blog/wedding-decor-ideas-to-transform-your-venue-into-a-dream-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding décor ideas to transform your venue into a dream celebration</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Are the Most Common Wedding Lighting Options?</h2>
+        <p>Different lighting techniques can be used together to create a complete venue design:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Lighting Type</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Common Use</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Planning Consideration</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">LED uplighting</td>
+                <td className="p-3 border border-[#D4AF37]/20">Walls and decorative backgrounds</td>
+                <td className="p-3 border border-[#D4AF37]/20">Select suitable colours</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Spotlights</td>
+                <td className="p-3 border border-[#D4AF37]/20">Stage and focal areas</td>
+                <td className="p-3 border border-[#D4AF37]/20">Avoid uncomfortable glare</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">String lights</td>
+                <td className="p-3 border border-[#D4AF37]/20">Outdoor and entrance areas</td>
+                <td className="p-3 border border-[#D4AF37]/20">Check installation points</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Chandeliers</td>
+                <td className="p-3 border border-[#D4AF37]/20">Reception and indoor spaces</td>
+                <td className="p-3 border border-[#D4AF37]/20">Consider ceiling height</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage wash lights</td>
+                <td className="p-3 border border-[#D4AF37]/20">Performance and stage areas</td>
+                <td className="p-3 border border-[#D4AF37]/20">Maintain balanced illumination</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Decorative lamps</td>
+                <td className="p-3 border border-[#D4AF37]/20">Traditional settings</td>
+                <td className="p-3 border border-[#D4AF37]/20">Place them safely</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Pathway lights</td>
+                <td className="p-3 border border-[#D4AF37]/20">Outdoor walkways</td>
+                <td className="p-3 border border-[#D4AF37]/20">Ensure clear visibility</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The objective is not to use every type of lighting. A suitable combination can create a more balanced result.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Can Lighting Change the Appearance of Wedding Photographs?</h2>
+        <p>Yes. Lighting affects how colours, faces, flowers and stage elements appear in photographs. For example, excessively bright lighting can make some decorative details difficult to capture, while insufficient illumination may affect the clarity of photographs.</p>
+        <p>A few practical points can help:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Keep stage lighting balanced across the main seating area.</li>
+          <li>Avoid strong direct lights pointing towards guests.</li>
+          <li>Check how floral colours appear under the selected lighting.</li>
+          <li>Coordinate lighting positions with the photography team.</li>
+          <li>Test important lighting arrangements before guests arrive.</li>
+        </ul>
+        <p>A lighting rehearsal can help identify issues before the actual function begins. Learn more about aligning technical teams with portraits in <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating reception stage moments, lighting and event teams</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Common Lighting Mistakes That Can Affect the Event</h2>
+        <p>Even an attractive lighting concept can create problems if practical requirements are overlooked. Consulting <strong className="text-[#D4AF37] font-semibold">Wedding decorators in Bangalore</strong> early in the planning process helps prevent these common pitfalls before installation begins:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Common Mistake</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Better Approach</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Using excessive brightness</td>
+                <td className="p-3 border border-[#D4AF37]/20">Maintain comfortable illumination</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Selecting too many colours</td>
+                <td className="p-3 border border-[#D4AF37]/20">Follow a consistent lighting theme</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ignoring guest pathways</td>
+                <td className="p-3 border border-[#D4AF37]/20">Provide sufficient functional lighting</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Poor stage light placement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Test the arrangement before the event</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Not coordinating with photography</td>
+                <td className="p-3 border border-[#D4AF37]/20">Discuss lighting requirements in advance</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Leaving outdoor areas too dark</td>
+                <td className="p-3 border border-[#D4AF37]/20">Check all guest movement areas</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Overlooking power requirements</td>
+                <td className="p-3 border border-[#D4AF37]/20">Confirm electrical arrangements with the venue</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Wedding Lighting Planning Checklist</h2>
+        <p>Before finalising the lighting setup, discuss these points with the venue and technical teams (especially during your <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">pre-event wedding venue walkthrough</a>):</p>
+        <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6">
+          <ul className="list-disc pl-5 space-y-2 text-sm text-[#F5F5F0]/80">
+            <li>Identify the main areas requiring lighting.</li>
+            <li>Select a suitable lighting style for each function.</li>
+            <li>Confirm stage and entrance lighting positions.</li>
+            <li>Check the available electrical arrangements.</li>
+            <li>Coordinate with the photography team.</li>
+            <li>Test decorative and functional lights.</li>
+            <li>Check outdoor pathways and guest areas.</li>
+            <li>Confirm who will manage lighting during the event.</li>
+          </ul>
+        </div>
+        <p>This simple checklist helps keep the arrangements organised.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Should Lighting Be Planned Along With Decoration?</h2>
+        <p>Lighting and decoration should not be treated as two completely separate activities. Their placement, colours and visual effects influence each other. For example, a floral backdrop may need carefully positioned lights to highlight its design, while a reception stage with layered structures may require different illumination points to make the entire arrangement visible.</p>
+        <p>Experienced <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Wedding decorators in Bangalore</a> can coordinate decorative elements with the lighting concept so that the stage, entrance and other spaces maintain a consistent appearance. See what else to align upfront in <a href="/blog/what-should-families-discuss-before-finalizing-their-wedding-decor-design" className="text-[#D4AF37] no-underline hover:text-white transition-colors">what families should discuss before finalizing their wedding decor design</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Creating a Balanced Lighting Experience With Surya Event</h2>
+        <p>A beautiful wedding setup requires attention to both appearance and practicality. Stage structures, flowers, draping and lighting should work together rather than compete for attention.</p>
+        <p>As trusted <strong className="text-[#D4AF37] font-semibold">Wedding decorators in Bangalore</strong>, <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> works with wedding-related arrangements such as traditional Muhurtha mandapam styling, reception stages, floral decoration and event spaces. Families can discuss their preferred visual theme and lighting requirements while planning the overall celebration—and explore real setups in our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>.</p>
+        <p>The focus should always remain on creating an atmosphere that suits the ceremony and makes guests feel comfortable.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. Why is lighting important in wedding decoration?</h3>
+            <p className="text-[#F5F5F0]/80">Lighting highlights decorative elements, improves visibility and helps create the desired atmosphere for each function.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Which lighting is suitable for a traditional South Indian wedding?</h3>
+            <p className="text-[#F5F5F0]/80">Warm lighting, decorative lamps and balanced illumination around floral mandapam arrangements can complement traditional wedding settings.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. Should every wedding function have different lighting?</h3>
+            <p className="text-[#F5F5F0]/80">Not necessarily, but adjusting the lighting according to each function can help create a more suitable atmosphere.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Can lighting affect wedding photography?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Brightness, colour and light placement can influence how the stage, people and decoration appear in photographs.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Is outdoor wedding lighting different from indoor lighting?</h3>
+            <p className="text-[#F5F5F0]/80">Outdoor arrangements need additional attention to pathways, weather conditions, installation points and the available power supply.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. When should the lighting setup be tested?</h3>
+            <p className="text-[#F5F5F0]/80">It should be tested after installation and before guests arrive, allowing time to correct any issues.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Can traditional and contemporary lighting styles be combined?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Traditional decorative elements can be paired with contemporary lighting techniques when the overall design remains balanced.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Who should coordinate lighting with the wedding decoration?</h3>
+            <p className="text-[#F5F5F0]/80">The decoration and technical teams should coordinate their work, with the event coordinator helping align everything with the venue and function schedule.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding lighting is an important part of creating the right atmosphere. From traditional brass lamps and floral mandapams to contemporary reception stages, suitable illumination can bring every decorative element together.</p>
+        <p>The best lighting arrangement is not necessarily the most complicated one. It is the arrangement that highlights the venue, supports the celebration and keeps guests comfortable. With thoughtful planning, <strong className="text-[#D4AF37] font-semibold">Wedding decorators in Bangalore</strong> can help create a wedding setup where decoration and lighting complement each other beautifully.</p>
+        <p>Planning your wedding decoration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> or head to our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your preferred wedding theme, stage styling and celebration arrangements.</p>
+      </article>
+    ),
+    category: "Decor & Styling",
+    date: "December 29, 2026",
+    readTime: "8 min read",
+    author: "Surya Event Team",
+    image: "/images/blog/south-indian-wedding-lighting-mandapam.jpg",
+    imageAlt: "Traditional South Indian wedding mandapam and stage illuminated with warm architectural lighting, brass lamps, jasmine and marigold floral decor",
+    keywords: "Wedding decorators in Bangalore, South Indian wedding lighting, wedding stage lighting Bangalore, Muhurtha mandapam lighting, brass lamps wedding decor, reception lighting design, Surya Event Management",
+    likes: 38
+  },
+  {
+    id: "beyond-music-and-dance-the-art-of-wedding-guest-entertainment",
+    title: "Beyond Music and Dance: The Art of Wedding Guest Entertainment",
+    excerpt: "Explore creative wedding guest entertainment ideas, interactive activities and celebration experiences that keep guests engaged throughout the event.",
+    fullContent: (
+      <article className="space-y-4">
+        <p>A memorable wedding is not defined only by its decoration, food or grand stage. The experiences guests have throughout the celebration also play an important role in making the occasion special.</p>
+        <p>Some guests enjoy music and dance, while others prefer conversations, interactive activities or quiet moments with family. A wedding that offers different experiences can make people of different age groups feel included.</p>
+        <p>Instead of depending entirely on a DJ or live performance, families can work with a <strong className="text-[#D4AF37] font-semibold">Wedding event planner</strong> to introduce thoughtful entertainment elements across different functions. These experiences should complement the wedding theme, fit the available space and allow guests to participate comfortably. For more performance inspiration, explore our guide on <a href="/blog/wedding-entertainment-ideas-that-make-every-celebration-more-memorable" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding entertainment ideas that make every celebration more memorable</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Entertainment Beyond the Dance Floor</h2>
+        <p>Traditional wedding entertainment often focuses on stage performances and music. While these remain popular, there are several other ways to make a celebration interesting. Here are some ideas worth considering:</p>
+        <div className="space-y-3 text-[#F5F5F0]/80">
+          <p><strong className="text-[#D4AF37] font-semibold">Live Music and Acoustic Performances:</strong> A live instrumental performance can create a welcoming atmosphere during guest arrival, dinner or quieter celebration moments. Instrumental music, classical performances or acoustic singing can suit different wedding themes.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Interactive Photo Experiences:</strong> A themed photo corner gives guests an opportunity to capture their own memories. It can include a decorative backdrop, personalised props or a simple photo station. See how to align photo zones with family portraits in <a href="/blog/how-to-organise-wedding-family-photos-without-missing-important-moments" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to organise wedding family photos without missing important moments</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Live Art and Creative Corners:</strong> Live sketch artists and other creative activities can offer guests something different from regular stage entertainment. These experiences can also become memorable keepsakes.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Family Talent Performances:</strong> Encouraging relatives and friends to participate in dance, music or short performances can make the celebration feel more personal. Learn how to sequence acts seamlessly in <a href="/blog/how-can-you-plan-a-smooth-wedding-stage-programme-for-every-special-moment" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a smooth wedding stage programme</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Traditional Cultural Performances:</strong> Folk music, regional dance and cultural performances can add a meaningful connection to the family's traditions.</p>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Choosing Entertainment According to Each Function</h2>
+        <p>Not every entertainment idea suits every wedding function. The experience should match the mood, timing and audience of the celebration:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Wedding Function</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Entertainment Ideas</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Overall Experience</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Engagement</td>
+                <td className="p-3 border border-[#D4AF37]/20">Live acoustic music, couple quiz</td>
+                <td className="p-3 border border-[#D4AF37]/20">Relaxed and welcoming</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Mehendi</td>
+                <td className="p-3 border border-[#D4AF37]/20">Folk music, interactive photo corner</td>
+                <td className="p-3 border border-[#D4AF37]/20">Colourful and informal</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Sangeet</td>
+                <td className="p-3 border border-[#D4AF37]/20">Dance performances, DJ, family acts</td>
+                <td className="p-3 border border-[#D4AF37]/20">Energetic and lively</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Muhurtha</td>
+                <td className="p-3 border border-[#D4AF37]/20">Soft instrumental music where appropriate</td>
+                <td className="p-3 border border-[#D4AF37]/20">Traditional and peaceful</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Reception</td>
+                <td className="p-3 border border-[#D4AF37]/20">Live band, photo experiences</td>
+                <td className="p-3 border border-[#D4AF37]/20">Elegant and celebratory</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>The entertainment schedule should also respect the ceremony requirements and the family's preferences—something a <strong className="text-[#D4AF37] font-semibold">Wedding event planner</strong> carefully balances across every function. Read our guides on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>, <a href="/blog/how-to-plan-a-beautiful-mehendi-function-with-traditional-south-indian-decor" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a beautiful Mehendi function</a>, and <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning around Muhurtha timings</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Creating Experiences for Different Age Groups</h2>
+        <p>One of the biggest challenges in wedding entertainment is planning activities that suit different generations. Children, young adults, parents and elderly relatives may all enjoy different experiences. A balanced arrangement gives guests the freedom to participate according to their interests:</p>
+        <div className="grid grid-cols-1 md:grid-cols-3 gap-5 my-6">
+          <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 space-y-2">
+            <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">For Children</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Simple activity corners.</li>
+              <li>Drawing and colouring stations.</li>
+              <li>Supervised games.</li>
+              <li>Small creative activities.</li>
+            </ul>
+          </div>
+          <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 space-y-2">
+            <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">For Young Guests</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Interactive photo booths.</li>
+              <li>Music and dance activities.</li>
+              <li>Couple trivia games.</li>
+              <li>Social activity corners.</li>
+            </ul>
+          </div>
+          <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 space-y-2">
+            <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">For Older Family Members</h3>
+            <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
+              <li>Comfortable seating near performances.</li>
+              <li>Traditional music.</li>
+              <li>Cultural programmes.</li>
+              <li>Spaces for family conversations.</li>
+            </ul>
+          </div>
+        </div>
+        <p>The goal is not to make every guest participate in every activity. It is to create enough variety for everyone to enjoy the occasion. Ensure comfortable sightlines and seating for elders with our <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangement guide</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Entertainment Planning: Experience vs Practical Requirements</h2>
+        <p>An attractive activity also needs practical planning. Before confirming any entertainment element, consider the following:</p>
+        <div className="overflow-x-auto my-6">
+          <table className="w-full text-left border-collapse border border-[#D4AF37]/25 text-sm">
+            <thead>
+              <tr className="bg-[#D4AF37]/15 text-[#D4AF37]">
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Planning Factor</th>
+                <th className="p-3 border border-[#D4AF37]/25 font-semibold">Questions to Consider</th>
+              </tr>
+            </thead>
+            <tbody className="text-[#F5F5F0]/85">
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Space</td>
+                <td className="p-3 border border-[#D4AF37]/20">Is there enough room for the activity?</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Timing</td>
+                <td className="p-3 border border-[#D4AF37]/20">Will it overlap with important ceremonies?</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Audience</td>
+                <td className="p-3 border border-[#D4AF37]/20">Is the activity suitable for the expected guests?</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Equipment</td>
+                <td className="p-3 border border-[#D4AF37]/20">Does it require sound, lighting or technical support?</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Safety</td>
+                <td className="p-3 border border-[#D4AF37]/20">Can guests participate comfortably?</td>
+              </tr>
+              <tr className="bg-white/[0.02]">
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Coordination</td>
+                <td className="p-3 border border-[#D4AF37]/20">Who will manage the activity during the event?</td>
+              </tr>
+              <tr>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Budget</td>
+                <td className="p-3 border border-[#D4AF37]/20">Does it fit within the approved event budget?</td>
+              </tr>
+            </tbody>
+          </table>
+        </div>
+        <p>An experienced <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Wedding event planner</a> can help evaluate these requirements and coordinate entertainment with the venue, technical team and overall event schedule. Read our guides on <a href="/blog/how-to-plan-a-beautiful-wedding-within-your-budget" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a wedding within your budget</a> and <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">The Guest Journey: From Arrival to Farewell</h2>
+        <p>Entertainment should not feel like a collection of disconnected activities. It can be planned as a journey that gives guests something to experience throughout the celebration:</p>
+        <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6 space-y-3">
+          <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">A Sample Guest Experience</h3>
+          <ol className="list-decimal pl-5 space-y-2 text-sm text-[#F5F5F0]/80">
+            <li><strong className="text-[#D4AF37] font-semibold">Arrival:</strong> Welcome music, greeting area and a photo opportunity.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">Before the ceremony:</strong> Comfortable seating and a suitable atmosphere for guests.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">During celebrations:</strong> Cultural performances, family activities and interactive experiences.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">Dining time:</strong> Relaxed background music and opportunities for conversations.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">Farewell:</strong> A warm departure experience and final family photographs.</li>
+          </ol>
+        </div>
+        <p>This approach helps maintain a natural flow without making the event feel overcrowded with activities. Coordinate arrivals and dining seamlessly with our guides on <a href="/blog/how-can-you-plan-smooth-airport-and-railway-transfers-for-wedding-guests" className="text-[#D4AF37] no-underline hover:text-white transition-colors">smooth airport and railway transfers for wedding guests</a> and <a href="/blog/how-can-wedding-catering-be-coordinated-with-the-complete-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating wedding catering with the complete event setup</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">When Entertainment Becomes Too Much</h2>
+        <p>More activities do not always create a better celebration. Too many performances or attractions can make the schedule difficult to follow. Some common issues include:</p>
+        <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
+          <li>Scheduling multiple performances without enough breaks.</li>
+          <li>Placing activities too close to the main ceremony.</li>
+          <li>Using sound systems that interfere with conversations.</li>
+          <li>Ignoring guest movement between different areas.</li>
+          <li>Choosing activities that do not match the wedding atmosphere.</li>
+        </ul>
+        <p>A good entertainment plan focuses on quality and suitability rather than quantity, and a <strong className="text-[#D4AF37] font-semibold">Wedding event planner</strong> ensures each activity fits naturally into the celebration.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Bringing Entertainment and Event Design Together</h2>
+        <p>Entertainment also influences the way a wedding venue is organised. A live music performance may require a dedicated stage, while an interactive activity may need a separate corner. Lighting, seating, sound arrangements and guest movement should be considered together—explore <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a> and <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand reception</a>.</p>
+        <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> works with <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding-related arrangements</a> such as stage styling, floral decoration and celebration spaces. Families can discuss their preferred entertainment concepts alongside the overall event setup. A <strong className="text-[#D4AF37] font-semibold">Wedding event planner</strong> can help connect these elements so that the activities, venue design and function schedule work together—learn more in <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
+        <div className="space-y-4">
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. What are some alternatives to DJ entertainment at weddings?</h3>
+            <p className="text-[#F5F5F0]/80">Live instrumental music, cultural performances, live art, photo experiences and family performances are some alternatives.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Are interactive activities suitable for traditional weddings?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. They can be arranged in separate areas or during suitable breaks without disturbing important rituals.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. Should every wedding function have entertainment?</h3>
+            <p className="text-[#F5F5F0]/80">Not necessarily. Entertainment should match the purpose and atmosphere of each function.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. How can children remain engaged during a wedding?</h3>
+            <p className="text-[#F5F5F0]/80">Age-appropriate activity corners, drawing stations and supervised games can provide enjoyable options.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Can cultural performances be included in a modern wedding?</h3>
+            <p className="text-[#F5F5F0]/80">Yes. Traditional music and regional performances can complement contemporary decoration and event design.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. What should be considered before booking live performers?</h3>
+            <p className="text-[#F5F5F0]/80">Check availability, performance duration, space, technical requirements, budget and coordination arrangements.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. How can entertainment be planned without disturbing wedding ceremonies?</h3>
+            <p className="text-[#F5F5F0]/80">Keep performance schedules separate from important ritual timings and coordinate the programme with the family and priest.</p>
+          </div>
+          <div>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Who coordinates entertainment arrangements during the celebration?</h3>
+            <p className="text-[#F5F5F0]/80">An assigned event coordinator can communicate with performers, technical teams and venue staff to keep the schedule organised.</p>
+          </div>
+        </div>
+
+        <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
+        <p>Wedding entertainment is about creating moments that guests can enjoy and remember. From live music and cultural performances to interactive activities and family participation, the right experiences can give every function its own identity. The best celebrations do not need endless activities—they need thoughtful choices that suit the guests, venue and atmosphere.</p>
+        <p>With proper coordination, a <strong className="text-[#D4AF37] font-semibold">Wedding event planner</strong> can help bring entertainment ideas into the overall celebration while keeping the event comfortable and organised.</p>
+        <p>Planning a wedding celebration in Bangalore? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore wedding arrangements, stage styling and event coordination for your special occasions.</p>
+      </article>
+    ),
+    category: "Wedding Trends",
+    date: "December 28, 2026",
+    readTime: "8 min read",
+    author: "Surya Event Team",
+    image: "/images/blog/south-indian-wedding-chenda-melam-celebration.jpg",
+    imageAlt: "Traditional South Indian wedding Chenda Melam drummers and joyful guests celebrating under an outdoor canopy",
+    keywords: "Wedding event planner, wedding guest entertainment, wedding entertainment ideas Bangalore, South Indian wedding entertainment, interactive wedding activities, live acoustic wedding music, Surya Event Management",
+    likes: 43
+  },
   {
     id: "how-to-organise-wedding-family-photos-without-missing-important-moments",
     title: "How to Organise Wedding Family Photos Without Missing Important Moments?",
@@ -65,35 +687,35 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple portraits</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Couple portraits</td>
                 <td className="p-3 border border-[#D4AF37]/20">Bride and groom together</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Immediate family</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Immediate family</td>
                 <td className="p-3 border border-[#D4AF37]/20">Couple with parents</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Siblings</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Siblings</td>
                 <td className="p-3 border border-[#D4AF37]/20">Bride and groom with their siblings</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Grandparents</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Grandparents</td>
                 <td className="p-3 border border-[#D4AF37]/20">Couple with grandparents</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Extended family</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Extended family</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family group portraits</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Friends</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Friends</td>
                 <td className="p-3 border border-[#D4AF37]/20">Couple with close friends</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Relatives</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Relatives</td>
                 <td className="p-3 border border-[#D4AF37]/20">Separate groups from both families</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Special guests</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Special guests</td>
                 <td className="p-3 border border-[#D4AF37]/20">Photographs with important guests</td>
               </tr>
             </tbody>
@@ -104,11 +726,11 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Plan Photography Around Different Wedding Functions</h2>
         <p>Each wedding function creates different photography opportunities. Instead of trying to capture everything during one session, divide the requirements across the event schedule (read our guide on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>):</p>
         <div className="space-y-3 text-[#F5F5F0]/80">
-          <p><strong className="text-white">Engagement Ceremony:</strong> The engagement function can include ring exchange photographs, couple portraits, family pictures and candid guest moments.</p>
-          <p><strong className="text-white">Mehendi Function:</strong> Focus on close-up details, henna designs, family interactions and informal group photographs.</p>
-          <p><strong className="text-white">Sangeet Celebration:</strong> Capture performances, stage moments, family participation and candid reactions from guests.</p>
-          <p><strong className="text-white">Muhurtha Ceremony:</strong> Important photographs may include traditional rituals, family blessings, the couple and significant ceremony moments. The photographer should understand the ceremony sequence in advance—see <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a South Indian wedding around Muhurtha timings</a>.</p>
-          <p><strong className="text-white">Reception:</strong> Reception photography can include couple portraits, stage photographs, family groups and guest interactions—learn more in <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">behind a smooth wedding reception</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Engagement Ceremony:</strong> The engagement function can include ring exchange photographs, couple portraits, family pictures and candid guest moments.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Mehendi Function:</strong> Focus on close-up details, henna designs, family interactions and informal group photographs.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Sangeet Celebration:</strong> Capture performances, stage moments, family participation and candid reactions from guests.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Muhurtha Ceremony:</strong> Important photographs may include traditional rituals, family blessings, the couple and significant ceremony moments. The photographer should understand the ceremony sequence in advance—see <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a South Indian wedding around Muhurtha timings</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Reception:</strong> Reception photography can include couple portraits, stage photographs, family groups and guest interactions—learn more in <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">behind a smooth wedding reception</a>.</p>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Choose the Right Locations for Family Portraits</h2>
@@ -134,31 +756,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue and decoration photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Venue and decoration photographs</td>
                 <td className="p-3 border border-[#D4AF37]/20">Before guest arrival</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple portraits</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Couple portraits</td>
                 <td className="p-3 border border-[#D4AF37]/20">During the agreed photography session</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Immediate family photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Immediate family photographs</td>
                 <td className="p-3 border border-[#D4AF37]/20">Around the planned portrait session</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ritual photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ritual photographs</td>
                 <td className="p-3 border border-[#D4AF37]/20">During the ceremony</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Extended family groups</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Extended family groups</td>
                 <td className="p-3 border border-[#D4AF37]/20">At the designated group-photo session</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest candid photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest candid photographs</td>
                 <td className="p-3 border border-[#D4AF37]/20">Throughout the celebration</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception stage photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Reception stage photographs</td>
                 <td className="p-3 border border-[#D4AF37]/20">During the reception</td>
               </tr>
             </tbody>
@@ -188,7 +810,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <li>Keep unnecessary movement away from the photography area.</li>
           <li>Avoid scheduling every group photograph during the busiest part of the event.</li>
         </ul>
-        <p>A <strong className="text-white">Wedding organizers in Bangalore</strong> team can help coordinate the people, venue space and event timing so that photography does not interrupt other activities. See our tips on <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangements</a> and <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">thoughtful guest hospitality</a>.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Wedding organizers in Bangalore</strong> team can help coordinate the people, venue space and event timing so that photography does not interrupt other activities. See our tips on <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangements</a> and <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">thoughtful guest hospitality</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Common Photography Coordination Mistakes</h2>
         <div className="overflow-x-auto my-6">
@@ -201,31 +823,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not preparing a family list</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Not preparing a family list</td>
                 <td className="p-3 border border-[#D4AF37]/20">Create and share a list in advance</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Forgetting distant relatives</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Forgetting distant relatives</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ask both families to review the list</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Calling everyone at once</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Calling everyone at once</td>
                 <td className="p-3 border border-[#D4AF37]/20">Arrange photographs group by group</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Choosing a crowded location</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Choosing a crowded location</td>
                 <td className="p-3 border border-[#D4AF37]/20">Select a suitable photography area</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring elderly guests</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ignoring elderly guests</td>
                 <td className="p-3 border border-[#D4AF37]/20">Arrange comfortable seating and assistance</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not sharing the event schedule</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Not sharing the event schedule</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordinate with the photographer beforehand</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Spending too long on portraits</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Spending too long on portraits</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keep the group list organised</td>
               </tr>
             </tbody>
@@ -248,48 +870,48 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Coordinating Photography With the Overall Wedding Setup</h2>
         <p>Photography arrangements work best when they are considered alongside the venue and event design. For example, stage decoration should leave sufficient space for family portraits. Lighting should support clear photographs, and guest seating should not obstruct important camera positions. Explore how lighting shapes visual quality in <a href="/blog/how-stage-architecture-and-lighting-shape-a-grand-south-indian-wedding-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how stage architecture and lighting shape a grand South Indian wedding reception</a>.</p>
-        <p>The photography team should also be informed about stage changes, performance schedules and ceremony timings—see <a href="/blog/how-can-you-plan-a-smooth-wedding-stage-programme-for-every-special-moment" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a smooth wedding stage programme</a>. <strong className="text-white">Wedding organizers in Bangalore</strong> can help connect these different arrangements by coordinating with the decoration team, venue staff, family representatives and photographers, as outlined in our guide on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a>.</p>
+        <p>The photography team should also be informed about stage changes, performance schedules and ceremony timings—see <a href="/blog/how-can-you-plan-a-smooth-wedding-stage-programme-for-every-special-moment" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning a smooth wedding stage programme</a>. <strong className="text-[#D4AF37] font-semibold">Wedding organizers in Bangalore</strong> can help connect these different arrangements by coordinating with the decoration team, venue staff, family representatives and photographers, as outlined in our guide on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a>.</p>
         <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, families can discuss their <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding stage arrangements, floral styling and overall celebration setup</a> so that the event spaces are planned with the guest experience in mind.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. When should the wedding photography list be prepared?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. When should the wedding photography list be prepared?</h3>
             <p className="text-[#F5F5F0]/80">It is better to prepare the list during the planning stage so that family members and photographers have enough time to discuss the requirements.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Who should coordinate family group photographs?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Who should coordinate family group photographs?</h3>
             <p className="text-[#F5F5F0]/80">A family representative can help gather relatives and communicate with the photographer during the planned session.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. How can elderly family members be included comfortably?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. How can elderly family members be included comfortably?</h3>
             <p className="text-[#F5F5F0]/80">Choose accessible photography locations, provide seating and avoid making them wait for long periods.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. Should photography be planned separately for each function?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Should photography be planned separately for each function?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Different functions have different important moments, so a separate photography plan helps cover them more effectively.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. How can large family photographs be organised?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. How can large family photographs be organised?</h3>
             <p className="text-[#F5F5F0]/80">Start with smaller groups and gradually combine them into larger photographs. This makes it easier to identify who is still needed.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. Should the photographer receive the wedding itinerary?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. Should the photographer receive the wedding itinerary?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Sharing the event schedule helps the photographer prepare for important moments and understand when each function will take place.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. How can the stage be made suitable for photography?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. How can the stage be made suitable for photography?</h3>
             <p className="text-[#F5F5F0]/80">Consider the available space, seating arrangement, lighting and camera access while finalising the stage design.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Can candid photographs be included in the photography plan?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Can candid photographs be included in the photography plan?</h3>
             <p className="text-[#F5F5F0]/80">Yes. The photographer can capture natural guest interactions, family moments and celebrations throughout the event alongside planned portraits.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>Wedding photography becomes easier when important moments, family groups and suitable locations are identified in advance. A simple list, a realistic schedule and clear communication can prevent unnecessary delays and help families enjoy their celebration. The aim is not to turn every photograph into a scheduled activity, but to make sure meaningful family moments are not missed.</p>
-        <p>With thoughtful coordination, <strong className="text-white">Wedding organizers in Bangalore</strong> can help families align photography arrangements with the overall wedding programme and create a comfortable experience for everyone.</p>
+        <p>With thoughtful coordination, <strong className="text-[#D4AF37] font-semibold">Wedding organizers in Bangalore</strong> can help families align photography arrangements with the overall wedding programme and create a comfortable experience for everyone.</p>
         <p>Planning your wedding celebration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your wedding arrangements, stage styling and event coordination requirements.</p>
       </article>
     ),
@@ -334,39 +956,39 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue access</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Venue access</td>
                 <td className="p-3 border border-[#D4AF37]/20">Setup permissions and entry timings</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decoration</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Decoration</td>
                 <td className="p-3 border border-[#D4AF37]/20">Flowers, backdrops, draping and structures</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage</td>
                 <td className="p-3 border border-[#D4AF37]/20">Platform, seating and stage elements</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Decorative and functional lighting</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Furniture</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Furniture</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest seating, tables and counters</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Electrical arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Electrical arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Power points and equipment requirements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering area</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Catering area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Food counters and service setup</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Signage</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Signage</td>
                 <td className="p-3 border border-[#D4AF37]/20">Welcome boards and direction signs</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Team coordination</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Team coordination</td>
                 <td className="p-3 border border-[#D4AF37]/20">Vendor contacts and assigned responsibilities</td>
               </tr>
             </tbody>
@@ -387,37 +1009,37 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">First</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">First</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue access and area inspection</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue team</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Second</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Second</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage and major structure installation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Decoration team</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Third</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Third</td>
                 <td className="p-3 border border-[#D4AF37]/20">Electrical and lighting setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Technical team</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Fourth</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Fourth</td>
                 <td className="p-3 border border-[#D4AF37]/20">Floral styling and finishing</td>
                 <td className="p-3 border border-[#D4AF37]/20">Floral team</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Fifth</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Fifth</td>
                 <td className="p-3 border border-[#D4AF37]/20">Furniture and seating arrangement</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue and furniture teams</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sixth</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Sixth</td>
                 <td className="p-3 border border-[#D4AF37]/20">Final cleaning and inspection</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue and event team</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Seventh</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Seventh</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest readiness check</td>
                 <td className="p-3 border border-[#D4AF37]/20">Event coordinator</td>
               </tr>
@@ -429,10 +1051,10 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Coordinating Decoration Installation</h2>
         <p>Decoration installation should follow the approved design and venue layout. The team should know which elements need to be installed first and which areas must remain accessible. Review our <a href="/blog/what-should-families-discuss-before-finalizing-their-wedding-decor-design" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding decor design discussion checklist</a> before setup begins:</p>
         <div className="space-y-3 text-[#F5F5F0]/80">
-          <p><strong className="text-white">Stage and Backdrop Setup:</strong> The stage is often one of the main visual areas of a wedding. Its structure, backdrop, seating and decorative elements should be checked before final styling.</p>
-          <p><strong className="text-white">Floral Arrangements:</strong> Fresh flowers should be arranged according to the approved design and installation schedule. Their placement should not block pathways or important event facilities. Explore garland and botanical techniques in <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a>.</p>
-          <p><strong className="text-white">Lighting and Electrical Checks:</strong> Decorative lighting should be tested before the event. Electrical connections and equipment placement should also be checked by the responsible technical team.</p>
-          <p><strong className="text-white">Entrance and Guest Areas:</strong> Entrance decoration, welcome boards and guest seating should be completed before guests start arriving—see our <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration guide</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Stage and Backdrop Setup:</strong> The stage is often one of the main visual areas of a wedding. Its structure, backdrop, seating and decorative elements should be checked before final styling.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Floral Arrangements:</strong> Fresh flowers should be arranged according to the approved design and installation schedule. Their placement should not block pathways or important event facilities. Explore garland and botanical techniques in <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Lighting and Electrical Checks:</strong> Decorative lighting should be tested before the event. Electrical connections and equipment placement should also be checked by the responsible technical team.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Entrance and Guest Areas:</strong> Entrance decoration, welcome boards and guest seating should be completed before guests start arriving—see our <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration guide</a>.</p>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Managing Multiple Wedding Functions at One Venue</h2>
@@ -444,7 +1066,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <li>Welcome boards and function signage should be updated.</li>
           <li>Dining arrangements may need to be adjusted according to the schedule.</li>
         </ul>
-        <p>A <strong className="text-white">Wedding management company</strong> can help coordinate these changes with the venue and decoration teams so that the transition between functions remains organised. Read our guide on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Wedding management company</strong> can help coordinate these changes with the venue and decoration teams so that the transition between functions remains organised. Read our guide on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why a Final Venue Inspection Is Necessary</h2>
         <p>Before opening the venue to guests, the event team should conduct a complete inspection. This is the time to identify incomplete arrangements and correct them before the celebration begins. The inspection should cover:</p>
@@ -463,12 +1085,12 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Planning the Dismantling Process After the Event</h2>
         <p>Once the wedding celebration ends, the work is not finished. Decoration materials, furniture, lighting equipment and other items may need to be removed. A dismantling plan should be prepared before the event rather than decided at the last moment:</p>
         <ol className="list-decimal pl-5 space-y-2 text-[#F5F5F0]/80">
-          <li><strong className="text-white">Confirm the Venue Handover Time:</strong> Check the agreed time by which the venue must be cleared. This helps the team plan the removal schedule.</li>
-          <li><strong className="text-white">Assign Responsibilities:</strong> Every vendor should know which materials they are responsible for removing.</li>
-          <li><strong className="text-white">Separate Reusable Materials:</strong> Reusable decoration items, rented furniture and equipment should be identified and handled carefully.</li>
-          <li><strong className="text-white">Check Family-Owned Items:</strong> Personal belongings, gifts, signage and other family-owned materials should be collected separately—see our <a href="/blog/wedding-gift-management-tips" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding gift management tips</a> for smooth handover tracking.</li>
-          <li><strong className="text-white">Inspect the Venue:</strong> After removal, check the venue for forgotten items, leftover materials or any issues that need to be reported.</li>
-          <li><strong className="text-white">Complete the Handover:</strong> The venue should be handed back according to the agreed conditions and schedule.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Confirm the Venue Handover Time:</strong> Check the agreed time by which the venue must be cleared. This helps the team plan the removal schedule.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Assign Responsibilities:</strong> Every vendor should know which materials they are responsible for removing.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Separate Reusable Materials:</strong> Reusable decoration items, rented furniture and equipment should be identified and handled carefully.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Check Family-Owned Items:</strong> Personal belongings, gifts, signage and other family-owned materials should be collected separately—see our <a href="/blog/wedding-gift-management-tips" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding gift management tips</a> for smooth handover tracking.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Inspect the Venue:</strong> After removal, check the venue for forgotten items, leftover materials or any issues that need to be reported.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Complete the Handover:</strong> The venue should be handed back according to the agreed conditions and schedule.</li>
         </ol>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Setup and Dismantling Checklist</h2>
@@ -512,31 +1134,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Starting setup without a venue inspection</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Starting setup without a venue inspection</td>
                 <td className="p-3 border border-[#D4AF37]/20">Check the space and permissions first</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Allowing teams to work without coordination</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Allowing teams to work without coordination</td>
                 <td className="p-3 border border-[#D4AF37]/20">Assign working areas and time slots</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Making last-minute design changes</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Making last-minute design changes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Finalise the approved layout in advance</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Skipping equipment checks</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Skipping equipment checks</td>
                 <td className="p-3 border border-[#D4AF37]/20">Test lighting and technical arrangements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring dismantling deadlines</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ignoring dismantling deadlines</td>
                 <td className="p-3 border border-[#D4AF37]/20">Prepare the removal plan beforehand</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mixing rented and family-owned items</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Mixing rented and family-owned items</td>
                 <td className="p-3 border border-[#D4AF37]/20">Label and separate materials</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Leaving the final inspection to one vendor</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Leaving the final inspection to one vendor</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordinate a joint venue check</td>
               </tr>
             </tbody>
@@ -545,48 +1167,48 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>For handling unexpected setup delays or last-minute changes, see our <a href="/blog/what-happens-when-wedding-plans-change-at-the-last-minute-a-practical-guide-to-managing-unexpected-situations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding backup planning guide</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Professional Coordination Supports the Entire Process</h2>
-        <p>Wedding setup and dismantling involve multiple teams, deadlines and venue requirements. Even a small delay in one activity can affect the work scheduled after it. A <strong className="text-white">Wedding management company</strong> can help coordinate these activities through an organised timeline, clear vendor communication and final inspection process. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>Wedding setup and dismantling involve multiple teams, deadlines and venue requirements. Even a small delay in one activity can affect the work scheduled after it. A <strong className="text-[#D4AF37] font-semibold">Wedding management company</strong> can help coordinate these activities through an organised timeline, clear vendor communication and final inspection process. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
         <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> provides <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding-related planning and event arrangements</a>, including stage styling, floral decoration and coordination of celebration spaces. Families can discuss their venue requirements and event schedule to plan the setup accordingly.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. When should wedding venue setup begin?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. When should wedding venue setup begin?</h3>
             <p className="text-[#F5F5F0]/80">It depends on venue access, decoration complexity and the number of teams involved. The setup schedule should be confirmed with the venue in advance.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Who coordinates the different setup teams?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Who coordinates the different setup teams?</h3>
             <p className="text-[#F5F5F0]/80">An assigned event coordinator can communicate with the venue, decoration, lighting and other vendors to monitor progress.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. Should dismantling be planned before the wedding?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. Should dismantling be planned before the wedding?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Planning it in advance helps vendors understand their responsibilities and meet the venue handover deadline.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. How can decoration setup delays be avoided?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. How can decoration setup delays be avoided?</h3>
             <p className="text-[#F5F5F0]/80">Confirm the design, materials, vendor arrival times and working areas before installation begins.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. What should be checked before guests arrive?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. What should be checked before guests arrive?</h3>
             <p className="text-[#F5F5F0]/80">Stage arrangements, lighting, seating, entrance decoration, signage, dining areas and overall venue readiness should be inspected.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. How should rented decoration materials be managed?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. How should rented decoration materials be managed?</h3>
             <p className="text-[#F5F5F0]/80">Maintain a list of rented items and assign responsibility for their collection and return.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. Can the same venue be prepared for multiple wedding functions?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Can the same venue be prepared for multiple wedding functions?</h3>
             <p className="text-[#F5F5F0]/80">Yes. A planned transition schedule can help teams update the stage, seating, lighting and other arrangements between functions.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Why is the final venue handover important?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Why is the final venue handover important?</h3>
             <p className="text-[#F5F5F0]/80">It confirms that the removal work is complete and that the venue has been returned according to the agreed conditions.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>Wedding setup and dismantling are important parts of event coordination that require proper planning, communication and supervision. From installing the stage and arranging flowers to checking equipment and clearing the venue, every activity should have a clear timeline and assigned responsibility. With an organised approach, families can avoid unnecessary last-minute pressure and make the celebration easier for everyone involved.</p>
-        <p>A <strong className="text-white">Wedding management company</strong> can help coordinate these activities from initial venue preparation to final handover, allowing families to focus on enjoying their special occasions.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Wedding management company</strong> can help coordinate these activities from initial venue preparation to final handover, allowing families to focus on enjoying their special occasions.</p>
         <p>Planning a wedding celebration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your wedding setup, decoration and event coordination requirements.</p>
       </article>
     ),
@@ -631,39 +1253,39 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Printed wedding itinerary</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Printed wedding itinerary</td>
                 <td className="p-3 border border-[#D4AF37]/20">Helps guests understand the function schedule</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Welcome note</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Welcome note</td>
                 <td className="p-3 border border-[#D4AF37]/20">Gives guests a personal greeting</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Bottled water</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Bottled water</td>
                 <td className="p-3 border border-[#D4AF37]/20">Useful after travelling</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Local snacks</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Local snacks</td>
                 <td className="p-3 border border-[#D4AF37]/20">Introduces guests to regional flavours</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Basic toiletries</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Basic toiletries</td>
                 <td className="p-3 border border-[#D4AF37]/20">Helpful for guests staying away from home</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Tissues and wet wipes</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Tissues and wet wipes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Convenient during travel and functions</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Small stationery kit</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Small stationery kit</td>
                 <td className="p-3 border border-[#D4AF37]/20">Useful for writing notes or checking details</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Emergency contact card</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Emergency contact card</td>
                 <td className="p-3 border border-[#D4AF37]/20">Helps guests reach the right person</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Local information card</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Local information card</td>
                 <td className="p-3 border border-[#D4AF37]/20">Shares useful destination information</td>
               </tr>
             </tbody>
@@ -674,10 +1296,10 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Make the Welcome Kit Reflect the Wedding Destination</h2>
         <p>One way to make a welcome kit memorable is to include elements inspired by the wedding location. For a celebration in Karnataka, families can consider:</p>
         <div className="space-y-3 text-[#F5F5F0]/80">
-          <p><strong className="text-white">Local Food and Snacks:</strong> Include a few packaged regional snacks that are easy to store and distribute. Check dietary preferences and allergies before finalising the selection.</p>
-          <p><strong className="text-white">Regional Design Elements:</strong> The packaging can use colours, patterns or illustrations inspired by the destination. These details can connect the welcome kit with the wedding's visual theme.</p>
-          <p><strong className="text-white">A Personal Welcome Message:</strong> A short note from the couple or their families can make the kit feel more personal. It can welcome guests, thank them for travelling and share a few details about the upcoming celebrations.</p>
-          <p><strong className="text-white">A Small Local Souvenir:</strong> A lightweight keepsake can help guests remember the destination. Select something practical and easy to carry rather than an item that may create luggage difficulties.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Local Food and Snacks:</strong> Include a few packaged regional snacks that are easy to store and distribute. Check dietary preferences and allergies before finalising the selection.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Regional Design Elements:</strong> The packaging can use colours, patterns or illustrations inspired by the destination. These details can connect the welcome kit with the wedding's visual theme.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">A Personal Welcome Message:</strong> A short note from the couple or their families can make the kit feel more personal. It can welcome guests, thank them for travelling and share a few details about the upcoming celebrations.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">A Small Local Souvenir:</strong> A lightweight keepsake can help guests remember the destination. Select something practical and easy to carry rather than an item that may create luggage difficulties.</p>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How to Prepare the Wedding Itinerary Card</h2>
@@ -692,31 +1314,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple's names</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Couple's names</td>
                 <td className="p-3 border border-[#D4AF37]/20">Names of the bride and groom</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Welcome message</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Welcome message</td>
                 <td className="p-3 border border-[#D4AF37]/20">A short greeting</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Function schedule</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Function schedule</td>
                 <td className="p-3 border border-[#D4AF37]/20">Date, time and function name</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue details</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Venue details</td>
                 <td className="p-3 border border-[#D4AF37]/20">Location of each event</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Dress suggestions</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Dress suggestions</td>
                 <td className="p-3 border border-[#D4AF37]/20">Only if communicated by the family</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Contact information</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Contact information</td>
                 <td className="p-3 border border-[#D4AF37]/20">Designated event contact</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Transportation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Transportation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Pickup or shuttle details, if arranged</td>
               </tr>
             </tbody>
@@ -727,11 +1349,11 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Organising Welcome Kit Distribution</h2>
         <p>Preparing the kits is only one part of the process. They must also reach the correct guests at the right time. A distribution plan can prevent confusion, particularly when several families and groups are arriving at different times:</p>
         <ol className="list-decimal pl-5 space-y-2 text-[#F5F5F0]/80">
-          <li><strong className="text-white">Prepare an Updated Guest List:</strong> Collect the names, room numbers and arrival details of guests. Confirm the information with the accommodation team before distributing the kits.</li>
-          <li><strong className="text-white">Group Kits According to Guest Requirements:</strong> Some guests may need different arrangements based on their stay, dietary preferences or family group. Keep these requirements clearly recorded.</li>
-          <li><strong className="text-white">Coordinate With the Hotel Team:</strong> If kits are being placed in guest rooms, confirm the delivery process and room allocation with the hotel staff.</li>
-          <li><strong className="text-white">Assign a Distribution Coordinator:</strong> One person should monitor the distribution and maintain a record of completed deliveries.</li>
-          <li><strong className="text-white">Keep Extra Kits Ready:</strong> A few additional kits can help manage late additions or unexpected guest arrivals. The quantity should be decided according to the final guest list and budget.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Prepare an Updated Guest List:</strong> Collect the names, room numbers and arrival details of guests. Confirm the information with the accommodation team before distributing the kits.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Group Kits According to Guest Requirements:</strong> Some guests may need different arrangements based on their stay, dietary preferences or family group. Keep these requirements clearly recorded.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Coordinate With the Hotel Team:</strong> If kits are being placed in guest rooms, confirm the delivery process and room allocation with the hotel staff.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Assign a Distribution Coordinator:</strong> One person should monitor the distribution and maintain a record of completed deliveries.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Keep Extra Kits Ready:</strong> A few additional kits can help manage late additions or unexpected guest arrivals. The quantity should be decided according to the final guest list and budget.</li>
         </ol>
         <p>Similarly, organising gift collection and handover smoothly keeps guest desks clutter-free—see our <a href="/blog/wedding-gift-management-tips" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding gift management tips</a>.</p>
 
@@ -740,11 +1362,11 @@ export const BLOG_POSTS: BlogPost[] = [
         <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6 space-y-3">
           <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">Preparation Schedule</h3>
           <ol className="list-decimal pl-5 space-y-2 text-sm text-[#F5F5F0]/80">
-            <li><strong className="text-white">3–4 weeks before the wedding:</strong> Decide the welcome kit concept, approximate quantity and budget.</li>
-            <li><strong className="text-white">2–3 weeks before the wedding:</strong> Finalise the items, packaging design and printed materials.</li>
-            <li><strong className="text-white">1 week before the wedding:</strong> Confirm the guest list, accommodation details and arrival information.</li>
-            <li><strong className="text-white">2–3 days before the wedding:</strong> Assemble the kits and check that the contents are complete.</li>
-            <li><strong className="text-white">During guest arrivals:</strong> Distribute the kits and update the delivery record.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">3–4 weeks before the wedding:</strong> Decide the welcome kit concept, approximate quantity and budget.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">2–3 weeks before the wedding:</strong> Finalise the items, packaging design and printed materials.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">1 week before the wedding:</strong> Confirm the guest list, accommodation details and arrival information.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">2–3 days before the wedding:</strong> Assemble the kits and check that the contents are complete.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">During guest arrivals:</strong> Distribute the kits and update the delivery record.</li>
           </ol>
         </div>
         <p>The schedule can be adjusted depending on the number of guests, availability of materials and destination logistics. Keep all milestones synchronized using our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a>.</p>
@@ -761,31 +1383,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Adding too many items</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Adding too many items</td>
                 <td className="p-3 border border-[#D4AF37]/20">Choose useful and lightweight products</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Printing incorrect function details</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Printing incorrect function details</td>
                 <td className="p-3 border border-[#D4AF37]/20">Verify the itinerary before printing</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring dietary preferences</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ignoring dietary preferences</td>
                 <td className="p-3 border border-[#D4AF37]/20">Check food-related requirements</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Using difficult packaging</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Using difficult packaging</td>
                 <td className="p-3 border border-[#D4AF37]/20">Select packaging that is easy to carry</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not checking room allocation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Not checking room allocation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordinate with the accommodation team</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Preparing too few kits</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Preparing too few kits</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keep a reasonable extra quantity</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Missing contact details</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Missing contact details</td>
                 <td className="p-3 border border-[#D4AF37]/20">Include a designated contact person</td>
               </tr>
             </tbody>
@@ -806,47 +1428,47 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Event Coordination Helps Manage Guest Welcome Kits</h2>
         <p>Welcome kits involve several small activities, including guest-list updates, packaging, printing, room allocation and distribution. When these tasks are handled separately without proper communication, mistakes can occur.</p>
-        <p>A <strong className="text-white">Destination wedding planner Karnataka</strong> can help coordinate the welcome kit process with the accommodation and event teams, based on the family's approved requirements. The planning team can also help align the welcome kit design with the wedding theme, function schedule and guest hospitality arrangements. For destination celebrations, this coordination becomes particularly useful when guests arrive at different times or stay across multiple accommodation locations. Learn more in our guides on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a> and <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Destination wedding planner Karnataka</strong> can help coordinate the welcome kit process with the accommodation and event teams, based on the family's approved requirements. The planning team can also help align the welcome kit design with the wedding theme, function schedule and guest hospitality arrangements. For destination celebrations, this coordination becomes particularly useful when guests arrive at different times or stay across multiple accommodation locations. Learn more in our guides on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a> and <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. What is a wedding welcome kit?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. What is a wedding welcome kit?</h3>
             <p className="text-[#F5F5F0]/80">It is a collection of useful items and information provided to wedding guests to make their stay and participation in the celebrations more comfortable.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. When should wedding welcome kits be distributed?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. When should wedding welcome kits be distributed?</h3>
             <p className="text-[#F5F5F0]/80">They are generally distributed during guest check-in or placed in rooms before guests arrive, depending on the accommodation arrangements.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. What is the most important item in a welcome kit?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. What is the most important item in a welcome kit?</h3>
             <p className="text-[#F5F5F0]/80">A clear wedding itinerary and important contact information are especially useful because they help guests understand the event schedule and know whom to contact.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. Should welcome kits be different for every guest?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Should welcome kits be different for every guest?</h3>
             <p className="text-[#F5F5F0]/80">Not necessarily. Standard kits can be prepared for most guests, with additional items for specific requirements where needed.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. Can local products be included in welcome kits?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Can local products be included in welcome kits?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Packaged local snacks or small destination-inspired souvenirs can make the experience more memorable.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. How many extra welcome kits should be prepared?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. How many extra welcome kits should be prepared?</h3>
             <p className="text-[#F5F5F0]/80">The number depends on the guest list and likelihood of last-minute additions. Keeping a small reserve is a practical approach.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. Who should distribute the welcome kits?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Who should distribute the welcome kits?</h3>
             <p className="text-[#F5F5F0]/80">A designated event coordinator or accommodation team member can manage distribution using an updated guest and room list.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Can welcome kits match the wedding theme?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Can welcome kits match the wedding theme?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Packaging, colours, welcome cards and selected items can be designed to complement the overall celebration theme.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>A wedding welcome kit may seem like a small arrangement, but it can make a meaningful difference to the guest experience. From a useful itinerary and local snacks to a personal welcome message, every selected item can help guests feel comfortable and included. The key is to plan the contents carefully, confirm guest details and coordinate distribution before arrivals begin.</p>
-        <p>A <strong className="text-white">Destination wedding planner Karnataka</strong> can help bring these arrangements together as part of a well-coordinated destination celebration.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Destination wedding planner Karnataka</strong> can help bring these arrangements together as part of a well-coordinated destination celebration.</p>
         <p>Planning a destination wedding in Karnataka? Connect with <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding services</a>, browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or reach out via our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your wedding arrangements, guest hospitality requirements and celebration planning.</p>
       </article>
     ),
@@ -865,7 +1487,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <article className="space-y-4">
         <p>Traditional South Indian weddings involve several rituals that bring families together and celebrate the beginning of a new journey. From preparing the Muhurtha mandapam to arranging flowers, pooja materials and other ceremony essentials, every detail has its own importance.</p>
         <p>While families usually focus on selecting the venue, outfits and decoration, the preparation of ritual materials also deserves attention. If an important item is missing or an arrangement is incomplete, family members may have to make last-minute arrangements during the ceremony.</p>
-        <p>A <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Traditional wedding planner</a> can help organise these practical requirements by coordinating with the family, priest and event team before the wedding day.</p>
+        <p>A <a href="/blog/how-can-you-plan-a-south-indian-wedding-around-muhurtha-timings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Traditional wedding planner</a> can help organise these practical requirements by coordinating with the family, priest and event team before the wedding day. For a broader look at family customs, shopping, and pre-ceremony traditions, read our guide on <a href="/blog/why-are-traditional-preparations-important-before-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why traditional preparations are important before a South Indian wedding</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Understanding the Requirements Before Making Arrangements</h2>
         <p>The first step is to understand which rituals will take place and what arrangements they require. Different families may follow different customs, so a single checklist should not be treated as suitable for every wedding. Before preparing the list, discuss these details with the family and the priest:</p>
@@ -891,35 +1513,35 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Pooja materials</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Pooja materials</td>
                 <td className="p-3 border border-[#D4AF37]/20">Items specified by the priest</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Floral requirements</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Floral requirements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Jasmine, marigolds and other selected flowers</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mandapam</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Mandapam</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ceremony structure and seating</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Traditional elements</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Traditional elements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Banana saplings and other approved arrangements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ritual space</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ritual space</td>
                 <td className="p-3 border border-[#D4AF37]/20">Suitable space for the priest and family</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Clear visibility around the ceremony area</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Seating and access to the ceremony</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordination for important ritual moments</td>
               </tr>
             </tbody>
@@ -930,10 +1552,10 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Organising the Mandapam for the Ceremony</h2>
         <p>The Muhurtha mandapam is the central space for many traditional wedding ceremonies. Its arrangement should support the rituals while creating a beautiful setting for the celebration.</p>
         <div className="space-y-3 text-[#F5F5F0]/80">
-          <p><strong className="text-white">Keep the Ritual Area Practical:</strong> The mandapam should have enough space for the bride, groom, priest and participating family members. Decorative structures should not obstruct movement or access to the ritual area. Learn more in our guide on <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a>.</p>
-          <p><strong className="text-white">Select Suitable Floral Arrangements:</strong> Jasmine and marigolds are commonly used in traditional wedding styling. The selection, quantity and placement should be discussed according to the design and ceremony requirements. Explore garland and floral ideas in <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a>.</p>
-          <p><strong className="text-white">Plan Traditional Entrance Elements:</strong> Banana saplings, floral arrangements and traditional decorative elements can create a welcoming entrance. Their placement should leave enough space for guests to enter comfortably—see our <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration guide</a>.</p>
-          <p><strong className="text-white">Check Lighting and Visibility:</strong> The ceremony area should have suitable lighting so that the priest and family members can perform the rituals comfortably. Lighting should also allow photographers to capture important moments clearly.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Keep the Ritual Area Practical:</strong> The mandapam should have enough space for the bride, groom, priest and participating family members. Decorative structures should not obstruct movement or access to the ritual area. Learn more in our guide on <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Select Suitable Floral Arrangements:</strong> Jasmine and marigolds are commonly used in traditional wedding styling. The selection, quantity and placement should be discussed according to the design and ceremony requirements. Explore garland and floral ideas in <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Plan Traditional Entrance Elements:</strong> Banana saplings, floral arrangements and traditional decorative elements can create a welcoming entrance. Their placement should leave enough space for guests to enter comfortably—see our <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration guide</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">Check Lighting and Visibility:</strong> The ceremony area should have suitable lighting so that the priest and family members can perform the rituals comfortably. Lighting should also allow photographers to capture important moments clearly.</p>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Coordinating With the Priest and Family</h2>
@@ -948,44 +1570,44 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Priest</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Priest</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm ritual sequence and required materials</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family representative</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Family representative</td>
                 <td className="p-3 border border-[#D4AF37]/20">Share family customs and approve arrangements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Event coordinator</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Event coordinator</td>
                 <td className="p-3 border border-[#D4AF37]/20">Follow up on preparation and venue readiness</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decoration team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Decoration team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Complete mandapam and floral arrangements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Assigned family member</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Assigned family member</td>
                 <td className="p-3 border border-[#D4AF37]/20">Check family-provided ritual materials</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Understand important ceremony moments</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p>A <strong className="text-white">Traditional wedding planner</strong> can help keep these discussions organised while ensuring that the family and priest remain involved in decisions related to the ceremony. Read our guides on <a href="/blog/how-to-coordinate-a-traditional-south-indian-wedding-from-muhurtha-to-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating a traditional South Indian wedding from Muhurtha to reception</a> and <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a>.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Traditional wedding planner</strong> can help keep these discussions organised while ensuring that the family and priest remain involved in decisions related to the ceremony. Read our guides on <a href="/blog/how-to-coordinate-a-traditional-south-indian-wedding-from-muhurtha-to-reception" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating a traditional South Indian wedding from Muhurtha to reception</a> and <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Planning the Preparations Around the Wedding Day</h2>
         <p>Instead of arranging everything at the last moment, divide the work into stages:</p>
         <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6 space-y-3">
           <h3 className="text-lg font-serif text-[#D4AF37] font-semibold">Wedding Preparation Timeline</h3>
           <ol className="list-decimal pl-5 space-y-2 text-sm text-[#F5F5F0]/80">
-            <li><strong className="text-white">During initial planning:</strong> Discuss the rituals, ceremony requirements and family customs with the priest.</li>
-            <li><strong className="text-white">After venue finalisation:</strong> Check the mandapam location, space, seating and decoration requirements.</li>
-            <li><strong className="text-white">A few days before:</strong> Confirm the materials, flowers, suppliers and assigned responsibilities.</li>
-            <li><strong className="text-white">One day before:</strong> Complete the mandapam setup and check the arrangements that can be prepared in advance.</li>
-            <li><strong className="text-white">Before the ceremony:</strong> Verify the ritual materials with the priest or assigned family member and check the venue readiness.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">During initial planning:</strong> Discuss the rituals, ceremony requirements and family customs with the priest.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">After venue finalisation:</strong> Check the mandapam location, space, seating and decoration requirements.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">A few days before:</strong> Confirm the materials, flowers, suppliers and assigned responsibilities.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">One day before:</strong> Complete the mandapam setup and check the arrangements that can be prepared in advance.</li>
+            <li><strong className="text-[#D4AF37] font-semibold">Before the ceremony:</strong> Verify the ritual materials with the priest or assigned family member and check the venue readiness.</li>
           </ol>
         </div>
         <p>This staged approach gives everyone enough time to complete their responsibilities. Pair this with our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a>, <a href="/blog/why-a-wedding-venue-walkthrough-matters-before-decoration-and-event-setup" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding venue walkthrough checklist</a>, and <a href="/blog/how-can-wedding-decoration-be-completed-before-guests-arrive" className="text-[#D4AF37] no-underline hover:text-white transition-colors">decoration setup timeline guide</a>.</p>
@@ -1002,27 +1624,27 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Assuming all families follow the same rituals</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Assuming all families follow the same rituals</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm requirements with the priest</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Preparing the materials list too late</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Preparing the materials list too late</td>
                 <td className="p-3 border border-[#D4AF37]/20">Discuss it during initial planning</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Leaving all arrangements to one family member</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Leaving all arrangements to one family member</td>
                 <td className="p-3 border border-[#D4AF37]/20">Assign clear responsibilities</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Completing mandapam setup at the last moment</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Completing mandapam setup at the last moment</td>
                 <td className="p-3 border border-[#D4AF37]/20">Set an earlier completion deadline</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring the movement around the ritual area</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ignoring the movement around the ritual area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Check access and seating in advance</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not checking materials before the ceremony</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Not checking materials before the ceremony</td>
                 <td className="p-3 border border-[#D4AF37]/20">Complete a final verification</td>
               </tr>
             </tbody>
@@ -1042,47 +1664,47 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>The design should complement the ceremony rather than interfere with its requirements. Discover more styling ideas in our <a href="/blog/wedding-decor-ideas-to-transform-your-venue-into-a-dream-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding décor ideas guide</a> and <a href="/blog/what-should-families-discuss-before-finalizing-their-wedding-decor-design" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding decor design discussion checklist</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Professional Coordination Supports Traditional Weddings</h2>
-        <p>A traditional wedding involves more than decoration. It requires coordination between the priest, family members, venue team, decoration team and other service providers. An experienced <strong className="text-white">Traditional wedding planner</strong> can help organise these responsibilities, follow up on preparation and make sure the venue arrangements are ready according to the agreed schedule. Read about our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>A traditional wedding involves more than decoration. It requires coordination between the priest, family members, venue team, decoration team and other service providers. An experienced <strong className="text-[#D4AF37] font-semibold">Traditional wedding planner</strong> can help organise these responsibilities, follow up on preparation and make sure the venue arrangements are ready according to the agreed schedule. Read about our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
         <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> offers <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding-related arrangements</a> such as traditional floral styling, Muhurtha mandapam setups, banana sapling entrance decoration and stage arrangements. Families can discuss their ceremony requirements and preferred traditional elements while planning the celebration.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. Who should prepare the wedding ritual materials list?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. Who should prepare the wedding ritual materials list?</h3>
             <p className="text-[#F5F5F0]/80">The priest should confirm the ritual requirements, while the family and event team can coordinate how those items will be arranged.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Should all ritual materials be arranged by the event team?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Should all ritual materials be arranged by the event team?</h3>
             <p className="text-[#F5F5F0]/80">Not necessarily. Some items may be provided by the family. Responsibilities should be confirmed before the wedding.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. When should the mandapam setup be completed?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. When should the mandapam setup be completed?</h3>
             <p className="text-[#F5F5F0]/80">It should be completed and inspected before the ceremony preparations begin, allowing sufficient time for corrections.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. Can traditional floral decoration be customised?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Can traditional floral decoration be customised?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Flower selection, placement and colour combinations can be discussed according to the family's preferences and the overall ceremony design.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. Why is priest coordination important?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Why is priest coordination important?</h3>
             <p className="text-[#F5F5F0]/80">The priest confirms the ritual sequence and required materials, helping the family prepare according to its customs.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. Should photography arrangements be discussed in advance?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. Should photography arrangements be discussed in advance?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Sharing the ceremony sequence helps photographers prepare for important moments without disturbing the rituals.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. Can the ceremony space be decorated without affecting rituals?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Can the ceremony space be decorated without affecting rituals?</h3>
             <p className="text-[#F5F5F0]/80">Yes. The design should be planned around the available space, ritual requirements and movement of participants.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. How can families avoid missing important items?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. How can families avoid missing important items?</h3>
             <p className="text-[#F5F5F0]/80">Maintain a checklist based on the priest's instructions and complete a final verification before the ceremony.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
-        <p>Traditional wedding preparation requires attention to both cultural details and practical arrangements. Ritual materials, priest coordination, mandapam decoration, flowers and family responsibilities should be discussed well before the wedding day. When these details are organised in advance, the family can focus on the ceremony instead of managing last-minute requirements. A <strong className="text-white">Traditional wedding planner</strong> can help bring the different arrangements together while keeping the family's customs and preferences at the centre of the celebration.</p>
+        <p>Traditional wedding preparation requires attention to both cultural details and practical arrangements. Ritual materials, priest coordination, mandapam decoration, flowers and family responsibilities should be discussed well before the wedding day. When these details are organised in advance, the family can focus on the ceremony instead of managing last-minute requirements. A <strong className="text-[#D4AF37] font-semibold">Traditional wedding planner</strong> can help bring the different arrangements together while keeping the family's customs and preferences at the centre of the celebration.</p>
         <p>Planning a traditional South Indian wedding? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or reach out via our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore traditional wedding arrangements and discuss your ceremony requirements.</p>
       </article>
     ),
@@ -1127,23 +1749,23 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Envelopes</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Envelopes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keep in a designated secure collection box</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Wrapped gifts</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Wrapped gifts</td>
                 <td className="p-3 border border-[#D4AF37]/20">Place on an organised gift table</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Large packages</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Large packages</td>
                 <td className="p-3 border border-[#D4AF37]/20">Arrange separate storage space</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Personalised gifts</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Personalised gifts</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keep labels visible</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Fragile items</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Fragile items</td>
                 <td className="p-3 border border-[#D4AF37]/20">Handle carefully and store separately</td>
               </tr>
             </tbody>
@@ -1154,11 +1776,11 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Simple Process for Receiving Gifts</h2>
         <p>A clear process helps the assigned team handle gifts consistently:</p>
         <ol className="list-decimal pl-5 space-y-2 text-[#F5F5F0]/80">
-          <li><strong className="text-white">Welcome the guest:</strong> Guide guests towards the designated collection area when they arrive.</li>
-          <li><strong className="text-white">Receive the gift:</strong> Accept the gift carefully and check whether it has a name or greeting card attached.</li>
-          <li><strong className="text-white">Record details where required:</strong> Maintain a simple record for gifts that the family wants to track.</li>
-          <li><strong className="text-white">Organise the collection:</strong> Keep envelopes, wrapped presents and larger packages in separate places.</li>
-          <li><strong className="text-white">Transfer to secure storage:</strong> Move collected gifts to the agreed storage area when necessary.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Welcome the guest:</strong> Guide guests towards the designated collection area when they arrive.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Receive the gift:</strong> Accept the gift carefully and check whether it has a name or greeting card attached.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Record details where required:</strong> Maintain a simple record for gifts that the family wants to track.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Organise the collection:</strong> Keep envelopes, wrapped presents and larger packages in separate places.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Transfer to secure storage:</strong> Move collected gifts to the agreed storage area when necessary.</li>
         </ol>
         <p>This process can be adjusted according to the number of guests and the family's preferences. For broader guest welcome coordination, explore our guide on <a href="/blog/welcoming-outstation-guests-to-a-south-indian-wedding-a-guide-to-thoughtful-hospitality" className="text-[#D4AF37] no-underline hover:text-white transition-colors">welcoming outstation guests to a South Indian wedding</a>.</p>
 
@@ -1174,27 +1796,27 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest name</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest name</td>
                 <td className="p-3 border border-[#D4AF37]/20">Identify who presented the gift</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Gift category</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Gift category</td>
                 <td className="p-3 border border-[#D4AF37]/20">Envelope, package or personalised item</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Collection time</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Collection time</td>
                 <td className="p-3 border border-[#D4AF37]/20">Maintain a basic record</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Received by</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Received by</td>
                 <td className="p-3 border border-[#D4AF37]/20">Identify the responsible person</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Storage status</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Storage status</td>
                 <td className="p-3 border border-[#D4AF37]/20">Track whether it has been moved</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Handover status</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Handover status</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm transfer to the family</td>
               </tr>
             </tbody>
@@ -1214,23 +1836,23 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Welcome representative</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Welcome representative</td>
                 <td className="p-3 border border-[#D4AF37]/20">Direct guests to the collection area</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Gift collection person</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Gift collection person</td>
                 <td className="p-3 border border-[#D4AF37]/20">Receive and organise gifts</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Record keeper</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Record keeper</td>
                 <td className="p-3 border border-[#D4AF37]/20">Maintain the agreed gift register</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Storage coordinator</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Storage coordinator</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ensure collected items are stored safely</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family representative</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Family representative</td>
                 <td className="p-3 border border-[#D4AF37]/20">Receive the final handover</td>
               </tr>
             </tbody>
@@ -1270,40 +1892,40 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can Event Coordination Support Gift Management?</h2>
         <p>Gift collection may appear to be a small part of a wedding, but it involves guest movement, staff responsibilities, storage and communication. When these details are ignored, family members may need to leave their celebrations to manage the arrangements themselves.</p>
-        <p>Experienced <strong className="text-white">Wedding organizers in Bangalore</strong> can help families include gift collection and handover responsibilities in the event-day coordination plan. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>Experienced <strong className="text-[#D4AF37] font-semibold">Wedding organizers in Bangalore</strong> can help families include gift collection and handover responsibilities in the event-day coordination plan. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
         <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planning</a> involves bringing together different event arrangements such as venue coordination, decoration, catering, photography and guest-related requirements. Families can discuss additional coordination needs while preparing their celebration.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. Where should wedding gifts be collected?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. Where should wedding gifts be collected?</h3>
             <p className="text-[#F5F5F0]/80">A designated area near the entrance or reception space is generally convenient, provided it does not obstruct guest movement.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Should gifts be recorded during the wedding?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Should gifts be recorded during the wedding?</h3>
             <p className="text-[#F5F5F0]/80">It depends on the family's preference. A simple register can help track gifts when detailed records are required.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. How should cash envelopes be handled?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. How should cash envelopes be handled?</h3>
             <p className="text-[#F5F5F0]/80">They should be collected and stored securely by an authorised family member rather than left unattended.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. Who should manage the gift collection area?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Who should manage the gift collection area?</h3>
             <p className="text-[#F5F5F0]/80">A designated family representative or trusted team member should be responsible for receiving and organising gifts.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. What happens to gifts after the wedding?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. What happens to gifts after the wedding?</h3>
             <p className="text-[#F5F5F0]/80">They should be checked, collected from the venue and handed over to the authorised family member before the event team completes the venue clearance.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. Can gift management be included in the wedding-day plan?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. Can gift management be included in the wedding-day plan?</h3>
             <p className="text-[#F5F5F0]/80">Yes. The collection location, responsible people and handover process can be discussed during event preparation.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>Wedding gifts represent the love and blessings of family members and friends. Managing them properly helps ensure that these meaningful items remain organised throughout the celebration.</p>
-        <p>A dedicated collection area, clear responsibilities, suitable storage and a final handover process can make gift management easier for everyone involved. With proper planning and coordination, families can focus on their guests and special moments instead of worrying about small operational details. Professional <strong className="text-white">Wedding organizers in Bangalore</strong> can help families include these arrangements within a well-organised wedding celebration.</p>
+        <p>A dedicated collection area, clear responsibilities, suitable storage and a final handover process can make gift management easier for everyone involved. With proper planning and coordination, families can focus on their guests and special moments instead of worrying about small operational details. Professional <strong className="text-[#D4AF37] font-semibold">Wedding organizers in Bangalore</strong> can help families include these arrangements within a well-organised wedding celebration.</p>
         <p>Planning your wedding celebration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or reach out via our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore wedding planning and event management arrangements for your special day.</p>
       </article>
     ),
@@ -1338,37 +1960,37 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Outdoor venue</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Outdoor venue</td>
                 <td className="p-3 border border-[#D4AF37]/20">Rain or strong wind</td>
                 <td className="p-3 border border-[#D4AF37]/20">Covered alternative space</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Floral decoration</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Floral decoration</td>
                 <td className="p-3 border border-[#D4AF37]/20">Selected flowers unavailable</td>
                 <td className="p-3 border border-[#D4AF37]/20">Approved substitute flowers</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage setup</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Installation delay</td>
                 <td className="p-3 border border-[#D4AF37]/20">Early setup and inspection</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sound system</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Sound system</td>
                 <td className="p-3 border border-[#D4AF37]/20">Microphone or speaker issue</td>
                 <td className="p-3 border border-[#D4AF37]/20">Equipment testing and backup</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Catering</td>
                 <td className="p-3 border border-[#D4AF37]/20">Meal service delay</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirmed serving schedule</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest transportation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest transportation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Vehicle arrives late</td>
                 <td className="p-3 border border-[#D4AF37]/20">Alternate vehicle contact</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography</td>
                 <td className="p-3 border border-[#D4AF37]/20">Schedule changes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Updated event sequence</td>
               </tr>
@@ -1405,19 +2027,19 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Specific seasonal flowers</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Specific seasonal flowers</td>
                 <td className="p-3 border border-[#D4AF37]/20">Similar flowers in a matching colour</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Particular floral backdrop</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Particular floral backdrop</td>
                 <td className="p-3 border border-[#D4AF37]/20">Alternative arrangement with a similar visual style</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Delayed decorative material</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Delayed decorative material</td>
                 <td className="p-3 border border-[#D4AF37]/20">Approved substitute element</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Limited setup time</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Limited setup time</td>
                 <td className="p-3 border border-[#D4AF37]/20">Prioritise essential decoration areas</td>
               </tr>
             </tbody>
@@ -1449,14 +2071,14 @@ export const BLOG_POSTS: BlogPost[] = [
           <li>Inform affected teams whenever the schedule changes.</li>
           <li>Keep some flexibility between major activities.</li>
         </ul>
-        <p>An <strong className="text-white">Event management company in Bangalore</strong> can help coordinate these updates so that the family does not need to communicate separately with every service provider. Read our guides on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors for a smooth celebration</a> and <a href="/blog/how-can-you-plan-smooth-airport-and-railway-transfers-for-wedding-guests" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning smooth airport and railway transfers for wedding guests</a>.</p>
+        <p>An <strong className="text-[#D4AF37] font-semibold">Event management company in Bangalore</strong> can help coordinate these updates so that the family does not need to communicate separately with every service provider. Read our guides on <a href="/blog/how-can-you-coordinate-different-wedding-vendors-for-a-smooth-celebration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">coordinating different wedding vendors for a smooth celebration</a> and <a href="/blog/how-can-you-plan-smooth-airport-and-railway-transfers-for-wedding-guests" className="text-[#D4AF37] no-underline hover:text-white transition-colors">planning smooth airport and railway transfers for wedding guests</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">A Different Approach: Prepare a Priority Plan</h2>
         <p>When several things happen at once, the team should know which issues need immediate attention. A useful way to organise this is to divide problems into three priority levels:</p>
         <div className="rounded-xl border border-[#D4AF37]/25 bg-white/[0.03] p-5 my-6 space-y-4">
           <div className="space-y-2">
             <div className="flex items-center justify-between gap-3">
-              <strong className="text-white font-serif text-lg">Priority 1 — Immediate attention</strong>
+              <strong className="text-[#D4AF37] font-serif text-lg font-semibold">Priority 1 — Immediate attention</strong>
               <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-rose-500/20 text-rose-300 border border-rose-500/40">High</span>
             </div>
             <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
@@ -1468,7 +2090,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <hr className="border-white/10" />
           <div className="space-y-2">
             <div className="flex items-center justify-between gap-3">
-              <strong className="text-white font-serif text-lg">Priority 2 — Event continuity</strong>
+              <strong className="text-[#D4AF37] font-serif text-lg font-semibold">Priority 2 — Event continuity</strong>
               <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-amber-500/20 text-amber-300 border border-amber-500/40">Medium</span>
             </div>
             <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
@@ -1480,7 +2102,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <hr className="border-white/10" />
           <div className="space-y-2">
             <div className="flex items-center justify-between gap-3">
-              <strong className="text-white font-serif text-lg">Priority 3 — Minor adjustments</strong>
+              <strong className="text-[#D4AF37] font-serif text-lg font-semibold">Priority 3 — Minor adjustments</strong>
               <span className="px-2.5 py-0.5 rounded-full text-xs font-semibold bg-white/10 text-[#F5F5F0]/80 border border-white/20">Routine</span>
             </div>
             <ul className="list-disc pl-5 space-y-1 text-sm text-[#F5F5F0]/80">
@@ -1504,35 +2126,35 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family representative</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Family representative</td>
                 <td className="p-3 border border-[#D4AF37]/20">Approving important changes</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Event coordinator</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Event coordinator</td>
                 <td className="p-3 border border-[#D4AF37]/20">Overall communication and follow-up</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Venue team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue-related arrangements</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decoration team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Decoration team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage and decoration adjustments</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Technical team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Technical team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Sound, lighting and equipment</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Catering team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Food preparation and serving</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Transportation coordinator</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Transportation coordinator</td>
                 <td className="p-3 border border-[#D4AF37]/20">Vehicle and guest movement</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Updated photography schedule</td>
               </tr>
             </tbody>
@@ -1552,35 +2174,35 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Venue</td>
                 <td className="p-3 border border-[#D4AF37]/20">Main and alternative arrangements</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decoration</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Decoration</td>
                 <td className="p-3 border border-[#D4AF37]/20">Materials, design and setup status</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage</td>
                 <td className="p-3 border border-[#D4AF37]/20">Structure and final inspection</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Catering</td>
                 <td className="p-3 border border-[#D4AF37]/20">Menu and serving schedule</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Technical</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Technical</td>
                 <td className="p-3 border border-[#D4AF37]/20">Audio, lighting and power</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest arrangements</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Seating and transportation</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography</td>
                 <td className="p-3 border border-[#D4AF37]/20">Schedule and important moments</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Programme</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Programme</td>
                 <td className="p-3 border border-[#D4AF37]/20">Final sequence and contact person</td>
               </tr>
             </tbody>
@@ -1590,41 +2212,41 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Does Backup Planning Improve the Wedding Experience?</h2>
         <p>A backup plan is useful only when the people involved understand it. Keeping an alternative arrangement on paper is not enough if the venue team, family and service providers have different information.</p>
-        <p>A professional <strong className="text-white">Event management company in Bangalore</strong> can help connect the planning details with actual execution. This includes confirming responsibilities, following up on pending work and communicating changes to the relevant teams. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>A professional <strong className="text-[#D4AF37] font-semibold">Event management company in Bangalore</strong> can help connect the planning details with actual execution. This includes confirming responsibilities, following up on pending work and communicating changes to the relevant teams. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
         <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding arrangements</a> may involve venue coordination, decoration, catering, photography, guest accommodation and airport or railway transfers. Discussing these requirements together helps families prepare a more organised celebration.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. Why should a wedding have a backup plan?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. Why should a wedding have a backup plan?</h3>
             <p className="text-[#F5F5F0]/80">A backup plan helps families and event teams handle unexpected situations without creating unnecessary confusion or disrupting important arrangements.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. What is the most important backup arrangement for an outdoor wedding?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. What is the most important backup arrangement for an outdoor wedding?</h3>
             <p className="text-[#F5F5F0]/80">An alternative covered space should be discussed with the venue in advance, especially when weather may affect the event.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. How can decoration delays be handled?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. How can decoration delays be handled?</h3>
             <p className="text-[#F5F5F0]/80">Approve suitable substitute materials, confirm delivery schedules and give the decoration team enough setup time.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. What should be done if the sound system stops working?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. What should be done if the sound system stops working?</h3>
             <p className="text-[#F5F5F0]/80">The technical team should check the issue immediately and use tested backup equipment or an alternative playback arrangement where available.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. Who should make decisions during a wedding emergency?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Who should make decisions during a wedding emergency?</h3>
             <p className="text-[#F5F5F0]/80">The family should identify a decision-maker in advance and assign an event coordinator to communicate approved changes.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. Should catering also have a backup arrangement?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. Should catering also have a backup arrangement?</h3>
             <p className="text-[#F5F5F0]/80">Families should discuss serving schedules, expected guest numbers and how the catering team will handle reasonable changes in the event timeline.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. When should the final wedding arrangements be checked?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. When should the final wedding arrangements be checked?</h3>
             <p className="text-[#F5F5F0]/80">A final review should be completed before the wedding day, followed by a venue and technical inspection before guests arrive.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Can last-minute changes be avoided completely?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Can last-minute changes be avoided completely?</h3>
             <p className="text-[#F5F5F0]/80">Not always. However, advance planning, clear communication and suitable alternatives can make unexpected changes easier to manage.</p>
           </div>
         </div>
@@ -1632,7 +2254,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>Wedding planning is not only about preparing everything according to the original schedule. It is also about being ready when circumstances change. Weather conditions, technical problems, vendor delays and programme adjustments should all be considered before the celebration begins.</p>
         <p>A clear backup plan gives every team a better understanding of its responsibilities and helps the family avoid unnecessary pressure. With proper preparation and coordination, even unexpected situations can be managed in a more organised way.</p>
-        <p>An experienced <strong className="text-white">Event management company in Bangalore</strong> can help families prepare these arrangements alongside the main wedding plan, keeping the celebration organised from venue preparation to the final function.</p>
+        <p>An experienced <strong className="text-[#D4AF37] font-semibold">Event management company in Bangalore</strong> can help families prepare these arrangements alongside the main wedding plan, keeping the celebration organised from venue preparation to the final function.</p>
         <p>Planning your upcoming wedding? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore wedding and event arrangements and discuss the requirements for your celebration.</p>
       </article>
     ),
@@ -1677,39 +2299,39 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest arrival</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest arrival</td>
                 <td className="p-3 border border-[#D4AF37]/20">Background music and stage lighting</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Welcome announcement</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Welcome announcement</td>
                 <td className="p-3 border border-[#D4AF37]/20">Host and microphone</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple entry</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Couple entry</td>
                 <td className="p-3 border border-[#D4AF37]/20">Entry music and lighting cue</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family welcome</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Family welcome</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage access and coordination</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Speeches</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Speeches</td>
                 <td className="p-3 border border-[#D4AF37]/20">Microphone and sound check</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Performances</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Performances</td>
                 <td className="p-3 border border-[#D4AF37]/20">Music tracks and stage space</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Cake cutting or special moment</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Cake cutting or special moment</td>
                 <td className="p-3 border border-[#D4AF37]/20">Music and lighting coordination</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Group photographs</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Group photographs</td>
                 <td className="p-3 border border-[#D4AF37]/20">Organised guest movement</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Closing announcement</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Closing announcement</td>
                 <td className="p-3 border border-[#D4AF37]/20">Host and final programme update</td>
               </tr>
             </tbody>
@@ -1741,31 +2363,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Performer name</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Performer name</td>
                 <td className="p-3 border border-[#D4AF37]/20">Individual or group</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Performance type</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Performance type</td>
                 <td className="p-3 border border-[#D4AF37]/20">Dance, song or other presentation</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Music file</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Music file</td>
                 <td className="p-3 border border-[#D4AF37]/20">Final approved track</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Duration</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Duration</td>
                 <td className="p-3 border border-[#D4AF37]/20">Approximate performance length</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage requirements</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage requirements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Space and props</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Entry order</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Entry order</td>
                 <td className="p-3 border border-[#D4AF37]/20">Sequence in the programme</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Contact person</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Contact person</td>
                 <td className="p-3 border border-[#D4AF37]/20">Person coordinating the performers</td>
               </tr>
             </tbody>
@@ -1793,7 +2415,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <li>Coordinate lighting changes with programme cues.</li>
           <li>Test the LED display, if included.</li>
         </ul>
-        <p>A <strong className="text-white">Wedding management company</strong> should ensure that the stage, audio and lighting teams understand the programme sequence and their responsibilities. See how decor and technical setups are finished ahead of schedule in <a href="/blog/how-can-wedding-decoration-be-completed-before-guests-arrive" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how wedding decoration can be completed before guests arrive</a>.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Wedding management company</strong> should ensure that the stage, audio and lighting teams understand the programme sequence and their responsibilities. See how decor and technical setups are finished ahead of schedule in <a href="/blog/how-can-wedding-decoration-be-completed-before-guests-arrive" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how wedding decoration can be completed before guests arrive</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can a Stage Rehearsal Improve the Event?</h2>
         <p>A short rehearsal or technical walkthrough can help identify issues before the actual programme begins. It does not need to involve every guest or performer. The purpose is to test the important technical and movement arrangements:</p>
@@ -1807,35 +2429,35 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple entry</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Couple entry</td>
                 <td className="p-3 border border-[#D4AF37]/20">Route and music cue</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Microphones</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Microphones</td>
                 <td className="p-3 border border-[#D4AF37]/20">Sound clarity</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Performance tracks</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Performance tracks</td>
                 <td className="p-3 border border-[#D4AF37]/20">Correct files and sequence</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage movement</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage movement</td>
                 <td className="p-3 border border-[#D4AF37]/20">Entry and exit paths</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Required stage visibility</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">LED screen</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">LED screen</td>
                 <td className="p-3 border border-[#D4AF37]/20">Correct content</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Host announcements</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Host announcements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Programme order</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography positions</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography positions</td>
                 <td className="p-3 border border-[#D4AF37]/20">Clear views of important moments</td>
               </tr>
             </tbody>
@@ -1856,37 +2478,37 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest arrival</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest arrival</td>
                 <td className="p-3 border border-[#D4AF37]/20">30 minutes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Welcome and background music</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Couple entry</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Couple entry</td>
                 <td className="p-3 border border-[#D4AF37]/20">10 minutes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Entry and stage welcome</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family moments</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Family moments</td>
                 <td className="p-3 border border-[#D4AF37]/20">15 minutes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Greetings and announcements</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Speeches</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Speeches</td>
                 <td className="p-3 border border-[#D4AF37]/20">15 minutes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family and guest messages</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Performances</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Performances</td>
                 <td className="p-3 border border-[#D4AF37]/20">30 minutes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Selected family performances</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Special moments</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Special moments</td>
                 <td className="p-3 border border-[#D4AF37]/20">10 minutes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Cake cutting or other activity</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography</td>
                 <td className="p-3 border border-[#D4AF37]/20">As required</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family and group pictures</td>
               </tr>
@@ -1934,31 +2556,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Finalising music at the last moment</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Finalising music at the last moment</td>
                 <td className="p-3 border border-[#D4AF37]/20">Collect approved tracks early</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">No clear programme order</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">No clear programme order</td>
                 <td className="p-3 border border-[#D4AF37]/20">Prepare a written sequence</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not testing microphones</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Not testing microphones</td>
                 <td className="p-3 border border-[#D4AF37]/20">Conduct an audio check</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Long gaps between performances</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Long gaps between performances</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keep the next participant ready</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Unclear stage responsibilities</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Unclear stage responsibilities</td>
                 <td className="p-3 border border-[#D4AF37]/20">Assign a coordinator</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring photography positions</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ignoring photography positions</td>
                 <td className="p-3 border border-[#D4AF37]/20">Discuss camera placement in advance</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Too many unplanned activities</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Too many unplanned activities</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keep the programme manageable</td>
               </tr>
             </tbody>
@@ -1967,48 +2589,48 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Does Professional Coordination Make a Difference?</h2>
         <p>A reception programme involves several people working together. The host, performers, family members, photographers, lighting operators and sound team all need to understand the same schedule.</p>
-        <p>A <strong className="text-white">Wedding management company</strong> can help bring these arrangements together through a shared programme plan, technical checks and clear communication. This allows the couple and family to enjoy the event instead of managing every stage instruction themselves. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Wedding management company</strong> can help bring these arrangements together through a shared programme plan, technical checks and clear communication. This allows the couple and family to enjoy the event instead of managing every stage instruction themselves. Explore our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
         <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> offers <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event-related arrangements</a> that include custom stage structures, ambient stage lighting and coordination of wedding celebration requirements. The exact programme and technical setup can be discussed according to the event design and family preferences.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. How early should a wedding stage programme be planned?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. How early should a wedding stage programme be planned?</h3>
             <p className="text-[#F5F5F0]/80">It is useful to prepare the programme once the couple and family have decided which activities they want to include.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Should the couple's entry music be tested before the reception?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Should the couple's entry music be tested before the reception?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Testing the final audio file and cue helps avoid interruptions during the entry.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. How many performances should be included?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. How many performances should be included?</h3>
             <p className="text-[#F5F5F0]/80">There is no fixed number. The programme should match the available time and avoid making guests wait too long.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. Is a stage rehearsal necessary?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Is a stage rehearsal necessary?</h3>
             <p className="text-[#F5F5F0]/80">A full rehearsal may not always be possible, but a technical walkthrough is useful for checking music, microphones, lighting and stage movement.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. Who should coordinate the host and technical team?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Who should coordinate the host and technical team?</h3>
             <p className="text-[#F5F5F0]/80">One assigned programme coordinator should communicate the sequence and important cues to the host and technical operators.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. Why is stage lighting important during speeches?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. Why is stage lighting important during speeches?</h3>
             <p className="text-[#F5F5F0]/80">Suitable lighting keeps the speaker visible and helps photographers capture the moment clearly.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. Should family performances have a fixed time limit?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Should family performances have a fixed time limit?</h3>
             <p className="text-[#F5F5F0]/80">Agreeing on approximate durations helps keep the programme within the planned schedule.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Can LED screens be included in a wedding stage programme?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Can LED screens be included in a wedding stage programme?</h3>
             <p className="text-[#F5F5F0]/80">Yes, when included in the event setup, they can display photographs, videos or other approved content.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>A well-planned wedding stage programme brings together the couple's entry, family performances, speeches, lighting, sound and special moments in an organised sequence. Each activity should have a clear place in the programme, with enough time for preparation and transitions.</p>
-        <p>With advance planning and communication, the stage can become a memorable part of the reception without creating unnecessary delays. A <strong className="text-white">Wedding management company</strong> can help coordinate the different teams and technical requirements so that the celebration follows the family's preferred programme.</p>
+        <p>With advance planning and communication, the stage can become a memorable part of the reception without creating unnecessary delays. A <strong className="text-[#D4AF37] font-semibold">Wedding management company</strong> can help coordinate the different teams and technical requirements so that the celebration follows the family's preferred programme.</p>
         <p>Planning a wedding reception? Connect with <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss stage structures, lighting and event arrangements for your celebration.</p>
       </article>
     ),
@@ -2053,45 +2675,45 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Muhurtha</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Muhurtha</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirmed ceremony time</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Priest coordination</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Priest coordination</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ritual sequence and requirements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mandapam</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Mandapam</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage structure and readiness</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Flowers</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Flowers</td>
                 <td className="p-3 border border-[#D4AF37]/20">Required floral arrangements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ritual materials</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ritual materials</td>
                 <td className="p-3 border border-[#D4AF37]/20">Items needed for the ceremony</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Bride and groom</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Bride and groom</td>
                 <td className="p-3 border border-[#D4AF37]/20">Preparation and arrival schedule</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography</td>
                 <td className="p-3 border border-[#D4AF37]/20">Important ceremony moments</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest seating</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest seating</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family and guest arrangements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Catering</td>
                 <td className="p-3 border border-[#D4AF37]/20">Breakfast or meal service timing</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p>A <strong className="text-white">South Indian wedding planner</strong> should use the family's confirmed ritual schedule rather than assuming that every wedding follows the same sequence. For a full breakdown of pooja materials, mandapam readiness, and priest coordination, read our guide on <a href="/blog/what-should-be-prepared-for-traditional-wedding-rituals-a-complete-planning-guide" className="text-[#D4AF37] no-underline hover:text-white transition-colors">what should be prepared for traditional wedding rituals</a>, and explore our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a> and <a href="/blog/top-south-indian-wedding-trends-muhurtha-stage-structures" className="text-[#D4AF37] no-underline hover:text-white transition-colors">top South Indian wedding trends for Muhurtha stage structures</a>.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">South Indian wedding planner</strong> should use the family's confirmed ritual schedule rather than assuming that every wedding follows the same sequence. For a full breakdown of pooja materials, mandapam readiness, and priest coordination, read our guide on <a href="/blog/what-should-be-prepared-for-traditional-wedding-rituals-a-complete-planning-guide" className="text-[#D4AF37] no-underline hover:text-white transition-colors">what should be prepared for traditional wedding rituals</a>, and explore our <a href="/blog/complete-wedding-planning-timeline-what-to-plan-before-your-big-day" className="text-[#D4AF37] no-underline hover:text-white transition-colors">complete wedding planning timeline</a> and <a href="/blog/top-south-indian-wedding-trends-muhurtha-stage-structures" className="text-[#D4AF37] no-underline hover:text-white transition-colors">top South Indian wedding trends for Muhurtha stage structures</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can the Wedding Day Schedule Be Prepared?</h2>
         <p>A wedding-day schedule should work backwards from the Muhurtha. This makes it easier to identify which arrangements must be completed first. The following is an illustrative schedule. Actual timings should be adjusted according to the priest's instructions and the family's requirements:</p>
@@ -2106,42 +2728,42 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue preparation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Venue preparation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Previous day</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage, flowers and basic setup</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Final inspection</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Final inspection</td>
                 <td className="p-3 border border-[#D4AF37]/20">Before guest arrival</td>
                 <td className="p-3 border border-[#D4AF37]/20">Check mandapam and seating</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest arrival</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest arrival</td>
                 <td className="p-3 border border-[#D4AF37]/20">Before ceremony</td>
                 <td className="p-3 border border-[#D4AF37]/20">Welcome and seating</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Family readiness</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Family readiness</td>
                 <td className="p-3 border border-[#D4AF37]/20">As advised by family</td>
                 <td className="p-3 border border-[#D4AF37]/20">Bride and groom preparation</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ritual preparation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ritual preparation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Before Muhurtha</td>
                 <td className="p-3 border border-[#D4AF37]/20">Priest and ritual materials</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Main ceremony</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Main ceremony</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirmed Muhurtha</td>
                 <td className="p-3 border border-[#D4AF37]/20">Wedding rituals</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Post-ceremony moments</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Post-ceremony moments</td>
                 <td className="p-3 border border-[#D4AF37]/20">After main rituals</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family photographs</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Meal service</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Meal service</td>
                 <td className="p-3 border border-[#D4AF37]/20">Based on event schedule</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest dining arrangements</td>
               </tr>
@@ -2153,10 +2775,10 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Should the Mandapam Be Prepared Before Muhurtha?</h2>
         <p>The mandapam is the central space for the traditional wedding ceremony. Its preparation should be completed well before the scheduled ritual time. Important points include:</p>
         <div className="space-y-3 text-[#F5F5F0]/80">
-          <p><strong className="text-white">1. Floral Arrangements:</strong> Fresh jasmine, marigolds and other suitable flowers can be used according to the family's preferred traditional style. Floral elements should complement the ceremony space without obstructing the ritual area. Discover traditional garland ideas in <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a>.</p>
-          <p><strong className="text-white">2. Traditional Entrance Styling:</strong> Banana saplings, floral arrangements and traditional decorative elements can help create a welcoming entrance for guests. Explore our guide on <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration with flowers and banana saplings</a>.</p>
-          <p><strong className="text-white">3. Seating and Movement:</strong> The mandapam should have enough space for the bride, groom, priest and participating family members. Movement around the ceremony area should remain comfortable—learn more in <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a>.</p>
-          <p><strong className="text-white">4. Lighting and Visibility:</strong> Lighting should provide clear visibility for the ceremony and photography. Important ritual areas should not be hidden by decorative structures.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">1. Floral Arrangements:</strong> Fresh jasmine, marigolds and other suitable flowers can be used according to the family's preferred traditional style. Floral elements should complement the ceremony space without obstructing the ritual area. Discover traditional garland ideas in <a href="/blog/fresh-floral-styling-for-muhurtha-sangeet-stages" className="text-[#D4AF37] no-underline hover:text-white transition-colors">fresh floral styling for Muhurtha and Sangeet stages</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">2. Traditional Entrance Styling:</strong> Banana saplings, floral arrangements and traditional decorative elements can help create a welcoming entrance for guests. Explore our guide on <a href="/blog/traditional-south-indian-wedding-entrance-decoration-with-flowers-and-banana-saplings" className="text-[#D4AF37] no-underline hover:text-white transition-colors">traditional South Indian wedding entrance decoration with flowers and banana saplings</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">3. Seating and Movement:</strong> The mandapam should have enough space for the bride, groom, priest and participating family members. Movement around the ceremony area should remain comfortable—learn more in <a href="/blog/beyond-the-wedding-stage-making-every-space-count-at-a-south-indian-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">making every space count at a South Indian wedding</a>.</p>
+          <p><strong className="text-[#D4AF37] font-semibold">4. Lighting and Visibility:</strong> Lighting should provide clear visibility for the ceremony and photography. Important ritual areas should not be hidden by decorative structures.</p>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can Family Responsibilities Be Divided?</h2>
@@ -2171,31 +2793,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Priest communication</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Priest communication</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family representative</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Bride and groom readiness</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Bride and groom readiness</td>
                 <td className="p-3 border border-[#D4AF37]/20">Respective family members</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest welcome</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest welcome</td>
                 <td className="p-3 border border-[#D4AF37]/20">Hospitality team</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ritual material readiness</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ritual material readiness</td>
                 <td className="p-3 border border-[#D4AF37]/20">Assigned family member</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage and flower inspection</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage and flower inspection</td>
                 <td className="p-3 border border-[#D4AF37]/20">Event team</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography coordination</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography coordination</td>
                 <td className="p-3 border border-[#D4AF37]/20">Photography representative</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering updates</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Catering updates</td>
                 <td className="p-3 border border-[#D4AF37]/20">Catering coordinator</td>
               </tr>
             </tbody>
@@ -2241,27 +2863,27 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Planning the schedule without the priest</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Planning the schedule without the priest</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm the ritual sequence first</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Completing decoration at the last moment</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Completing decoration at the last moment</td>
                 <td className="p-3 border border-[#D4AF37]/20">Set an earlier setup deadline</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not informing the photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Not informing the photography team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Share the ceremony schedule</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring guest arrival time</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ignoring guest arrival time</td>
                 <td className="p-3 border border-[#D4AF37]/20">Communicate arrival instructions</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Keeping all responsibilities with one person</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Keeping all responsibilities with one person</td>
                 <td className="p-3 border border-[#D4AF37]/20">Assign clear roles</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Scheduling meals without considering rituals</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Scheduling meals without considering rituals</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordinate catering with the family</td>
               </tr>
             </tbody>
@@ -2276,42 +2898,42 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. Why is Muhurtha timing important in a South Indian wedding?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. Why is Muhurtha timing important in a South Indian wedding?</h3>
             <p className="text-[#F5F5F0]/80">It is the selected auspicious time for the main wedding ceremony and often determines the schedule for other wedding arrangements.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Who should confirm the wedding ritual sequence?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Who should confirm the wedding ritual sequence?</h3>
             <p className="text-[#F5F5F0]/80">The family should confirm it with the priest performing the ceremony.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. When should mandapam decoration be completed?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. When should mandapam decoration be completed?</h3>
             <p className="text-[#F5F5F0]/80">It should ideally be completed and inspected before the scheduled guest arrival and ceremony preparations.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. Should guests arrive before the Muhurtha?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Should guests arrive before the Muhurtha?</h3>
             <p className="text-[#F5F5F0]/80">Families should communicate an arrival time that allows guests to settle before the main ceremony begins.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. Can photography be planned around traditional rituals?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Can photography be planned around traditional rituals?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Sharing the ritual sequence with the photography team helps them prepare for important moments.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. Why should family responsibilities be assigned in advance?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. Why should family responsibilities be assigned in advance?</h3>
             <p className="text-[#F5F5F0]/80">It reduces confusion and ensures that important arrangements have a clear point of contact.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. Does every South Indian wedding follow the same schedule?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Does every South Indian wedding follow the same schedule?</h3>
             <p className="text-[#F5F5F0]/80">No. Rituals and their sequence can vary according to family customs, regional traditions and the priest's guidance.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Can decoration and catering be planned around the ceremony?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Can decoration and catering be planned around the ceremony?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Both should be coordinated with the confirmed wedding schedule so that setup and meal service do not interfere with important rituals.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>A traditional South Indian wedding needs thoughtful preparation, especially when the entire celebration is planned around a specific Muhurtha. A clear schedule helps coordinate the mandapam, flowers, family responsibilities, photography, guest seating and catering.</p>
-        <p>When these arrangements are prepared in advance, the family can give more attention to the ceremony and its traditions. A <strong className="text-white">South Indian wedding planner</strong> can help organise the event details while keeping the family's customs and confirmed ritual timings at the centre of the plan.</p>
+        <p>When these arrangements are prepared in advance, the family can give more attention to the ceremony and its traditions. A <strong className="text-[#D4AF37] font-semibold">South Indian wedding planner</strong> can help organise the event details while keeping the family's customs and confirmed ritual timings at the centre of the plan.</p>
         <p>Planning a traditional wedding celebration? Visit <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or reach out via our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore arrangements for South Indian weddings and special ceremonies.</p>
       </article>
     ),
@@ -2357,35 +2979,35 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest name</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest name</td>
                 <td className="p-3 border border-[#D4AF37]/20">To identify the arriving guest</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Contact number</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Contact number</td>
                 <td className="p-3 border border-[#D4AF37]/20">For pickup communication</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Arrival date</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Arrival date</td>
                 <td className="p-3 border border-[#D4AF37]/20">To arrange the correct schedule</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Flight or train number</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Flight or train number</td>
                 <td className="p-3 border border-[#D4AF37]/20">To track arrival details</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Arrival time</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Arrival time</td>
                 <td className="p-3 border border-[#D4AF37]/20">To assign pickup slots</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Number of passengers</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Number of passengers</td>
                 <td className="p-3 border border-[#D4AF37]/20">To select vehicle capacity</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Luggage details</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Luggage details</td>
                 <td className="p-3 border border-[#D4AF37]/20">To consider boot space</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Hotel or destination</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Hotel or destination</td>
                 <td className="p-3 border border-[#D4AF37]/20">To plan the drop-off route</td>
               </tr>
             </tbody>
@@ -2422,22 +3044,22 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Vehicle A</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Vehicle A</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family members arriving together</td>
                 <td className="p-3 border border-[#D4AF37]/20">Direct hotel transfer</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Vehicle B</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Vehicle B</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guests with similar flight timings</td>
                 <td className="p-3 border border-[#D4AF37]/20">Shared airport pickup</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Vehicle C</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Vehicle C</td>
                 <td className="p-3 border border-[#D4AF37]/20">Railway station arrivals</td>
                 <td className="p-3 border border-[#D4AF37]/20">Group transfer</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Vehicle D</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Vehicle D</td>
                 <td className="p-3 border border-[#D4AF37]/20">Elderly family members</td>
                 <td className="p-3 border border-[#D4AF37]/20">Comfortable individual arrangement</td>
               </tr>
@@ -2458,31 +3080,31 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Before travel</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Before travel</td>
                 <td className="p-3 border border-[#D4AF37]/20">Collect guest arrival details</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">2–3 days before</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">2–3 days before</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm vehicle availability</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Previous evening</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Previous evening</td>
                 <td className="p-3 border border-[#D4AF37]/20">Share driver and pickup details</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Arrival day</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Arrival day</td>
                 <td className="p-3 border border-[#D4AF37]/20">Monitor flight and train updates</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">After pickup</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">After pickup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm hotel or venue drop-off</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Before each function</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Before each function</td>
                 <td className="p-3 border border-[#D4AF37]/20">Arrange hotel-to-venue transfers</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">After the function</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">After the function</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordinate return journeys</td>
               </tr>
             </tbody>
@@ -2500,7 +3122,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <li>Hotel or venue address.</li>
           <li>Contact number of the transportation coordinator.</li>
         </ul>
-        <p>A <strong className="text-white">Wedding event planner</strong> can help maintain communication between the family, drivers and guests so that everyone receives the correct information.</p>
+        <p>A <strong className="text-[#D4AF37] font-semibold">Wedding event planner</strong> can help maintain communication between the family, drivers and guests so that everyone receives the correct information.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Special Arrangements Should Be Considered?</h2>
         <p>Not every guest has the same travel requirements. A thoughtful transportation plan should consider:</p>
@@ -2525,27 +3147,27 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Collecting arrival details too late</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Collecting arrival details too late</td>
                 <td className="p-3 border border-[#D4AF37]/20">Request details early</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Assigning vehicles without checking luggage</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Assigning vehicles without checking luggage</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm passenger and luggage count</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Not sharing driver details</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Not sharing driver details</td>
                 <td className="p-3 border border-[#D4AF37]/20">Send details before pickup</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ignoring traffic conditions</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ignoring traffic conditions</td>
                 <td className="p-3 border border-[#D4AF37]/20">Add practical travel buffers</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">No backup contact</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">No backup contact</td>
                 <td className="p-3 border border-[#D4AF37]/20">Assign a coordinator</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Forgetting return transfers</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Forgetting return transfers</td>
                 <td className="p-3 border border-[#D4AF37]/20">Plan both arrival and departure journeys</td>
               </tr>
             </tbody>
@@ -2554,48 +3176,48 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Does Professional Coordination Help?</h2>
         <p>Transportation is connected with accommodation, venue schedules and the timing of wedding functions. When these arrangements are handled separately without communication, guests may experience unnecessary waiting.</p>
-        <p>A professional <strong className="text-white">Wedding event planner</strong> can help families organise the transportation schedule alongside hotel arrangements and function timings. This allows the team to keep track of guest arrivals, vehicle assignments and changes during the celebration. Discover how pre-wedding and main-day events stay connected in our guides on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a> and <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>A professional <strong className="text-[#D4AF37] font-semibold">Wedding event planner</strong> can help families organise the transportation schedule alongside hotel arrangements and function timings. This allows the team to keep track of guest arrivals, vehicle assignments and changes during the celebration. Discover how pre-wedding and main-day events stay connected in our guides on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a> and <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
         <p>At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>, guest accommodation and airport or railway transfers are part of our <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planning services</a> that families can discuss while preparing their celebration.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. When should wedding guest transportation be planned?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. When should wedding guest transportation be planned?</h3>
             <p className="text-[#F5F5F0]/80">It is better to begin planning once the guest list and expected arrival details become available.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Should airport and railway pickups be arranged separately?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Should airport and railway pickups be arranged separately?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Their arrival processes and waiting requirements differ, so separate schedules are easier to manage.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. How can families reduce transportation costs?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. How can families reduce transportation costs?</h3>
             <p className="text-[#F5F5F0]/80">Guests with similar arrival times and destinations can be grouped where practical, provided the vehicle has sufficient seating and luggage capacity.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. Should driver details be shared with guests?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. Should driver details be shared with guests?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Sharing the driver's name, phone number and vehicle details helps guests identify their pickup.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. How should flight delays be handled?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. How should flight delays be handled?</h3>
             <p className="text-[#F5F5F0]/80">The coordinator should monitor updated arrival information and communicate changes to the assigned driver.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. Is one vehicle enough for all wedding guests?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. Is one vehicle enough for all wedding guests?</h3>
             <p className="text-[#F5F5F0]/80">That depends on the guest count, arrival timings, destinations and vehicle capacity. A suitable allocation should be prepared in advance.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. Should return transportation also be planned?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Should return transportation also be planned?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Return journeys after wedding functions should be included in the transportation schedule.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Can transportation be coordinated with hotel arrangements?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Can transportation be coordinated with hotel arrangements?</h3>
             <p className="text-[#F5F5F0]/80">Yes. Hotel locations and guest arrival details should be considered together when preparing vehicle routes.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>Guest transportation is more than arranging vehicles. It involves collecting accurate travel details, preparing pickup schedules, assigning suitable vehicles and keeping guests informed. When these arrangements are planned properly, guests can reach their accommodation and wedding functions with greater ease.</p>
-        <p>With organised planning and clear communication, families can make the travel experience more comfortable and focus on enjoying their celebrations. A <strong className="text-white">Wedding event planner</strong> can help bring these different arrangements together as part of a well-coordinated wedding experience.</p>
+        <p>With organised planning and clear communication, families can make the travel experience more comfortable and focus on enjoying their celebrations. A <strong className="text-[#D4AF37] font-semibold">Wedding event planner</strong> can help bring these different arrangements together as part of a well-coordinated wedding experience.</p>
         <p>Plan your wedding celebrations with <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a>. Explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, read <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to explore wedding planning and event management services.</p>
       </article>
     ),
@@ -2614,7 +3236,7 @@ export const BLOG_POSTS: BlogPost[] = [
       <article className="space-y-4">
         <p>Planning a wedding involves several professionals working towards the same celebration. From venue management and catering to photography, floral arrangements, stage installation and transportation, every team has a different responsibility. However, their work often depends on one another.</p>
         <p>For example, the photography team may need the stage setup completed before the couple's portraits, while the catering team needs sufficient time to prepare the dining area before guests arrive. If these activities are not coordinated properly, even small delays can affect the overall event schedule.</p>
-        <p>This is why <strong className="text-white">Wedding event management in Bangalore</strong> involves more than selecting individual service providers. It also requires planning how different teams will communicate, complete their responsibilities and work together throughout the celebration. Explore our approach to <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru for stress-free family celebrations</a>.</p>
+        <p>This is why <strong className="text-[#D4AF37] font-semibold">Wedding event management in Bangalore</strong> involves more than selecting individual service providers. It also requires planning how different teams will communicate, complete their responsibilities and work together throughout the celebration. Explore our approach to <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru for stress-free family celebrations</a>.</p>
         <p>A structured coordination process helps families manage the arrangements without having to personally follow up with every vendor during the wedding.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Is Vendor Coordination Important for a Wedding?</h2>
@@ -2644,42 +3266,42 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue management</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Venue management</td>
                 <td className="p-3 border border-[#D4AF37]/20">Hall access and venue facilities</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm access time and venue rules</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Decor team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Decor team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage, floral and entrance arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Finalize design and installation schedule</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Catering team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Catering team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Food preparation and guest service</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm menu, guest count and meal timing</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Wedding photography and videography</td>
                 <td className="p-3 border border-[#D4AF37]/20">Share ceremony schedule and important moments</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Lighting team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage and ambient lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordinate with stage installation</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sound team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Sound team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Microphones, speakers and audio</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm equipment and sound checks</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Transport team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Transport team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest pickup and drop arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Confirm vehicle schedules and contact details</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Hospitality team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Hospitality team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest assistance and directions</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordinate arrival information and guest requirements</td>
               </tr>
@@ -2717,32 +3339,32 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Venue access</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Venue access</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue coordinator</td>
                 <td className="p-3 border border-[#D4AF37]/20">Entry and setup timings</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage installation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage installation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Decor team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Approved design and dimensions</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting setup</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Lighting setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Lighting team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Equipment and testing</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Dining preparation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Dining preparation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Catering team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Menu and serving arrangements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest arrival</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest arrival</td>
                 <td className="p-3 border border-[#D4AF37]/20">Hospitality team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Welcome and guidance plan</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography schedule</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography schedule</td>
                 <td className="p-3 border border-[#D4AF37]/20">Photography team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ceremony and family photo timings</td>
               </tr>
@@ -2767,37 +3389,37 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Initial preparation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Initial preparation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue access and space inspection</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue and event coordinators</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Structural setup</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Structural setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage and major decorative installations</td>
                 <td className="p-3 border border-[#D4AF37]/20">Decor team</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Technical setup</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Technical setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Lighting, sound and equipment installation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Lighting and sound teams</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Final styling</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Final styling</td>
                 <td className="p-3 border border-[#D4AF37]/20">Flowers and decorative finishing</td>
                 <td className="p-3 border border-[#D4AF37]/20">Decor team</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Service preparation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Service preparation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Dining and hospitality arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Catering and hospitality teams</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Final checks</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Final checks</td>
                 <td className="p-3 border border-[#D4AF37]/20">Equipment testing and venue inspection</td>
                 <td className="p-3 border border-[#D4AF37]/20">Relevant teams</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Event begins</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Event begins</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest arrival and event coordination</td>
                 <td className="p-3 border border-[#D4AF37]/20">Event and hospitality teams</td>
               </tr>
@@ -2819,32 +3441,32 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Engagement</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Engagement</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage, floral styling and ring presentation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family schedule and photography</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mehendi</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Mehendi</td>
                 <td className="p-3 border border-[#D4AF37]/20">Decorative seating and floral elements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest comfort and function space</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Haldi</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Haldi</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ceremony area and floral setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ritual requirements and guest movement</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sangeet</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Sangeet</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage, sound and lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Performance sequence and technical testing</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Muhurtha</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Muhurtha</td>
                 <td className="p-3 border border-[#D4AF37]/20">Traditional ceremony setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ritual schedule and priest coordination</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Reception</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage structures, lighting and guest arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage access, photography and programme flow</td>
               </tr>
@@ -2856,20 +3478,20 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Happens When a Vendor Is Delayed?</h2>
         <p>Even with advance planning, unexpected delays can happen. A material delivery may take longer than expected, a technical issue may occur or a venue access time may change. For a complete priority framework and weather/equipment contingencies, read our guide on <a href="/blog/what-happens-when-wedding-plans-change-at-the-last-minute-a-practical-guide-to-managing-unexpected-situations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">managing unexpected wedding-day situations and last-minute changes</a>. The important thing is to have a communication and response process:</p>
         <ul className="list-disc pl-5 space-y-2 text-[#F5F5F0]/80">
-          <li><strong className="text-white">1. Identify the Issue Early:</strong> The responsible coordinator should inform the event team as soon as a delay becomes known. Waiting until the event is about to begin can make the problem harder to manage.</li>
-          <li><strong className="text-white">2. Understand Which Activities Are Affected:</strong> Not every delay affects the entire event. For example, a delay in an additional photo backdrop may not affect the ceremony, but a delay in the main stage installation could affect several other activities. Identify the tasks that depend on the delayed work.</li>
-          <li><strong className="text-white">3. Communicate With the Relevant Teams:</strong> Inform only the teams that need to adjust their schedules. If the stage installation is delayed, the lighting and photography teams may need updated information.</li>
-          <li><strong className="text-white">4. Prioritize Essential Arrangements:</strong> Focus first on the requirements necessary for the ceremony and guest safety. Additional decorative or optional activities can be reviewed separately if time becomes limited.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">1. Identify the Issue Early:</strong> The responsible coordinator should inform the event team as soon as a delay becomes known. Waiting until the event is about to begin can make the problem harder to manage.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">2. Understand Which Activities Are Affected:</strong> Not every delay affects the entire event. For example, a delay in an additional photo backdrop may not affect the ceremony, but a delay in the main stage installation could affect several other activities. Identify the tasks that depend on the delayed work.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">3. Communicate With the Relevant Teams:</strong> Inform only the teams that need to adjust their schedules. If the stage installation is delayed, the lighting and photography teams may need updated information.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">4. Prioritize Essential Arrangements:</strong> Focus first on the requirements necessary for the ceremony and guest safety. Additional decorative or optional activities can be reviewed separately if time becomes limited.</li>
         </ul>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can Communication Between Wedding Vendors Be Improved?</h2>
         <p>Good communication is one of the most important parts of event coordination. When every vendor receives different information, confusion can develop. A shared communication process helps keep the teams aligned. Consider these practices:</p>
         <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
-          <li><strong className="text-white">Use one main coordination contact:</strong> Each vendor should know whom to contact for schedule updates and event-related decisions.</li>
-          <li><strong className="text-white">Share confirmed information:</strong> Avoid forwarding incomplete timings or unapproved design changes.</li>
-          <li><strong className="text-white">Maintain a contact sheet:</strong> Keep the names and phone numbers of the responsible coordinators in one place.</li>
-          <li><strong className="text-white">Schedule confirmation calls:</strong> Important arrangements should be reviewed before the wedding day.</li>
-          <li><strong className="text-white">Record changes:</strong> If the venue, function timing or setup requirement changes, communicate the updated information to the affected teams.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Use one main coordination contact:</strong> Each vendor should know whom to contact for schedule updates and event-related decisions.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Share confirmed information:</strong> Avoid forwarding incomplete timings or unapproved design changes.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Maintain a contact sheet:</strong> Keep the names and phone numbers of the responsible coordinators in one place.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Schedule confirmation calls:</strong> Important arrangements should be reviewed before the wedding day.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Record changes:</strong> If the venue, function timing or setup requirement changes, communicate the updated information to the affected teams.</li>
         </ul>
         <p>A simple shared document can contain the latest event schedule, team responsibilities and important contact details. For stage-side execution, read <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">behind a smooth wedding reception: coordinating stage moments, lighting and event teams</a>.</p>
 
@@ -2885,39 +3507,39 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage</td>
                 <td className="p-3 border border-[#D4AF37]/20">Structure, seating and decorative finishing</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Required lights tested and positioned</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sound</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Sound</td>
                 <td className="p-3 border border-[#D4AF37]/20">Microphones and speakers checked</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ceremony area</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ceremony area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Required arrangements and clear access</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Dining area</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Dining area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Tables, serving arrangements and cleanliness</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest entrance</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest entrance</td>
                 <td className="p-3 border border-[#D4AF37]/20">Signage and entry pathways</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography</td>
                 <td className="p-3 border border-[#D4AF37]/20">Important areas accessible</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Safety</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Safety</td>
                 <td className="p-3 border border-[#D4AF37]/20">Exits and movement pathways unobstructed</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Hospitality</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Hospitality</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest information and assistance ready</td>
               </tr>
             </tbody>
@@ -2926,7 +3548,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>The final review should happen before guests enter the venue, with enough time to address any issues that are identified. Confirm seating sightlines as well using our <a href="/blog/how-can-you-plan-a-comfortable-wedding-reception-seating-arrangement" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding reception seating arrangement guide</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Does Professional Wedding Event Management Bring Everything Together?</h2>
-        <p>When several vendors are involved, families may find it difficult to follow every activity while also participating in their own celebrations. Professional <strong className="text-white">Wedding event management in Bangalore</strong> helps connect the different responsibilities into one coordinated plan. The work may involve:</p>
+        <p>When several vendors are involved, families may find it difficult to follow every activity while also participating in their own celebrations. Professional <strong className="text-[#D4AF37] font-semibold">Wedding event management in Bangalore</strong> helps connect the different responsibilities into one coordinated plan. The work may involve:</p>
         <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
           <li>Understanding the family's event requirements.</li>
           <li>Coordinating venue and service arrangements.</li>
@@ -2958,50 +3580,50 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions About Wedding Vendor Coordination</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. What is wedding vendor coordination?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. What is wedding vendor coordination?</h3>
             <p className="text-[#F5F5F0]/80">Wedding vendor coordination involves managing communication, responsibilities and schedules between the different service providers working at a wedding.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Why should all wedding vendors receive the event schedule?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Why should all wedding vendors receive the event schedule?</h3>
             <p className="text-[#F5F5F0]/80">A shared schedule helps every team understand when its work needs to be completed and how its activities connect with other arrangements.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. Who should communicate with the different vendors?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. Who should communicate with the different vendors?</h3>
             <p className="text-[#F5F5F0]/80">A designated event coordinator or responsible planning representative should act as the main communication contact. This helps avoid conflicting instructions.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. When should the wedding setup schedule be finalized?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. When should the wedding setup schedule be finalized?</h3>
             <p className="text-[#F5F5F0]/80">It should be prepared after the major services, venue requirements and function timings are understood. The schedule can then be confirmed with the vendors before the event.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. How can families manage multiple wedding functions?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. How can families manage multiple wedding functions?</h3>
             <p className="text-[#F5F5F0]/80">Prepare a separate requirement list and schedule for every function. Identify which arrangements can be reused and which require fresh installation.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. What should be done if a wedding vendor is delayed?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. What should be done if a wedding vendor is delayed?</h3>
             <p className="text-[#F5F5F0]/80">Inform the event coordinator immediately, identify which activities are affected and communicate necessary adjustments to the relevant teams.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. Why is a final venue inspection important?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Why is a final venue inspection important?</h3>
             <p className="text-[#F5F5F0]/80">It helps confirm that stage arrangements, lighting, sound, dining, guest pathways and other essential requirements are ready before guests arrive.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Can the same event team coordinate multiple wedding services?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Can the same event team coordinate multiple wedding services?</h3>
             <p className="text-[#F5F5F0]/80">Yes, where the selected service provider offers those services. The responsibilities and scope should be confirmed before finalizing the arrangements.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">9. What information should be included in a vendor contact sheet?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">9. What information should be included in a vendor contact sheet?</h3>
             <p className="text-[#F5F5F0]/80">Include the vendor or company name, responsible person's name, phone number, assigned responsibility and relevant event timing.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">10. How does professional wedding event management help families?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">10. How does professional wedding event management help families?</h3>
             <p className="text-[#F5F5F0]/80">It provides a structured approach to planning and coordinating different services, allowing families to focus more on the celebration instead of following every operational detail themselves.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>A successful wedding requires more than individual services working well on their own. The venue, decor, catering, photography, technical arrangements and hospitality teams must work according to a common plan. With clear responsibilities, shared schedules and timely communication, families can reduce confusion and make the celebration easier to manage.</p>
-        <p>Professional <strong className="text-white">Wedding event management in Bangalore</strong> brings these different arrangements together through advance planning and coordination. At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event Management</a>, the aim is to help families organize their wedding requirements while keeping the traditional and personal details of the celebration in focus.</p>
+        <p>Professional <strong className="text-[#D4AF37] font-semibold">Wedding event management in Bangalore</strong> brings these different arrangements together through advance planning and coordination. At <a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event Management</a>, the aim is to help families organize their wedding requirements while keeping the traditional and personal details of the celebration in focus.</p>
         <p>Planning multiple wedding functions in Bengaluru? Explore our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, discover <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your requirements and event arrangements.</p>
       </article>
     ),
@@ -3021,7 +3643,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>Wedding decor is one of the most visible parts of a celebration. From the entrance and ceremony area to the reception stage, every decorative element contributes to the atmosphere of the event.</p>
         <p>However, creating a beautiful setup requires more than selecting attractive reference pictures. Families need to discuss their preferences, venue limitations, function requirements and practical arrangements before the design is finalized.</p>
         <p>For example, a floral stage that looks beautiful in a reference photograph may not suit a smaller venue. Similarly, a lighting arrangement planned without considering the stage structure may not produce the expected result.</p>
-        <p>A clear discussion with experienced <strong className="text-white">Wedding decorators in Bangalore</strong>—alongside your <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planner in Bangalore</a>—can help turn initial ideas into a realistic decor plan that suits the celebration.</p>
+        <p>A clear discussion with experienced <strong className="text-[#D4AF37] font-semibold">Wedding decorators in Bangalore</strong>—alongside your <a href="/blog/how-can-the-right-wedding-planner-in-bangalore-make-your-celebration-easier" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding planner in Bangalore</a>—can help turn initial ideas into a realistic decor plan that suits the celebration.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Why Should Wedding Decor Be Planned Before the Event?</h2>
         <p>Decor planning involves several connected decisions. The stage design may influence the lighting arrangement, while the floral selection may depend on the venue's layout and setup schedule.</p>
@@ -3053,32 +3675,32 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Engagement</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Engagement</td>
                 <td className="p-3 border border-[#D4AF37]/20">Styled stage and floral details</td>
                 <td className="p-3 border border-[#D4AF37]/20">Space for ring exchange and photographs</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mehendi</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Mehendi</td>
                 <td className="p-3 border border-[#D4AF37]/20">Colourful floral arrangements and relaxed seating</td>
                 <td className="p-3 border border-[#D4AF37]/20">Comfortable guest interaction</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Haldi</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Haldi</td>
                 <td className="p-3 border border-[#D4AF37]/20">Bright and cheerful floral styling</td>
                 <td className="p-3 border border-[#D4AF37]/20">Suitable space for the ceremony</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Sangeet</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Sangeet</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage styling and coordinated lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Space for performances</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Muhurtha</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Muhurtha</td>
                 <td className="p-3 border border-[#D4AF37]/20">Traditional flowers and ceremonial elements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Clear space for rituals</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Reception</td>
                 <td className="p-3 border border-[#D4AF37]/20">Prominent stage structures and ambient lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest visibility and photography</td>
               </tr>
@@ -3113,27 +3735,27 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">High</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">High</td>
                 <td className="p-3 border border-[#D4AF37]/20">Main stage</td>
                 <td className="p-3 border border-[#D4AF37]/20">Detailed floral or structural design</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">High</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">High</td>
                 <td className="p-3 border border-[#D4AF37]/20">Ceremony area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Traditional and functional setup</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Medium</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Medium</td>
                 <td className="p-3 border border-[#D4AF37]/20">Entrance</td>
                 <td className="p-3 border border-[#D4AF37]/20">Welcome styling and floral details</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Medium</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Medium</td>
                 <td className="p-3 border border-[#D4AF37]/20">Guest seating</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordinated decorative elements</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Optional</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Optional</td>
                 <td className="p-3 border border-[#D4AF37]/20">Additional photo area</td>
                 <td className="p-3 border border-[#D4AF37]/20">A separate background for photographs</td>
               </tr>
@@ -3155,37 +3777,37 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ceiling height</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ceiling height</td>
                 <td className="p-3 border border-[#D4AF37]/20">Whether planned structures can fit safely</td>
                 <td className="p-3 border border-[#D4AF37]/20">Prevents unsuitable installations</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage dimensions</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage dimensions</td>
                 <td className="p-3 border border-[#D4AF37]/20">Available width, depth and height</td>
                 <td className="p-3 border border-[#D4AF37]/20">Helps finalize stage design</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Entrance area</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Entrance area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Space for welcome and floral arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keeps guest entry accessible</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Existing interiors</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Existing interiors</td>
                 <td className="p-3 border border-[#D4AF37]/20">Colours and architectural features</td>
                 <td className="p-3 border border-[#D4AF37]/20">Helps coordinate the visual theme</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Electrical points</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Electrical points</td>
                 <td className="p-3 border border-[#D4AF37]/20">Requirements for decorative lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Supports proper lighting placement</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest movement</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest movement</td>
                 <td className="p-3 border border-[#D4AF37]/20">Clear pathways around the setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Avoids congestion</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Setup access</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Setup access</td>
                 <td className="p-3 border border-[#D4AF37]/20">Time and space available for installation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Helps plan execution</td>
               </tr>
@@ -3236,32 +3858,32 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Ceremony area</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Ceremony area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Suitable illumination for rituals</td>
                 <td className="p-3 border border-[#D4AF37]/20">Supports visibility during ceremonies</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Reception stage</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Reception stage</td>
                 <td className="p-3 border border-[#D4AF37]/20">Balanced lighting for the main backdrop</td>
                 <td className="p-3 border border-[#D4AF37]/20">Highlights the stage</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Entrance</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Entrance</td>
                 <td className="p-3 border border-[#D4AF37]/20">Lighting that helps guests identify the entry</td>
                 <td className="p-3 border border-[#D4AF37]/20">Creates a welcoming arrival</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Floral installations</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Floral installations</td>
                 <td className="p-3 border border-[#D4AF37]/20">Lighting that complements decorative details</td>
                 <td className="p-3 border border-[#D4AF37]/20">Shows floral textures and colours</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Guest seating</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Guest seating</td>
                 <td className="p-3 border border-[#D4AF37]/20">Comfortable visibility without excessive brightness</td>
                 <td className="p-3 border border-[#D4AF37]/20">Supports guest comfort</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography areas</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography areas</td>
                 <td className="p-3 border border-[#D4AF37]/20">Coordination with the photography team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Helps capture important moments</td>
               </tr>
@@ -3273,12 +3895,12 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Can Families Plan Decor for Multiple Wedding Functions?</h2>
         <p>When several functions are planned, each celebration may have a different purpose and atmosphere. Instead of repeating exactly the same setup everywhere, consider giving each function its own identity while maintaining some visual consistency:</p>
         <ul className="list-disc pl-5 space-y-1 text-[#F5F5F0]/80">
-          <li><strong className="text-white">Engagement:</strong> A welcoming stage and ring presentation area.</li>
-          <li><strong className="text-white">Mehendi:</strong> Colourful decorative details and relaxed seating (see our guide on <a href="/blog/how-to-plan-a-beautiful-mehendi-function-with-traditional-south-indian-decor" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a beautiful Mehendi function with traditional South Indian decor</a>).</li>
-          <li><strong className="text-white">Haldi:</strong> A bright floral environment suitable for the ceremony.</li>
-          <li><strong className="text-white">Sangeet:</strong> Performance-friendly stage styling and lighting.</li>
-          <li><strong className="text-white">Muhurtha:</strong> Traditional floral and ceremonial arrangements.</li>
-          <li><strong className="text-white">Reception:</strong> A coordinated stage, backdrop and ambient lighting design.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Engagement:</strong> A welcoming stage and ring presentation area.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Mehendi:</strong> Colourful decorative details and relaxed seating (see our guide on <a href="/blog/how-to-plan-a-beautiful-mehendi-function-with-traditional-south-indian-decor" className="text-[#D4AF37] no-underline hover:text-white transition-colors">how to plan a beautiful Mehendi function with traditional South Indian decor</a>).</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Haldi:</strong> A bright floral environment suitable for the ceremony.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Sangeet:</strong> Performance-friendly stage styling and lighting.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Muhurtha:</strong> Traditional floral and ceremonial arrangements.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Reception:</strong> A coordinated stage, backdrop and ambient lighting design.</li>
         </ul>
         <p>Discuss which decorative elements can be reused and which require a separate setup. Explore ideas for styling distinct pre-wedding themes in our feature on <a href="/blog/one-wedding-different-celebrations-giving-engagement-mehendi-and-sangeet-their-own-identity" className="text-[#D4AF37] no-underline hover:text-white transition-colors">giving Engagement, Mehendi and Sangeet their own identity</a>.</p>
 
@@ -3295,32 +3917,32 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Planning</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Planning</td>
                 <td className="p-3 border border-[#D4AF37]/20">Finalize design concept</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family approval and venue suitability</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Preparation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Preparation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Arrange materials and flowers</td>
                 <td className="p-3 border border-[#D4AF37]/20">Availability and quantities</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Installation</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Installation</td>
                 <td className="p-3 border border-[#D4AF37]/20">Set up structures and backdrops</td>
                 <td className="p-3 border border-[#D4AF37]/20">Venue access and installation time</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Styling</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Styling</td>
                 <td className="p-3 border border-[#D4AF37]/20">Add flowers and decorative details</td>
                 <td className="p-3 border border-[#D4AF37]/20">Final design consistency</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Lighting</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Install and test lighting</td>
                 <td className="p-3 border border-[#D4AF37]/20">Electrical access and stage visibility</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Final review</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Final review</td>
                 <td className="p-3 border border-[#D4AF37]/20">Inspect completed setup</td>
                 <td className="p-3 border border-[#D4AF37]/20">Safety, appearance and event readiness</td>
               </tr>
@@ -3333,7 +3955,7 @@ export const BLOG_POSTS: BlogPost[] = [
         <p>Before confirming the design, families should have a clear understanding of what will be delivered:</p>
         <div className="space-y-4 text-[#F5F5F0]/80">
           <div>
-            <h3 className="text-lg font-serif text-white mb-1">About the Design</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium mb-1">About the Design</h3>
             <ul className="list-disc pl-5 space-y-1">
               <li>Does the design match the agreed theme?</li>
               <li>Are the stage and entrance layouts finalized?</li>
@@ -3342,7 +3964,7 @@ export const BLOG_POSTS: BlogPost[] = [
             </ul>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white mb-1">About Materials</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium mb-1">About Materials</h3>
             <ul className="list-disc pl-5 space-y-1">
               <li>Which flowers and materials will be used?</li>
               <li>Are alternatives available if specific materials are unavailable?</li>
@@ -3350,7 +3972,7 @@ export const BLOG_POSTS: BlogPost[] = [
             </ul>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white mb-1">About Execution</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium mb-1">About Execution</h3>
             <ul className="list-disc pl-5 space-y-1">
               <li>When will the setup begin?</li>
               <li>How much time is required for installation?</li>
@@ -3359,7 +3981,7 @@ export const BLOG_POSTS: BlogPost[] = [
             </ul>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white mb-1">About Coordination</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium mb-1">About Coordination</h3>
             <ul className="list-disc pl-5 space-y-1">
               <li>Who will coordinate with venue management?</li>
               <li>How will lighting and stage requirements be handled?</li>
@@ -3372,13 +3994,13 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Common Wedding Decor Planning Mistakes Should You Avoid?</h2>
         <p>Even a well-designed concept can create problems if practical details are ignored:</p>
         <ul className="list-disc pl-5 space-y-2 text-[#F5F5F0]/80">
-          <li><strong className="text-white">Choosing a design without checking the venue:</strong> Always review the actual venue dimensions and restrictions before approving large structures.</li>
-          <li><strong className="text-white">Mixing too many design styles:</strong> Using unrelated colours, materials and decorative concepts can make the overall setup look inconsistent.</li>
-          <li><strong className="text-white">Ignoring lighting requirements:</strong> A decorative structure may look different under actual venue lighting. Discuss the lighting plan before final approval.</li>
-          <li><strong className="text-white">Not confirming the floral selection:</strong> Confirm the preferred flowers and discuss alternatives in advance.</li>
-          <li><strong className="text-white">Forgetting guest movement:</strong> Decorative structures should not block entrances, exits, seating areas or important pathways.</li>
-          <li><strong className="text-white">Making frequent last-minute changes:</strong> Major design changes close to the event can affect materials, installation and coordination. Finalize important decisions early.</li>
-          <li><strong className="text-white">Not discussing setup responsibilities:</strong> Confirm who is responsible for each installation activity and who will approve the completed arrangement.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Choosing a design without checking the venue:</strong> Always review the actual venue dimensions and restrictions before approving large structures.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Mixing too many design styles:</strong> Using unrelated colours, materials and decorative concepts can make the overall setup look inconsistent.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Ignoring lighting requirements:</strong> A decorative structure may look different under actual venue lighting. Discuss the lighting plan before final approval.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Not confirming the floral selection:</strong> Confirm the preferred flowers and discuss alternatives in advance.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Forgetting guest movement:</strong> Decorative structures should not block entrances, exits, seating areas or important pathways.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Making frequent last-minute changes:</strong> Major design changes close to the event can affect materials, installation and coordination. Finalize important decisions early.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Not discussing setup responsibilities:</strong> Confirm who is responsible for each installation activity and who will approve the completed arrangement.</li>
         </ul>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">How Do Professional Decor Teams Turn Ideas Into a Complete Setup?</h2>
@@ -3392,7 +4014,7 @@ export const BLOG_POSTS: BlogPost[] = [
           <li>Coordinating the setup schedule.</li>
           <li>Reviewing the completed arrangement before the event begins.</li>
         </ol>
-        <p>Experienced <strong className="text-white">Wedding decorators in Bangalore</strong> can help families evaluate their ideas against the practical requirements of the venue and celebration. Explore our <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding decor and event services</a> and read about our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
+        <p>Experienced <strong className="text-[#D4AF37] font-semibold">Wedding decorators in Bangalore</strong> can help families evaluate their ideas against the practical requirements of the venue and celebration. Explore our <a href="/#services" className="text-[#D4AF37] no-underline hover:text-white transition-colors">wedding decor and event services</a> and read about our <a href="/blog/end-to-end-wedding-management-in-bengaluru-stress-free-family-celebrations" className="text-[#D4AF37] no-underline hover:text-white transition-colors">end-to-end wedding management in Bengaluru</a>.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Wedding Decor Finalization Checklist</h2>
         <p>Before approving the complete design, review these points with the event team:</p>
@@ -3413,50 +4035,50 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions About Wedding Decor Planning</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. When should wedding decor planning begin?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. When should wedding decor planning begin?</h3>
             <p className="text-[#F5F5F0]/80">It is helpful to begin once the wedding venue and major function requirements are known. This gives the family and design team time to discuss the concept and confirm practical details.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. How do you choose a wedding decor theme?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. How do you choose a wedding decor theme?</h3>
             <p className="text-[#F5F5F0]/80">Start with the type of celebration, family preferences and venue appearance. Select a consistent visual direction before choosing individual decorative elements.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. Should every wedding function have the same decor?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. Should every wedding function have the same decor?</h3>
             <p className="text-[#F5F5F0]/80">Not necessarily. Each function can have its own style while retaining a few common colours or design elements to create visual consistency.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. How important is the venue visit before finalizing decor?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. How important is the venue visit before finalizing decor?</h3>
             <p className="text-[#F5F5F0]/80">A venue visit helps confirm measurements, structural limitations, electrical access and guest movement. It reduces the risk of approving a design that cannot be installed as planned.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. Which flowers are commonly used in traditional South Indian wedding decor?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Which flowers are commonly used in traditional South Indian wedding decor?</h3>
             <p className="text-[#F5F5F0]/80">Jasmine and marigolds are familiar choices for traditional arrangements. Other flowers can be selected according to availability, family preferences and the overall design.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. Should stage lighting be planned separately from stage design?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. Should stage lighting be planned separately from stage design?</h3>
             <p className="text-[#F5F5F0]/80">The two should be discussed together. Stage structures can influence lighting positions, while lighting affects how the decorative elements appear.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. Can the same decor elements be used for multiple functions?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. Can the same decor elements be used for multiple functions?</h3>
             <p className="text-[#F5F5F0]/80">Some elements may be reused if the event schedule, venue layout and design requirements allow it. Confirm this with the execution team before finalizing the plan.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. What should be included in a wedding decor brief?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. What should be included in a wedding decor brief?</h3>
             <p className="text-[#F5F5F0]/80">A useful brief includes the theme, reference images, venue details, stage requirements, flower preferences, lighting, function-wise arrangements and installation schedule.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">9. How can families avoid last-minute decor problems?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">9. How can families avoid last-minute decor problems?</h3>
             <p className="text-[#F5F5F0]/80">Confirm important design decisions in advance, maintain clear communication and share approved requirements with the people responsible for execution.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">10. Why should families discuss practical requirements along with the design?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">10. Why should families discuss practical requirements along with the design?</h3>
             <p className="text-[#F5F5F0]/80">A beautiful design must also fit the venue, allow comfortable guest movement and be possible to install within the available time. Practical planning helps make the final setup more reliable.</p>
           </div>
         </div>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>Wedding decor is most effective when the design and practical arrangements are planned together. Understanding the venue, selecting suitable materials, coordinating lighting and preparing for each function can help create a consistent celebration experience.</p>
-        <p>Working with experienced <strong className="text-white">Wedding decorators in Bangalore</strong> can help families move from initial inspiration to a coordinated decor plan that reflects their preferences and suits the event space.</p>
+        <p>Working with experienced <strong className="text-[#D4AF37] font-semibold">Wedding decorators in Bangalore</strong> can help families move from initial inspiration to a coordinated decor plan that reflects their preferences and suits the event space.</p>
         <p><a href="/" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event Management</a> brings together traditional floral details, stage structures and event styling as part of its wedding decor offerings. Browse our <a href="/#gallery" className="text-[#D4AF37] no-underline hover:text-white transition-colors">event gallery</a>, learn <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why families choose Surya Event</a>, or visit our <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">contact section</a> to discuss your ideas and requirements.</p>
       </article>
     ),
@@ -3521,37 +4143,37 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Main entrance</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Main entrance</td>
                 <td className="p-3 border border-[#D4AF37]/20">Entry and exit positions</td>
                 <td className="p-3 border border-[#D4AF37]/20">Prevents crowding</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Stage</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Stage</td>
                 <td className="p-3 border border-[#D4AF37]/20">Width, height and distance from seating</td>
                 <td className="p-3 border border-[#D4AF37]/20">Supports clear visibility</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Dining area</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Dining area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Distance from guest seating</td>
                 <td className="p-3 border border-[#D4AF37]/20">Makes dining movement easier</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Pillars</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Pillars</td>
                 <td className="p-3 border border-[#D4AF37]/20">Position and size</td>
                 <td className="p-3 border border-[#D4AF37]/20">Helps avoid blocked views</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography area</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Space for cameras and equipment</td>
                 <td className="p-3 border border-[#D4AF37]/20">Prevents interference with guests</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Service pathways</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Service pathways</td>
                 <td className="p-3 border border-[#D4AF37]/20">Routes for catering and staff</td>
                 <td className="p-3 border border-[#D4AF37]/20">Supports smooth operations</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Emergency exits</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Emergency exits</td>
                 <td className="p-3 border border-[#D4AF37]/20">Accessibility and clearance</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keeps safety routes unobstructed</td>
               </tr>
@@ -3574,25 +4196,25 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Round tables</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Round tables</td>
                 <td className="p-3 border border-[#D4AF37]/20">Formal receptions and family gatherings</td>
                 <td className="p-3 border border-[#D4AF37]/20">Encourages group conversations</td>
                 <td className="p-3 border border-[#D4AF37]/20">Requires enough space between tables</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Long tables</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Long tables</td>
                 <td className="p-3 border border-[#D4AF37]/20">Shared dining arrangements</td>
                 <td className="p-3 border border-[#D4AF37]/20">Creates a connected seating experience</td>
                 <td className="p-3 border border-[#D4AF37]/20">Plan serving access carefully</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Theatre-style rows</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Theatre-style rows</td>
                 <td className="p-3 border border-[#D4AF37]/20">Stage-focused programmes</td>
                 <td className="p-3 border border-[#D4AF37]/20">Gives more guests a direct stage view</td>
                 <td className="p-3 border border-[#D4AF37]/20">Keep clear walking aisles</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Mixed seating</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Mixed seating</td>
                 <td className="p-3 border border-[#D4AF37]/20">Receptions with different guest groups</td>
                 <td className="p-3 border border-[#D4AF37]/20">Offers flexibility</td>
                 <td className="p-3 border border-[#D4AF37]/20">Requires clear section planning</td>
@@ -3640,32 +4262,32 @@ export const BLOG_POSTS: BlogPost[] = [
             </thead>
             <tbody className="text-[#F5F5F0]/85">
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Immediate family</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Immediate family</td>
                 <td className="p-3 border border-[#D4AF37]/20">Front or convenient stage-side section</td>
                 <td className="p-3 border border-[#D4AF37]/20">Easy access for family activities</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Elderly relatives</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Elderly relatives</td>
                 <td className="p-3 border border-[#D4AF37]/20">Accessible section near a suitable entrance</td>
                 <td className="p-3 border border-[#D4AF37]/20">Comfortable movement</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Close relatives</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Close relatives</td>
                 <td className="p-3 border border-[#D4AF37]/20">Middle seating area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Family interaction</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Friends and colleagues</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Friends and colleagues</td>
                 <td className="p-3 border border-[#D4AF37]/20">Separate or flexible seating section</td>
                 <td className="p-3 border border-[#D4AF37]/20">Comfortable group seating</td>
               </tr>
               <tr>
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">General guests</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">General guests</td>
                 <td className="p-3 border border-[#D4AF37]/20">Remaining seating sections</td>
                 <td className="p-3 border border-[#D4AF37]/20">Efficient use of available space</td>
               </tr>
               <tr className="bg-white/[0.02]">
-                <td className="p-3 border border-[#D4AF37]/20 font-medium text-white">Photography team</td>
+                <td className="p-3 border border-[#D4AF37]/20 font-medium">Photography team</td>
                 <td className="p-3 border border-[#D4AF37]/20">Designated side or rear area</td>
                 <td className="p-3 border border-[#D4AF37]/20">Clear photography access</td>
               </tr>
@@ -3728,13 +4350,13 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">What Are the Common Seating Arrangement Mistakes to Avoid?</h2>
         <p>Even a spacious venue can feel uncomfortable when the seating plan is not prepared properly.</p>
         <ul className="list-disc pl-5 space-y-2 text-[#F5F5F0]/80">
-          <li><strong className="text-white">Placing too many chairs in one section:</strong> Overcrowding reduces comfort and makes movement difficult. Match the seating capacity to the actual usable space.</li>
-          <li><strong className="text-white">Ignoring stage visibility:</strong> Guests seated behind pillars or tall structures may struggle to see the programme. Review sightlines before finalizing the layout.</li>
-          <li><strong className="text-white">Keeping elderly guests far from convenient access:</strong> Consider walking distance and accessibility when assigning their seats.</li>
-          <li><strong className="text-white">Blocking important pathways:</strong> Do not allow tables, chairs or decorative elements to obstruct entrances, exits or service routes.</li>
-          <li><strong className="text-white">Not coordinating with the catering team:</strong> The dining team needs enough space to serve guests without disturbing the seating arrangement.</li>
-          <li><strong className="text-white">Not updating the seating plan:</strong> Last-minute guest count changes should be communicated to the people managing the venue.</li>
-          <li><strong className="text-white">Not checking the layout before guest arrival:</strong> The actual placement may differ from the planned layout. A final walkthrough helps identify missing chairs, blocked pathways and incorrect table positions.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Placing too many chairs in one section:</strong> Overcrowding reduces comfort and makes movement difficult. Match the seating capacity to the actual usable space.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Ignoring stage visibility:</strong> Guests seated behind pillars or tall structures may struggle to see the programme. Review sightlines before finalizing the layout.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Keeping elderly guests far from convenient access:</strong> Consider walking distance and accessibility when assigning their seats.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Blocking important pathways:</strong> Do not allow tables, chairs or decorative elements to obstruct entrances, exits or service routes.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Not coordinating with the catering team:</strong> The dining team needs enough space to serve guests without disturbing the seating arrangement.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Not updating the seating plan:</strong> Last-minute guest count changes should be communicated to the people managing the venue.</li>
+          <li><strong className="text-[#D4AF37] font-semibold">Not checking the layout before guest arrival:</strong> The actual placement may differ from the planned layout. A final walkthrough helps identify missing chairs, blocked pathways and incorrect table positions.</li>
         </ul>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Wedding Reception Seating Checklist</h2>
@@ -3756,43 +4378,43 @@ export const BLOG_POSTS: BlogPost[] = [
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Frequently Asked Questions About Wedding Reception Seating</h2>
         <div className="space-y-4">
           <div>
-            <h3 className="text-lg font-serif text-white">1. When should a wedding reception seating plan be prepared?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">1. When should a wedding reception seating plan be prepared?</h3>
             <p className="text-[#F5F5F0]/80">It is helpful to begin planning once the venue and approximate guest count are confirmed. The final arrangement can be updated closer to the wedding date.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">2. Which seating arrangement is best for a wedding reception?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">2. Which seating arrangement is best for a wedding reception?</h3>
             <p className="text-[#F5F5F0]/80">Round tables, long tables and theatre-style seating can all work. The right choice depends on the venue, guest count and reception programme.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">3. How should elderly guests be seated at a reception?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">3. How should elderly guests be seated at a reception?</h3>
             <p className="text-[#F5F5F0]/80">Consider convenient access, comfortable seating and shorter walking distances. Keep their seating away from congested pathways where possible.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">4. How can guests be guided to their seats?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">4. How can guests be guided to their seats?</h3>
             <p className="text-[#F5F5F0]/80">Use clear section signage, a seating list or assigned hospitality staff. The guidance method should suit the size and format of the reception.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">5. Should family members sit near the wedding stage?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">5. Should family members sit near the wedding stage?</h3>
             <p className="text-[#F5F5F0]/80">Close family members may benefit from seating near the stage, particularly when they are involved in photographs or important reception activities. The final placement should also consider visibility and movement.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">6. How much space should be left between reception tables?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">6. How much space should be left between reception tables?</h3>
             <p className="text-[#F5F5F0]/80">There is no single measurement suitable for every venue. The spacing should allow guests to sit comfortably and staff to move safely. Confirm the layout with the venue team.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">7. How can you avoid crowding near the dining area?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">7. How can you avoid crowding near the dining area?</h3>
             <p className="text-[#F5F5F0]/80">Keep dining entrances accessible, provide clear directions and coordinate guest movement with the event schedule.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">8. Can the seating layout be changed on the wedding day?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">8. Can the seating layout be changed on the wedding day?</h3>
             <p className="text-[#F5F5F0]/80">Small adjustments may be possible, but major changes can affect stage visibility, pathways and catering access. Finalize the layout in advance wherever possible.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">9. Should a reception have reserved seating?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">9. Should a reception have reserved seating?</h3>
             <p className="text-[#F5F5F0]/80">Reserved seating can be useful for close family members, elderly guests or people with specific requirements. It may not be necessary for every guest.</p>
           </div>
           <div>
-            <h3 className="text-lg font-serif text-white">10. Why should seating be coordinated with the overall reception decor?</h3>
+            <h3 className="text-lg font-serif text-[#D4AF37] font-medium border-l-2 border-[#D4AF37]/50 pl-3">10. Why should seating be coordinated with the overall reception decor?</h3>
             <p className="text-[#F5F5F0]/80">The seating layout affects the appearance and usability of the venue. Coordinating it with stage structures, lighting and decorative elements helps create a balanced event space.</p>
           </div>
         </div>
@@ -4460,7 +5082,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Conclusion</h2>
         <p>A successful South Indian wedding reception stage brings architecture, floral styling and lighting together in a way that suits the venue and the celebration. Every element should contribute to the overall appearance without compromising guest comfort or practical requirements.</p>
-        <p>With careful attention to proportions, lighting and visual consistency, families can create a reception setting that feels distinctive and well coordinated. For practical insights on running stage activities and coordinating vendors during the evening, read our guide on <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">behind-the-scenes reception coordination</a>, or learn more about our hands-on philosophy in <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Why Choose Surya Event for Your Dream Wedding?</a>.</p>
+        <p>With careful attention to proportions, lighting and visual consistency, families can create a reception setting that feels distinctive and well coordinated. For a deeper look at how illumination shapes every wedding space, read <a href="/blog/why-does-wedding-lighting-matter-more-than-just-decoration" className="text-[#D4AF37] no-underline hover:text-white transition-colors">why wedding lighting matters more than just decoration</a>. For practical insights on running stage activities and coordinating vendors during the evening, read our guide on <a href="/blog/behind-a-smooth-wedding-reception-coordinating-stage-moments-lighting-and-event-teams" className="text-[#D4AF37] no-underline hover:text-white transition-colors">behind-the-scenes reception coordination</a>, or learn more about our hands-on philosophy in <a href="/blog/why-choose-surya-event-for-your-dream-wedding" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Why Choose Surya Event for Your Dream Wedding?</a>.</p>
         <p>Surya Event Management provides grand reception structures and customized event styling for celebrations across Bengaluru and Karnataka. To discuss your reception requirements, visit the <a href="/#contact" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event Management contact section</a>.</p>
         <p className="font-bold text-lg text-[#D4AF37] mt-6">Let Surya Event Management transform your reception stage with architectural grandeur and captivating ambient lighting.</p>
       </article>
@@ -4917,7 +5539,7 @@ export const BLOG_POSTS: BlogPost[] = [
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Make Entertainment Part of the Experience</h2>
         <p>The best wedding entertainment feels like a natural part of the celebration rather than a collection of unrelated performances.</p>
-        <p>When the music, activities, timing and atmosphere work together, guests have more opportunities to connect and create memories.</p>
+        <p>When the music, activities, timing and atmosphere work together, guests have more opportunities to connect and create memories. For live acoustic sets, sketch artists, and multi-generational guest experiences, read our guide on <a href="/blog/beyond-music-and-dance-the-art-of-wedding-guest-entertainment" className="text-[#D4AF37] no-underline hover:text-white transition-colors">beyond music and dance: the art of wedding guest entertainment</a>.</p>
         <p>For ideas that bring the different parts of your celebration together, explore <a href="/#about" className="text-[#D4AF37] no-underline hover:text-white transition-colors">Surya Event</a> and its event planning services.</p>
 
         <h2 className="text-2xl font-serif text-[#D4AF37] mt-8 mb-4">Give Your Guests Something to Remember</h2>
